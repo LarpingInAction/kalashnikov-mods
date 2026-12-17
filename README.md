@@ -1,6 +1,6 @@
-# Kalashnikov mods for the Escape from Tarkov alpha reconstruction
+# Kalashnikov mods for the Escape from Tarkov Alpha Reconstruction Project
 
-Source of the **Kalashnikov pack** (`com.fiak.kalashnikovs`) by Fiak, made with the Recon Modding SDK (Unity 5.3.6p6):
+Source of the **Kalashnikov pack** (`com.fiak.kalashnikovs`), made with the Recon Modding SDK (Unity 5.3.6p6):
 AK-19, AK-12, RPK-74, RPK-74M, MPi-KMS, FB Beryl and Zastava M70.
 
 Every stock, grip, handguard, dust cover, rear sight and muzzle device is its own item. The guns are sold by Prapor.
