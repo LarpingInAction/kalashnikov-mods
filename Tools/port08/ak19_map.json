@@ -1,0 +1,32 @@
+{
+ "frame": "weapon",
+ "nodes": {
+  "weapon_izhmash_ak74n_545x39_LOD0": [
+   "ak19 receiver core",
+   "ak19 barrel core"
+  ],
+  "bolt_LOD0": [
+   "ak19 bolt"
+  ],
+  "trigger": [
+   "ak19 trigga"
+  ],
+  "selector_LOD0": [
+   "ak19 selector"
+  ],
+  "release_LOD0": [
+   "ak19 mag release"
+  ]
+ },
+ "materials": {
+  "receiver": {
+   "baked": "PortWork/templates/ak19_textures"
+  },
+  "barrel": {
+   "baked": "PortWork/templates/ak19_textures"
+  },
+  "action": {
+   "baked": "PortWork/templates/ak19_textures"
+  }
+ }
+}

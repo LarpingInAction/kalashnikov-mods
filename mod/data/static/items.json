@@ -1,0 +1,4969 @@
+{
+  "1ba070cc4221d6fbdb4bfa38": {
+    "_id": "1ba070cc4221d6fbdb4bfa38",
+    "_name": "reciever_ak19_izhmash_ak19_std",
+    "_parent": "55818a304bdc2db5418b457d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Крышка ствольной коробки АК-19 с планкой",
+      "ShortName": "Крышка АК-19",
+      "Description": "Штатная крышка ствольной коробки АК-19 с интегрированной планкой Пикатинни для прицелов.",
+      "Weight": 0.215,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Superrare",
+      "SpawnChance": 10,
+      "CreditsPrice": 5200,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/reciever_ak19_izhmash_ak19_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "d682387281f2f969fe542702",
+          "_parent": "1ba070cc4221d6fbdb4bfa38",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:57ac965c24597706be5f975c",
+                  "node:57aca93d2459771f2c7e26db",
+                  "node:544a3f024bdc2d1d388b4568",
+                  "node:544a3a774bdc2d3a388b4567",
+                  "node:57adff4f24597737f373b6e6",
+                  "node:570fd79bd2720bc7458b4583",
+                  "node:570fd6c2d2720bc6458b457f",
+                  "node:558022b54bdc2dac148b458d",
+                  "node:57655f7d2459777aa2064c85",
+                  "node:576697f22459770ab53cf5f6",
+                  "node:576697fd2459770ab2362162",
+                  "node:570fd721d2720bc5458b4596",
+                  "node:560d3b2d4bdc2d773f8b4573",
+                  "node:57ae0171245977343c27bfcf",
+                  "node:544a39de4bdc2d24388b4567",
+                  "node:56ea70acd2720b844b8b4594",
+                  "node:544a3d0a4bdc2d1b388b4567",
+                  "node:577d128124597739d65d0e56",
+                  "node:6a1f00020000000000000004",
+                  "node:6a1f00020000000000000005",
+                  "node:6a1f00020000000000000006"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_sight_rear",
+          "_id": "d39af9161bcdfc9333780be5",
+          "_parent": "1ba070cc4221d6fbdb4bfa38",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:874601b6f65446fdffdead71"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": -5,
+      "Velocity": 0,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "5649af094bdc2df8348b4586"
+  },
+  "46ea833b39b84de3c3b66295": {
+    "_id": "46ea833b39b84de3c3b66295",
+    "_name": "handguard_ak19_izhmash_ak19_std",
+    "_parent": "55818a104bdc2db9688b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Цевье АК-19",
+      "ShortName": "Цевье АК-19",
+      "Description": "Штатное цевье АК-19 с планками для рукояток, фонарей, ЛЦУ и прицелов.",
+      "Weight": 0.26,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Superrare",
+      "SpawnChance": 12,
+      "CreditsPrice": 6200,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 3,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_foregrip",
+          "_id": "602ea7425cf53287ff1d9473",
+          "_parent": "46ea833b39b84de3c3b66295",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:558032574bdc2d89578b458a",
+                  "node:558032614bdc2de7118b4585"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_scope",
+          "_id": "2e21eebf8a2f8d616c67574c",
+          "_parent": "46ea833b39b84de3c3b66295",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:570fd79bd2720bc7458b4583",
+                  "node:570fd6c2d2720bc6458b457f",
+                  "node:558022b54bdc2dac148b458d",
+                  "node:57655f7d2459777aa2064c85",
+                  "node:576697f22459770ab53cf5f6",
+                  "node:576697fd2459770ab2362162",
+                  "node:570fd721d2720bc5458b4596",
+                  "node:560d3b2d4bdc2d773f8b4573",
+                  "node:57ae0171245977343c27bfcf",
+                  "node:544a39de4bdc2d24388b4567",
+                  "node:57fd23e32459772d0805bcf1",
+                  "node:544909bb4bdc2d6f028b4577",
+                  "node:5649a2464bdc2d91118b45a8",
+                  "node:6a1f00020000000000000004",
+                  "node:6a1f00020000000000000005",
+                  "node:6a1f00020000000000000006"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -1.25,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 3,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "5648b2414bdc2d3b4c8b4578"
+  },
+  "874601b6f65446fdffdead71": {
+    "_id": "874601b6f65446fdffdead71",
+    "_name": "sight_rear_ak19_izhmash_ak19_std",
+    "_parent": "55818ac54bdc2d5b648b456e",
+    "_type": "Item",
+    "_props": {
+      "Name": "Целик АК-19",
+      "ShortName": "Целик АК-19",
+      "Description": "Штатный съемный диоптрический целик АК-19. Устанавливается на планку крышки ствольной коробки.",
+      "Weight": 0.025,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Not_exist",
+      "SpawnChance": 50,
+      "CreditsPrice": 370,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/sight_rear_ak19_izhmash_ak19_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "sightModType": "iron",
+      "variableZoom": false,
+      "varZoomCount": 0,
+      "varZoomAdd": 0,
+      "aimingSensitivity": 0.65
+    },
+    "_proto": "55d5f46a4bdc2d1b198b4567"
+  },
+  "71302cf5e1259f7cfc8d1713": {
+    "_id": "71302cf5e1259f7cfc8d1713",
+    "_name": "pistolgrip_ak19_izhmash_ak19_std",
+    "_parent": "55818a684bdc2ddd698b456d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Пистолетная рукоятка АК-19",
+      "ShortName": "Рукоятка АК-19",
+      "Description": "Штатная полимерная пистолетная рукоятка АК-19.",
+      "Weight": 0.065,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 35,
+      "CreditsPrice": 1100,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/pistolgrip_ak19_izhmash_ak19_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "5649ad3f4bdc2df8348b4585"
+  },
+  "3bc6827a3fb6606e94ebba12": {
+    "_id": "3bc6827a3fb6606e94ebba12",
+    "_name": "stock_ak19_izhmash_ak19_std",
+    "_parent": "55818a594bdc2db9688b456a",
+    "_type": "Item",
+    "_props": {
+      "Name": "Приклад АК-19",
+      "ShortName": "Приклад АК-19",
+      "Description": "Штатный складной регулируемый приклад АК-19.",
+      "Weight": 0.35,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 20,
+      "CreditsPrice": 260,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/stock_ak19_izhmash_ak19_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -41,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 6,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "IsShoulderContact": false
+    },
+    "_proto": "55d4ae6c4bdc2d8b2f8b456e"
+  },
+  "5bdf29a3467d159f66229473": {
+    "_id": "5bdf29a3467d159f66229473",
+    "_name": "mag_ak19_izhmash_std_556x45_30",
+    "_parent": "5448bc234bdc2d3c308b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Магазин АК-19 5.56x45 на 30 патронов",
+      "ShortName": "АК-19 5.56",
+      "Description": "30-зарядный полимерный магазин для АК-19 под патрон 5.56x45 NATO.",
+      "Weight": 0.215,
+      "BackgroundColor": "yellow",
+      "Width": 1,
+      "Height": 2,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 70,
+      "CreditsPrice": 2700,
+      "ItemSound": "mag_plastic",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/mag_ak19_izhmash_std_556x45_30.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 25,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": -3,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "magAnimationIndex": 0,
+      "Cartridges": [
+        {
+          "_name": "cartridges",
+          "_id": "842bfc20486ce548fdcc2090",
+          "_parent": "5bdf29a3467d159f66229473",
+          "_max_count": 30,
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:54527a984bdc2d4e668b4567",
+                  "node:54527ac44bdc2d36668b4567",
+                  "node:m995"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "CanFast": false,
+      "CanHit": false,
+      "CanAdmin": false
+    },
+    "_proto": "55802d5f4bdc2dac148b458e"
+  },
+  "22f0bed882ae00d241e62cda": {
+    "_id": "22f0bed882ae00d241e62cda",
+    "_name": "muzzle_ak19_izhmash_std_556x45",
+    "_parent": "550aa4bf4bdc2dd6348b456b",
+    "_type": "Item",
+    "_props": {
+      "Name": "Дульный тормоз АК-19 5.56x45",
+      "ShortName": "ДТК АК-19",
+      "Description": "Штатный дульный тормоз-компенсатор АК-19.",
+      "Weight": 0.1,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 60,
+      "CreditsPrice": 600,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/muzzle_ak19_izhmash_std_556x45.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 5,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -5,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "modDurab": 500,
+      "muzzleModType": "brake"
+    },
+    "_proto": "544a38634bdc2d58388b4568"
+  },
+  "692bf442cdbfc4a2f2e8a4dd": {
+    "_id": "692bf442cdbfc4a2f2e8a4dd",
+    "_name": "weapon_izhmash_ak19_556x45",
+    "_parent": "5447b5f14bdc2d61278b4567",
+    "_type": "Item",
+    "_props": {
+      "Name": "Автомат Калашникова АК-19 5.56x45",
+      "ShortName": "АК-19",
+      "Description": "Автомат семейства АК-12 под патрон 5.56x45 NATO, со складным регулируемым прикладом и планками для прицелов и навесного оборудования.",
+      "Weight": 2.3,
+      "BackgroundColor": "black",
+      "Width": 5,
+      "Height": 2,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 60,
+      "CreditsPrice": 8060,
+      "RepairCost": 46,
+      "ItemSound": "weap_ar",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/weapon_ak19_545x39_container.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 10,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_handguard",
+          "_id": "3319c1f4f7bce8743654da70",
+          "_parent": "692bf442cdbfc4a2f2e8a4dd",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:46ea833b39b84de3c3b66295"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_muzzle",
+          "_id": "0e63a3f7cf39c2c8db173f72",
+          "_parent": "692bf442cdbfc4a2f2e8a4dd",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:22f0bed882ae00d241e62cda"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_pistol_grip",
+          "_id": "bbc064a01c9f284cdcfb86d6",
+          "_parent": "692bf442cdbfc4a2f2e8a4dd",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:71302cf5e1259f7cfc8d1713",
+                  "node:5649ad3f4bdc2df8348b4585",
+                  "node:5649ade84bdc2d1b2b8b4587",
+                  "node:57e3dba62459770f0c32322b",
+                  "node:5649ae4a4bdc2d1b2b8b4588"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_reciever",
+          "_id": "611fa13538a3af0c131b13fc",
+          "_parent": "692bf442cdbfc4a2f2e8a4dd",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:1ba070cc4221d6fbdb4bfa38"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_stock",
+          "_id": "a907abfc537749fa7edabb1e",
+          "_parent": "692bf442cdbfc4a2f2e8a4dd",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:3bc6827a3fb6606e94ebba12"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_magazine",
+          "_id": "6a8c28d8674fb576bb24fad6",
+          "_parent": "692bf442cdbfc4a2f2e8a4dd",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "node:5bdf29a3467d159f66229473"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c394bdc2dae468b4577"
+        }
+      ],
+      "weapClass": "assaultRifle",
+      "weapUseType": "primary",
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ],
+      "ammoCaliber": "Caliber556x45NATO",
+      "Durability": 100,
+      "MaxDurability": 100,
+      "OperatingResource": 5000,
+      "RepairComplexity": 0,
+      "durabSpawnMin": 25,
+      "durabSpawnMax": 75,
+      "isFastReload": true,
+      "RecoilForceUp": 100,
+      "RecoilForceBack": 300,
+      "Convergence": 1.5,
+      "RecoilAngle": 90,
+      "RecolDispersion": 25,
+      "bFirerate": 650,
+      "Ergonomics": 17,
+      "bEffDist": 650,
+      "bHearDist": 80,
+      "isChamberLoad": true,
+      "chamberAmmoCount": 1,
+      "isBoltCatch": false,
+      "defMagType": "node:5bdf29a3467d159f66229473",
+      "shotgunDispersion": 0,
+      "Chambers": [
+        {
+          "_name": "patron_in_weapon",
+          "_id": "00bf75d19465deb80a342519",
+          "_parent": "692bf442cdbfc4a2f2e8a4dd",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:54527a984bdc2d4e668b4567",
+                  "node:54527ac44bdc2d36668b4567",
+                  "node:m995"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d4af244bdc2d962f8b4571"
+        }
+      ],
+      "CameraRecoil": 0.2,
+      "ReloadMode": "ExternalMagazine",
+      "CenterOfImpact": 0,
+      "Velocity": 0,
+      "AimPlane": 0.19,
+      "DeviationCurve": 1,
+      "DeviationMax": 100
+    },
+    "_proto": "5447a9cd4bdc2dbd208b4567"
+  },
+  "5204d43f572d32c80ef5c9ae": {
+    "_id": "5204d43f572d32c80ef5c9ae",
+    "_name": "mag_rpk74_molot_bakelite_545x39_45",
+    "_parent": "5448bc234bdc2d3c308b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Магазин 6Л18 5.45x39 для АК-74 и совместимых на 45 патронов",
+      "ShortName": "5.45x39 6Л18",
+      "Description": "45-ти зарядный бакелитовый магазин Ижмаш 6Л26, под патрон 5.45x39 для АК-74 и совместимых. Штатный магазин для РПК-74.",
+      "Weight": 0.3,
+      "BackgroundColor": "yellow",
+      "Width": 1,
+      "Height": 3,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 40,
+      "CreditsPrice": 2700,
+      "ItemSound": "mag_plastic",
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_ak74_izhmash_6l18_545x39_45.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 30,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": -4.5,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "magAnimationIndex": 1,
+      "Cartridges": [
+        {
+          "_name": "cartridges",
+          "_id": "05c31a56f481748328f0a4cf",
+          "_parent": "5204d43f572d32c80ef5c9ae",
+          "_max_count": 45,
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:56dfef82d2720bbd668b4567",
+                  "node:56dff026d2720bb8668b4567",
+                  "node:56dff061d2720bb5668b4567",
+                  "node:56dff0bed2720bb0668b4567",
+                  "node:56dff216d2720bbd668b4568",
+                  "node:56dff2ced2720bb4668b4567",
+                  "node:56dff338d2720bbd668b4569",
+                  "node:56dff3afd2720bba668b4567",
+                  "node:56dff421d2720b5f5a8b4567",
+                  "node:56dff4a2d2720bbd668b456a",
+                  "node:56dff4ecd2720b5f5a8b4568"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "CanFast": false,
+      "CanHit": false,
+      "CanAdmin": false
+    },
+    "_proto": "55d481904bdc2d8c2f8b456a"
+  },
+  "c6584bf84d6838367d155839": {
+    "_id": "c6584bf84d6838367d155839",
+    "_name": "mag_rpk74m_molot_ribbed_545x39_45",
+    "_parent": "5448bc234bdc2d3c308b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Магазин 6Л26 5.45x39 для АК-74 и совместимых на 45 патронов",
+      "ShortName": "5.45x39 6Л26",
+      "Description": "45-ти зарядный полимерный магазин Ижмаш 6Л26, под патрон 5.45x39 для АК-74 и совместимых.",
+      "Weight": 0.3,
+      "BackgroundColor": "yellow",
+      "Width": 1,
+      "Height": 3,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 40,
+      "CreditsPrice": 5700,
+      "ItemSound": "mag_plastic",
+      "Prefab": {
+        "path": "assets/content/items/mods/magazines/mag_ak74_izhmash_6l26_545x39_45.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 40,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": -4.5,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "magAnimationIndex": 1,
+      "Cartridges": [
+        {
+          "_name": "cartridges",
+          "_id": "720b5c969678397a2e677b0e",
+          "_parent": "c6584bf84d6838367d155839",
+          "_max_count": 45,
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:56dfef82d2720bbd668b4567",
+                  "node:56dff026d2720bb8668b4567",
+                  "node:56dff061d2720bb5668b4567",
+                  "node:56dff0bed2720bb0668b4567",
+                  "node:56dff216d2720bbd668b4568",
+                  "node:56dff2ced2720bb4668b4567",
+                  "node:56dff338d2720bbd668b4569",
+                  "node:56dff3afd2720bba668b4567",
+                  "node:56dff421d2720b5f5a8b4567",
+                  "node:56dff4a2d2720bbd668b456a",
+                  "node:56dff4ecd2720b5f5a8b4568"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "CanFast": false,
+      "CanHit": false,
+      "CanAdmin": false
+    },
+    "_proto": "55d480c04bdc2d1d4e8b456a"
+  },
+  "aaf0a3320aa09e741a60fce2": {
+    "_id": "aaf0a3320aa09e741a60fce2",
+    "_name": "reciever_rpk74_molot_rpk74_std",
+    "_parent": "55818a304bdc2db5418b457d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Крышка ствольной коробки РПК-74",
+      "ShortName": "Крышка РПК-74",
+      "Description": "Штатная крышка ствольной коробки РПК-74.",
+      "Weight": 0.088,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 20,
+      "CreditsPrice": 400,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/reciever_rpk74_molot_rpk74_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_mount",
+          "_id": "c8444c0d4c4470b39e5ff5b9",
+          "_parent": "aaf0a3320aa09e741a60fce2",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:5648b6ff4bdc2d3d1c8b4581"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 5,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "55d355e64bdc2d962f8b4569"
+  },
+  "05d6edf8abccb2f349232790": {
+    "_id": "05d6edf8abccb2f349232790",
+    "_name": "sight_rear_rpk74_molot_rpk74_std",
+    "_parent": "55818ac54bdc2d5b648b456e",
+    "_type": "Item",
+    "_props": {
+      "Name": "Прицельная планка РПК-74",
+      "ShortName": "Целик РПК-74",
+      "Description": "Штатная прицельная планка РПК-74 с боковыми поправками.",
+      "Weight": 0.025,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Not_exist",
+      "SpawnChance": 50,
+      "CreditsPrice": 370,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/sight_rear_rpk74_molot_rpk74_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "sightModType": "iron",
+      "variableZoom": false,
+      "varZoomCount": 0,
+      "varZoomAdd": 0,
+      "aimingSensitivity": 0.65
+    },
+    "_proto": "55d5f46a4bdc2d1b198b4567"
+  },
+  "046d5736f492a8fe559033d0": {
+    "_id": "046d5736f492a8fe559033d0",
+    "_name": "handguard_rpk74_molot_rpk74_std_wood",
+    "_parent": "55818a104bdc2db9688b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Цевье РПК-74",
+      "ShortName": "Цевье РПК-74",
+      "Description": "Деревянное цевье с накладкой РПК-74.",
+      "Weight": 0.26,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 20,
+      "CreditsPrice": 300,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/handguard_rpk74_molot_rpk74_std_wood.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 3,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "5648ae314bdc2d3d1c8b457f"
+  },
+  "37dfe6590067d02da0da5582": {
+    "_id": "37dfe6590067d02da0da5582",
+    "_name": "pistolgrip_rpk74_molot_rpk74_std_wood",
+    "_parent": "55818a684bdc2ddd698b456d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Пистолетная рукоятка РПК-74",
+      "ShortName": "Рукоятка РПК-74",
+      "Description": "Деревянная пистолетная рукоятка РПК-74.",
+      "Weight": 0.07,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Superrare",
+      "SpawnChance": 35,
+      "CreditsPrice": 800,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/pistolgrip_rpk74_molot_rpk74_std_wood.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "55d4b9964bdc2d1d4e8b456e"
+  },
+  "df76321a4eb0985f7ead8923": {
+    "_id": "df76321a4eb0985f7ead8923",
+    "_name": "stock_rpk74_molot_rpk74_std_wood",
+    "_parent": "55818a594bdc2db9688b456a",
+    "_type": "Item",
+    "_props": {
+      "Name": "Приклад РПК-74",
+      "ShortName": "Приклад РПК-74",
+      "Description": "Постоянный деревянный приклад РПК-74.",
+      "Weight": 0.45,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 50,
+      "CreditsPrice": 900,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/stock_rpk74_molot_rpk74_std_wood.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -40,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 5,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "IsShoulderContact": false
+    },
+    "_proto": "5649b0fc4bdc2d17108b4588"
+  },
+  "278311f7d6ecf4e79a85f65e": {
+    "_id": "278311f7d6ecf4e79a85f65e",
+    "_name": "muzzle_rpk74_molot_std_545x39",
+    "_parent": "550aa4bf4bdc2dd6348b456b",
+    "_type": "Item",
+    "_props": {
+      "Name": "Пламегаситель РПК-74",
+      "ShortName": "ПГ РПК-74",
+      "Description": "Щелевой пламегаситель РПК-74.",
+      "Weight": 0.1,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 60,
+      "CreditsPrice": 600,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/muzzle_rpk74_molot_std_545x39.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 5,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -5,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "modDurab": 500,
+      "muzzleModType": "brake"
+    },
+    "_proto": "544a38634bdc2d58388b4568"
+  },
+  "bf65651bf4912f9dd978911f": {
+    "_id": "bf65651bf4912f9dd978911f",
+    "_name": "bipod_rpk74_molot_rpk74_std",
+    "_parent": "55818afb4bdc2dde698b456d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Сошки РПК-74",
+      "ShortName": "Сошки РПК-74",
+      "Description": "Складные сошки РПК-74, в сложенном положении.",
+      "Weight": 0.472,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 10,
+      "CreditsPrice": 1500,
+      "ItemSound": "generic",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/bipod_rpk74_molot_rpk74_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 100,
+      "ExamineExperience": 10,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": -5,
+      "Velocity": 0,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    }
+  },
+  "b2e63d2768bf905340922ce3": {
+    "_id": "b2e63d2768bf905340922ce3",
+    "_name": "weapon_molot_rpk74_545x39",
+    "_parent": "5447b5f14bdc2d61278b4567",
+    "_type": "Item",
+    "_props": {
+      "Name": "Ручной пулемет Калашникова РПК-74 5.45x39",
+      "ShortName": "РПК-74",
+      "Description": "Ручной пулемет на базе АК-74 с удлиненным тяжелым стволом, сошками и магазином на 45 патронов.",
+      "Weight": 3.2,
+      "BackgroundColor": "black",
+      "Width": 5,
+      "Height": 2,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 60,
+      "CreditsPrice": 9800,
+      "RepairCost": 46,
+      "ItemSound": "weap_ar",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/weapon_rpk74_545x39_container.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 10,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_reciever",
+          "_id": "bfeec906fa2741d06d96cf17",
+          "_parent": "b2e63d2768bf905340922ce3",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:aaf0a3320aa09e741a60fce2",
+                  "node:5649af094bdc2df8348b4586",
+                  "node:5649af884bdc2d1b2b8b4589"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_sight_rear",
+          "_id": "759142bc4f7395ac7baf3be6",
+          "_parent": "b2e63d2768bf905340922ce3",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:05d6edf8abccb2f349232790",
+                  "node:5649b0544bdc2d1b2b8b458a",
+                  "node:5649d9a14bdc2d79388b4580"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_handguard",
+          "_id": "a1ae19061aef4724dfe9fb0d",
+          "_parent": "b2e63d2768bf905340922ce3",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:046d5736f492a8fe559033d0",
+                  "node:5648ae314bdc2d3d1c8b457f",
+                  "node:5648b0744bdc2d363b8b4578",
+                  "node:5648b1504bdc2d9d488b4584",
+                  "node:57cff947245977638e6f2a19",
+                  "node:57cffd8224597763b03fc609",
+                  "node:57cffddc24597763133760c6",
+                  "node:57cffe0024597763b03fc60b",
+                  "node:57cffe20245977632f391a9d",
+                  "node:5648b2414bdc2d3b4c8b4578",
+                  "node:5648b4534bdc2d3d1c8b4580"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_pistol_grip",
+          "_id": "770d28b970dbbb823ae1a45c",
+          "_parent": "b2e63d2768bf905340922ce3",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:37dfe6590067d02da0da5582",
+                  "node:5649ad3f4bdc2df8348b4585",
+                  "node:5649ade84bdc2d1b2b8b4587",
+                  "node:57e3dba62459770f0c32322b",
+                  "node:5649ae4a4bdc2d1b2b8b4588"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_stock",
+          "_id": "023e981a81e42d2cb890162b",
+          "_parent": "b2e63d2768bf905340922ce3",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:df76321a4eb0985f7ead8923"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_muzzle",
+          "_id": "b3547252b9c11df655aa6fdb",
+          "_parent": "b2e63d2768bf905340922ce3",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:278311f7d6ecf4e79a85f65e",
+                  "node:5649aa744bdc2ded0b8b457e",
+                  "node:5649ab884bdc2ded0b8b457f",
+                  "node:57dc324a24597759501edc20",
+                  "node:564caa3d4bdc2d17108b458e"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_bipod",
+          "_id": "3c6d1531dc1cf38f10d33146",
+          "_parent": "b2e63d2768bf905340922ce3",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:bf65651bf4912f9dd978911f"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_magazine",
+          "_id": "09b4d125a913c7d08bbea345",
+          "_parent": "b2e63d2768bf905340922ce3",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "node:564ca9df4bdc2d35148b4569",
+                  "node:564ca99c4bdc2d16268b4589",
+                  "node:55d480c04bdc2d1d4e8b456a",
+                  "node:55d481904bdc2d8c2f8b456a",
+                  "node:55d482194bdc2d1d4e8b456b",
+                  "node:55d4837c4bdc2d1d4e8b456c",
+                  "node:f973c258d0f44f3187134719",
+                  "node:5204d43f572d32c80ef5c9ae",
+                  "node:c6584bf84d6838367d155839"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c394bdc2dae468b4577"
+        }
+      ],
+      "weapClass": "assaultRifle",
+      "weapUseType": "primary",
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ],
+      "ammoCaliber": "Caliber545x39",
+      "Durability": 100,
+      "MaxDurability": 100,
+      "OperatingResource": 5000,
+      "RepairComplexity": 0,
+      "durabSpawnMin": 25,
+      "durabSpawnMax": 75,
+      "isFastReload": true,
+      "RecoilForceUp": 70,
+      "RecoilForceBack": 240,
+      "Convergence": 1.5,
+      "RecoilAngle": 90,
+      "RecolDispersion": 25,
+      "bFirerate": 600,
+      "Ergonomics": 9,
+      "bEffDist": 800,
+      "bHearDist": 80,
+      "isChamberLoad": true,
+      "chamberAmmoCount": 1,
+      "isBoltCatch": false,
+      "defMagType": "node:564ca9df4bdc2d35148b4569",
+      "shotgunDispersion": 0,
+      "Chambers": [
+        {
+          "_name": "patron_in_weapon",
+          "_id": "0566d9e2231cd56f15948f0c",
+          "_parent": "b2e63d2768bf905340922ce3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:56dfef82d2720bbd668b4567",
+                  "node:56dff026d2720bb8668b4567",
+                  "node:56dff061d2720bb5668b4567",
+                  "node:56dff0bed2720bb0668b4567",
+                  "node:56dff216d2720bbd668b4568",
+                  "node:56dff2ced2720bb4668b4567",
+                  "node:56dff338d2720bbd668b4569",
+                  "node:56dff3afd2720bba668b4567",
+                  "node:56dff421d2720b5f5a8b4567",
+                  "node:56dff4a2d2720bbd668b456a",
+                  "node:56dff4ecd2720b5f5a8b4568"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d4af244bdc2d962f8b4571"
+        }
+      ],
+      "CameraRecoil": 0.2,
+      "ReloadMode": "ExternalMagazine",
+      "CenterOfImpact": 0,
+      "Velocity": 0,
+      "AimPlane": 0.19,
+      "DeviationCurve": 1,
+      "DeviationMax": 100
+    },
+    "_proto": "5447a9cd4bdc2dbd208b4567"
+  },
+  "6bfb6e694351dcee1926101f": {
+    "_id": "6bfb6e694351dcee1926101f",
+    "_name": "reciever_rpk74m_molot_rpk74m_std",
+    "_parent": "55818a304bdc2db5418b457d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Крышка ствольной коробки РПК-74М",
+      "ShortName": "Крышка РПК-74М",
+      "Description": "Штатная крышка ствольной коробки РПК-74М.",
+      "Weight": 0.088,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 20,
+      "CreditsPrice": 400,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/reciever_rpk74m_molot_rpk74m_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_mount",
+          "_id": "0f6307cf1c145d797347987f",
+          "_parent": "6bfb6e694351dcee1926101f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:5648b6ff4bdc2d3d1c8b4581"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 5,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "55d355e64bdc2d962f8b4569"
+  },
+  "30a8930f153e0d33fca864aa": {
+    "_id": "30a8930f153e0d33fca864aa",
+    "_name": "sight_rear_rpk74m_molot_rpk74m_std",
+    "_parent": "55818ac54bdc2d5b648b456e",
+    "_type": "Item",
+    "_props": {
+      "Name": "Прицельная планка РПК-74М",
+      "ShortName": "Целик РПК-74М",
+      "Description": "Штатная прицельная планка РПК-74М.",
+      "Weight": 0.025,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Not_exist",
+      "SpawnChance": 50,
+      "CreditsPrice": 370,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/sight_rear_rpk74m_molot_rpk74m_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "sightModType": "iron",
+      "variableZoom": false,
+      "varZoomCount": 0,
+      "varZoomAdd": 0,
+      "aimingSensitivity": 0.65
+    },
+    "_proto": "55d5f46a4bdc2d1b198b4567"
+  },
+  "f3747a6a61c8578dc82df01b": {
+    "_id": "f3747a6a61c8578dc82df01b",
+    "_name": "handguard_rpk74m_molot_rpk74m_std_plastic",
+    "_parent": "55818a104bdc2db9688b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Цевье РПК-74М",
+      "ShortName": "Цевье РПК-74М",
+      "Description": "Полимерное цевье РПК-74М.",
+      "Weight": 0.26,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 20,
+      "CreditsPrice": 300,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/handguard_rpk74m_molot_rpk74m_std_plastic.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 3,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "5648ae314bdc2d3d1c8b457f"
+  },
+  "ee887c302be81c1fd0eb3c52": {
+    "_id": "ee887c302be81c1fd0eb3c52",
+    "_name": "pistolgrip_rpk74m_molot_rpk74m_std_plastic",
+    "_parent": "55818a684bdc2ddd698b456d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Пистолетная рукоятка РПК-74М",
+      "ShortName": "Рукоятка РПК-74М",
+      "Description": "Полимерная пистолетная рукоятка РПК-74М.",
+      "Weight": 0.07,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Superrare",
+      "SpawnChance": 35,
+      "CreditsPrice": 800,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/pistolgrip_rpk74m_molot_rpk74m_std_plastic.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "55d4b9964bdc2d1d4e8b456e"
+  },
+  "ad014c4137322417ef4fe168": {
+    "_id": "ad014c4137322417ef4fe168",
+    "_name": "stock_rpk74m_molot_rpk74m_std_fold",
+    "_parent": "55818a594bdc2db9688b456a",
+    "_type": "Item",
+    "_props": {
+      "Name": "Приклад РПК-74М",
+      "ShortName": "Приклад РПК-74М",
+      "Description": "Складной полимерный приклад РПК-74М.",
+      "Weight": 0.45,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 50,
+      "CreditsPrice": 900,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/stock_rpk74m_molot_rpk74m_std_fold.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -40,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 5,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "IsShoulderContact": false
+    },
+    "_proto": "5649b0fc4bdc2d17108b4588"
+  },
+  "8b5e00e230d4f163af27daf2": {
+    "_id": "8b5e00e230d4f163af27daf2",
+    "_name": "muzzle_rpk74m_molot_std_545x39",
+    "_parent": "550aa4bf4bdc2dd6348b456b",
+    "_type": "Item",
+    "_props": {
+      "Name": "Пламегаситель РПК-74М",
+      "ShortName": "ПГ РПК-74М",
+      "Description": "Щелевой пламегаситель РПК-74М.",
+      "Weight": 0.1,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 60,
+      "CreditsPrice": 600,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/muzzle_rpk74m_molot_std_545x39.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 5,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -5,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "modDurab": 500,
+      "muzzleModType": "brake"
+    },
+    "_proto": "544a38634bdc2d58388b4568"
+  },
+  "8a33aad86d1bdb62d19dc7c2": {
+    "_id": "8a33aad86d1bdb62d19dc7c2",
+    "_name": "bipod_rpk74m_molot_rpk74m_std",
+    "_parent": "55818afb4bdc2dde698b456d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Сошки РПК-74М",
+      "ShortName": "Сошки РПК-74М",
+      "Description": "Складные сошки РПК-74М, в сложенном положении.",
+      "Weight": 0.472,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 10,
+      "CreditsPrice": 1500,
+      "ItemSound": "generic",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/bipod_rpk74m_molot_rpk74m_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 100,
+      "ExamineExperience": 10,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": -5,
+      "Velocity": 0,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    }
+  },
+  "ef1d11223fc1541bf765b39c": {
+    "_id": "ef1d11223fc1541bf765b39c",
+    "_name": "weapon_molot_rpk74m_545x39",
+    "_parent": "5447b5f14bdc2d61278b4567",
+    "_type": "Item",
+    "_props": {
+      "Name": "Ручной пулемет Калашникова РПК-74М 5.45x39",
+      "ShortName": "РПК-74М",
+      "Description": "Модернизированный РПК-74 с полимерной фурнитурой и складным прикладом.",
+      "Weight": 3.1,
+      "BackgroundColor": "black",
+      "Width": 5,
+      "Height": 2,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 60,
+      "CreditsPrice": 10400,
+      "RepairCost": 46,
+      "ItemSound": "weap_ar",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/weapon_rpk74m_545x39_container.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 10,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_reciever",
+          "_id": "e3f3aae6a870c71994b78448",
+          "_parent": "ef1d11223fc1541bf765b39c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:6bfb6e694351dcee1926101f",
+                  "node:5649af094bdc2df8348b4586",
+                  "node:5649af884bdc2d1b2b8b4589"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_sight_rear",
+          "_id": "53626cbd87feb5f52f184aad",
+          "_parent": "ef1d11223fc1541bf765b39c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:30a8930f153e0d33fca864aa",
+                  "node:5649b0544bdc2d1b2b8b458a",
+                  "node:5649d9a14bdc2d79388b4580"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_handguard",
+          "_id": "26fc4457ba26e7b10356db0d",
+          "_parent": "ef1d11223fc1541bf765b39c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:f3747a6a61c8578dc82df01b",
+                  "node:5648ae314bdc2d3d1c8b457f",
+                  "node:5648b0744bdc2d363b8b4578",
+                  "node:5648b1504bdc2d9d488b4584",
+                  "node:57cff947245977638e6f2a19",
+                  "node:57cffd8224597763b03fc609",
+                  "node:57cffddc24597763133760c6",
+                  "node:57cffe0024597763b03fc60b",
+                  "node:57cffe20245977632f391a9d",
+                  "node:5648b2414bdc2d3b4c8b4578",
+                  "node:5648b4534bdc2d3d1c8b4580"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_pistol_grip",
+          "_id": "b8cb78cdb48c8a32eac3e142",
+          "_parent": "ef1d11223fc1541bf765b39c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:ee887c302be81c1fd0eb3c52",
+                  "node:5649ad3f4bdc2df8348b4585",
+                  "node:5649ade84bdc2d1b2b8b4587",
+                  "node:57e3dba62459770f0c32322b",
+                  "node:5649ae4a4bdc2d1b2b8b4588"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_stock",
+          "_id": "b896ff6704f42ce758b00046",
+          "_parent": "ef1d11223fc1541bf765b39c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:ad014c4137322417ef4fe168"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_muzzle",
+          "_id": "bc24b044f139023a70de36e2",
+          "_parent": "ef1d11223fc1541bf765b39c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:8b5e00e230d4f163af27daf2",
+                  "node:5649aa744bdc2ded0b8b457e",
+                  "node:5649ab884bdc2ded0b8b457f",
+                  "node:57dc324a24597759501edc20",
+                  "node:564caa3d4bdc2d17108b458e"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_bipod",
+          "_id": "adf99b0d28acb1b74f244503",
+          "_parent": "ef1d11223fc1541bf765b39c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:8a33aad86d1bdb62d19dc7c2"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_magazine",
+          "_id": "253f05cfe314f9841b090a9e",
+          "_parent": "ef1d11223fc1541bf765b39c",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "node:55d481904bdc2d8c2f8b456a",
+                  "node:564ca9df4bdc2d35148b4569",
+                  "node:564ca99c4bdc2d16268b4589",
+                  "node:55d480c04bdc2d1d4e8b456a",
+                  "node:55d482194bdc2d1d4e8b456b",
+                  "node:55d4837c4bdc2d1d4e8b456c",
+                  "node:f973c258d0f44f3187134719",
+                  "node:5204d43f572d32c80ef5c9ae",
+                  "node:c6584bf84d6838367d155839"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c394bdc2dae468b4577"
+        }
+      ],
+      "weapClass": "assaultRifle",
+      "weapUseType": "primary",
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ],
+      "ammoCaliber": "Caliber545x39",
+      "Durability": 100,
+      "MaxDurability": 100,
+      "OperatingResource": 5000,
+      "RepairComplexity": 0,
+      "durabSpawnMin": 25,
+      "durabSpawnMax": 75,
+      "isFastReload": true,
+      "RecoilForceUp": 70,
+      "RecoilForceBack": 240,
+      "Convergence": 1.5,
+      "RecoilAngle": 90,
+      "RecolDispersion": 25,
+      "bFirerate": 600,
+      "Ergonomics": 11,
+      "bEffDist": 800,
+      "bHearDist": 80,
+      "isChamberLoad": true,
+      "chamberAmmoCount": 1,
+      "isBoltCatch": false,
+      "defMagType": "node:55d481904bdc2d8c2f8b456a",
+      "shotgunDispersion": 0,
+      "Chambers": [
+        {
+          "_name": "patron_in_weapon",
+          "_id": "c7c3d888d18b69bc9e9c0d3b",
+          "_parent": "ef1d11223fc1541bf765b39c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:56dfef82d2720bbd668b4567",
+                  "node:56dff026d2720bb8668b4567",
+                  "node:56dff061d2720bb5668b4567",
+                  "node:56dff0bed2720bb0668b4567",
+                  "node:56dff216d2720bbd668b4568",
+                  "node:56dff2ced2720bb4668b4567",
+                  "node:56dff338d2720bbd668b4569",
+                  "node:56dff3afd2720bba668b4567",
+                  "node:56dff421d2720b5f5a8b4567",
+                  "node:56dff4a2d2720bbd668b456a",
+                  "node:56dff4ecd2720b5f5a8b4568"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d4af244bdc2d962f8b4571"
+        }
+      ],
+      "CameraRecoil": 0.2,
+      "ReloadMode": "ExternalMagazine",
+      "CenterOfImpact": 0,
+      "Velocity": 0,
+      "AimPlane": 0.19,
+      "DeviationCurve": 1,
+      "DeviationMax": 100
+    },
+    "_proto": "5447a9cd4bdc2dbd208b4567"
+  },
+  "2ccef2820390e9ab09fbfc95": {
+    "_id": "2ccef2820390e9ab09fbfc95",
+    "_name": "reciever_mpikm_suhl_mpikm_std",
+    "_parent": "55818a304bdc2db5418b457d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Крышка ствольной коробки MPi-KM",
+      "ShortName": "Крышка MPi-KM",
+      "Description": "Штатная крышка ствольной коробки MPi-KM.",
+      "Weight": 0.088,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 20,
+      "CreditsPrice": 400,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/reciever_mpikm_suhl_mpikm_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_mount",
+          "_id": "3b8f6e65308b6e670dc9dcb0",
+          "_parent": "2ccef2820390e9ab09fbfc95",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:5648b6ff4bdc2d3d1c8b4581"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 5,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "55d355e64bdc2d962f8b4569"
+  },
+  "e5bbecc9f598e3d27ed816a0": {
+    "_id": "e5bbecc9f598e3d27ed816a0",
+    "_name": "sight_rear_mpikm_suhl_mpikm_std",
+    "_parent": "55818ac54bdc2d5b648b456e",
+    "_type": "Item",
+    "_props": {
+      "Name": "Прицельная планка MPi-KM",
+      "ShortName": "Целик MPi-KM",
+      "Description": "Штатная прицельная планка MPi-KM.",
+      "Weight": 0.025,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Not_exist",
+      "SpawnChance": 50,
+      "CreditsPrice": 370,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/sight_rear_mpikm_suhl_mpikm_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "sightModType": "iron",
+      "variableZoom": false,
+      "varZoomCount": 0,
+      "varZoomAdd": 0,
+      "aimingSensitivity": 0.65
+    },
+    "_proto": "55d5f46a4bdc2d1b198b4567"
+  },
+  "a90b86f4f2173e2f3aeb07eb": {
+    "_id": "a90b86f4f2173e2f3aeb07eb",
+    "_name": "handguard_mpikm_suhl_mpikm_std_plastic",
+    "_parent": "55818a104bdc2db9688b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Цевье MPi-KM",
+      "ShortName": "Цевье MPi-KM",
+      "Description": "Бакелитовое цевье MPi-KM.",
+      "Weight": 0.26,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 20,
+      "CreditsPrice": 300,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/handguard_mpikm_suhl_mpikm_std_plastic.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 3,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "5648ae314bdc2d3d1c8b457f"
+  },
+  "a0f4ca33776e509ad97b644a": {
+    "_id": "a0f4ca33776e509ad97b644a",
+    "_name": "pistolgrip_mpikm_suhl_mpikm_std_plastic",
+    "_parent": "55818a684bdc2ddd698b456d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Пистолетная рукоятка MPi-KM",
+      "ShortName": "Рукоятка MPi-KM",
+      "Description": "Бакелитовая пистолетная рукоятка MPi-KM.",
+      "Weight": 0.07,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Superrare",
+      "SpawnChance": 35,
+      "CreditsPrice": 800,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/pistolgrip_mpikm_suhl_mpikm_std_plastic.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "55d4b9964bdc2d1d4e8b456e"
+  },
+  "a8beaaa3f55663f5ef2d449e": {
+    "_id": "a8beaaa3f55663f5ef2d449e",
+    "_name": "stock_mpikm_suhl_mpikms_std_fold",
+    "_parent": "55818a594bdc2db9688b456a",
+    "_type": "Item",
+    "_props": {
+      "Name": "Приклад MPi-KM",
+      "ShortName": "Приклад MPi-KM",
+      "Description": "Складной проволочный приклад MPi-KMS.",
+      "Weight": 0.45,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 50,
+      "CreditsPrice": 900,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/stock_mpikm_suhl_mpikms_std_fold.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -40,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 5,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "IsShoulderContact": false
+    },
+    "_proto": "5649b0fc4bdc2d17108b4588"
+  },
+  "565829ebc877c1c0cb6dec6f": {
+    "_id": "565829ebc877c1c0cb6dec6f",
+    "_name": "mag_mpikm_suhl_std_762x39_30",
+    "_parent": "5448bc234bdc2d3c308b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Магазин АК 7.62x39 на 30 патронов, сталь",
+      "ShortName": "АК 7.62 30п",
+      "Description": "30-зарядный ребристый стальной магазин под патрон 7.62x39. Подходит к MPi-KMS и Zastava M70.",
+      "Weight": 0.215,
+      "BackgroundColor": "yellow",
+      "Width": 1,
+      "Height": 2,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 70,
+      "CreditsPrice": 2700,
+      "ItemSound": "mag_plastic",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/mag_mpikm_suhl_std_762x39_30.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 25,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": -3,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "magAnimationIndex": 0,
+      "Cartridges": [
+        {
+          "_name": "cartridges",
+          "_id": "7666398f046fbb70f486089c",
+          "_parent": "565829ebc877c1c0cb6dec6f",
+          "_max_count": 30,
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:5656d7c34bdc2d9d198b4587"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "CanFast": false,
+      "CanHit": false,
+      "CanAdmin": false
+    },
+    "_proto": "55802d5f4bdc2dac148b458e"
+  },
+  "f6f09f5edc6041664bded6cb": {
+    "_id": "f6f09f5edc6041664bded6cb",
+    "_name": "muzzle_mpikm_suhl_std_762x39",
+    "_parent": "550aa4bf4bdc2dd6348b456b",
+    "_type": "Item",
+    "_props": {
+      "Name": "Пламегаситель MPi-KM",
+      "ShortName": "ПГ MPi-KM",
+      "Description": "Пламегаситель MPi-KM.",
+      "Weight": 0.1,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 60,
+      "CreditsPrice": 600,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/muzzle_mpikm_suhl_std_762x39.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 5,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -5,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "modDurab": 500,
+      "muzzleModType": "brake"
+    },
+    "_proto": "544a38634bdc2d58388b4568"
+  },
+  "f951f20410a560d7bf4c342d": {
+    "_id": "f951f20410a560d7bf4c342d",
+    "_name": "weapon_suhl_mpikms_762x39",
+    "_parent": "5447b5f14bdc2d61278b4567",
+    "_type": "Item",
+    "_props": {
+      "Name": "Автомат MPi-KMS 7.62x39",
+      "ShortName": "MPi-KMS",
+      "Description": "Восточногерманский вариант АКМ с бакелитовой фурнитурой и складным проволочным прикладом под патрон 7.62x39.",
+      "Weight": 2.2,
+      "BackgroundColor": "black",
+      "Width": 4,
+      "Height": 2,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 60,
+      "CreditsPrice": 9000,
+      "RepairCost": 46,
+      "ItemSound": "weap_ar",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/weapon_mpikm_762x39_container.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 10,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_reciever",
+          "_id": "272ceccfacbf7e0cc72ae880",
+          "_parent": "f951f20410a560d7bf4c342d",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:2ccef2820390e9ab09fbfc95",
+                  "node:5649af094bdc2df8348b4586",
+                  "node:5649af884bdc2d1b2b8b4589"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_sight_rear",
+          "_id": "23a86c977521ea3e83fe2328",
+          "_parent": "f951f20410a560d7bf4c342d",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:e5bbecc9f598e3d27ed816a0",
+                  "node:5649b0544bdc2d1b2b8b458a",
+                  "node:5649d9a14bdc2d79388b4580"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_handguard",
+          "_id": "694ea1299854b644a9d2e5c8",
+          "_parent": "f951f20410a560d7bf4c342d",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:a90b86f4f2173e2f3aeb07eb",
+                  "node:5648ae314bdc2d3d1c8b457f",
+                  "node:5648b0744bdc2d363b8b4578",
+                  "node:5648b1504bdc2d9d488b4584",
+                  "node:57cff947245977638e6f2a19",
+                  "node:57cffd8224597763b03fc609",
+                  "node:57cffddc24597763133760c6",
+                  "node:57cffe0024597763b03fc60b",
+                  "node:57cffe20245977632f391a9d",
+                  "node:5648b2414bdc2d3b4c8b4578",
+                  "node:5648b4534bdc2d3d1c8b4580"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_pistol_grip",
+          "_id": "a5db56c43113a2dc47a17592",
+          "_parent": "f951f20410a560d7bf4c342d",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:a0f4ca33776e509ad97b644a",
+                  "node:5649ad3f4bdc2df8348b4585",
+                  "node:5649ade84bdc2d1b2b8b4587",
+                  "node:57e3dba62459770f0c32322b",
+                  "node:5649ae4a4bdc2d1b2b8b4588"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_stock",
+          "_id": "4a99efb0178687499cb4c675",
+          "_parent": "f951f20410a560d7bf4c342d",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:a8beaaa3f55663f5ef2d449e"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_magazine",
+          "_id": "8b02ecd44a8c2d4963312382",
+          "_parent": "f951f20410a560d7bf4c342d",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "node:565829ebc877c1c0cb6dec6f"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c394bdc2dae468b4577"
+        },
+        {
+          "_name": "mod_muzzle",
+          "_id": "61a90e8dd12421a67ed0fceb",
+          "_parent": "f951f20410a560d7bf4c342d",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:f6f09f5edc6041664bded6cb",
+                  "node:5649ab884bdc2ded0b8b457f"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "weapClass": "assaultRifle",
+      "weapUseType": "primary",
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ],
+      "ammoCaliber": "Caliber762x39",
+      "Durability": 100,
+      "MaxDurability": 100,
+      "OperatingResource": 5000,
+      "RepairComplexity": 0,
+      "durabSpawnMin": 25,
+      "durabSpawnMax": 75,
+      "isFastReload": true,
+      "RecoilForceUp": 125,
+      "RecoilForceBack": 340,
+      "Convergence": 1.5,
+      "RecoilAngle": 90,
+      "RecolDispersion": 25,
+      "bFirerate": 600,
+      "Ergonomics": 16,
+      "bEffDist": 400,
+      "bHearDist": 80,
+      "isChamberLoad": true,
+      "chamberAmmoCount": 1,
+      "isBoltCatch": false,
+      "defMagType": "node:565829ebc877c1c0cb6dec6f",
+      "shotgunDispersion": 0,
+      "Chambers": [
+        {
+          "_name": "patron_in_weapon",
+          "_id": "66896b7de69bdd744977c623",
+          "_parent": "f951f20410a560d7bf4c342d",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:5656d7c34bdc2d9d198b4587"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d4af244bdc2d962f8b4571"
+        }
+      ],
+      "CameraRecoil": 0.2,
+      "ReloadMode": "ExternalMagazine",
+      "CenterOfImpact": 0,
+      "Velocity": 0,
+      "AimPlane": 0.19,
+      "DeviationCurve": 1,
+      "DeviationMax": 100
+    },
+    "_proto": "5447a9cd4bdc2dbd208b4567"
+  },
+  "94dfa7ca7d5d29886ce5c94e": {
+    "_id": "94dfa7ca7d5d29886ce5c94e",
+    "_name": "reciever_ak12_izhmash_ak12_std",
+    "_parent": "55818a304bdc2db5418b457d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Крышка ствольной коробки АК-12 с планкой",
+      "ShortName": "Крышка АК-12",
+      "Description": "Крышка ствольной коробки АК-12 с планкой Пикатинни.",
+      "Weight": 0.215,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Superrare",
+      "SpawnChance": 10,
+      "CreditsPrice": 2400,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/reciever_ak12_izhmash_ak12_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "c87e7344280395107dadb4c2",
+          "_parent": "94dfa7ca7d5d29886ce5c94e",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:57ac965c24597706be5f975c",
+                  "node:57aca93d2459771f2c7e26db",
+                  "node:544a3f024bdc2d1d388b4568",
+                  "node:544a3a774bdc2d3a388b4567",
+                  "node:57adff4f24597737f373b6e6",
+                  "node:570fd79bd2720bc7458b4583",
+                  "node:570fd6c2d2720bc6458b457f",
+                  "node:558022b54bdc2dac148b458d",
+                  "node:57655f7d2459777aa2064c85",
+                  "node:576697f22459770ab53cf5f6",
+                  "node:576697fd2459770ab2362162",
+                  "node:570fd721d2720bc5458b4596",
+                  "node:560d3b2d4bdc2d773f8b4573",
+                  "node:57ae0171245977343c27bfcf",
+                  "node:544a39de4bdc2d24388b4567",
+                  "node:56ea70acd2720b844b8b4594",
+                  "node:544a3d0a4bdc2d1b388b4567",
+                  "node:577d128124597739d65d0e56",
+                  "node:6a1f00020000000000000004",
+                  "node:6a1f00020000000000000005",
+                  "node:6a1f00020000000000000006"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_sight_rear",
+          "_id": "83e9307511280366bd40cd4e",
+          "_parent": "94dfa7ca7d5d29886ce5c94e",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:8c2727d44ca495af93133e57"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": -5,
+      "Velocity": 0,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "5649af094bdc2df8348b4586"
+  },
+  "8c2727d44ca495af93133e57": {
+    "_id": "8c2727d44ca495af93133e57",
+    "_name": "sight_rear_ak12_izhmash_ak12_std",
+    "_parent": "55818ac54bdc2d5b648b456e",
+    "_type": "Item",
+    "_props": {
+      "Name": "Целик АК-12",
+      "ShortName": "Целик АК-12",
+      "Description": "Съемный диоптрический целик АК-12.",
+      "Weight": 0.025,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Not_exist",
+      "SpawnChance": 50,
+      "CreditsPrice": 370,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/sight_rear_ak12_izhmash_ak12_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "sightModType": "iron",
+      "variableZoom": false,
+      "varZoomCount": 0,
+      "varZoomAdd": 0,
+      "aimingSensitivity": 0.65
+    },
+    "_proto": "55d5f46a4bdc2d1b198b4567"
+  },
+  "0e02bb8152454a7ef8ecb960": {
+    "_id": "0e02bb8152454a7ef8ecb960",
+    "_name": "handguard_ak12_izhmash_ak12_std",
+    "_parent": "55818a104bdc2db9688b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Цевье АК-12",
+      "ShortName": "Цевье АК-12",
+      "Description": "Цевье АК-12 с планками сверху, снизу и по бокам.",
+      "Weight": 0.26,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Superrare",
+      "SpawnChance": 12,
+      "CreditsPrice": 3600,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 3,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_foregrip",
+          "_id": "1a2a6397c9b18a8030f9e9fb",
+          "_parent": "0e02bb8152454a7ef8ecb960",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:558032574bdc2d89578b458a",
+                  "node:558032614bdc2de7118b4585"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_scope",
+          "_id": "692a773287dcb7a013dbe658",
+          "_parent": "0e02bb8152454a7ef8ecb960",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:570fd79bd2720bc7458b4583",
+                  "node:570fd6c2d2720bc6458b457f",
+                  "node:558022b54bdc2dac148b458d",
+                  "node:57655f7d2459777aa2064c85",
+                  "node:576697f22459770ab53cf5f6",
+                  "node:576697fd2459770ab2362162",
+                  "node:570fd721d2720bc5458b4596",
+                  "node:560d3b2d4bdc2d773f8b4573",
+                  "node:57ae0171245977343c27bfcf",
+                  "node:544a39de4bdc2d24388b4567",
+                  "node:57fd23e32459772d0805bcf1",
+                  "node:544909bb4bdc2d6f028b4577",
+                  "node:5649a2464bdc2d91118b45a8",
+                  "node:6a1f00020000000000000004",
+                  "node:6a1f00020000000000000005",
+                  "node:6a1f00020000000000000006"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_tactical_001",
+          "_id": "b2ceb7897f29b0b44f687291",
+          "_parent": "0e02bb8152454a7ef8ecb960",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:57fd23e32459772d0805bcf1",
+                  "node:544909bb4bdc2d6f028b4577",
+                  "node:56def37dd2720bec348b456a",
+                  "node:560d657b4bdc2da74d8b4572",
+                  "node:57d17e212459775a1179a0f5"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_tactical_002",
+          "_id": "98e4f8b8e1b53fcdf1296c71",
+          "_parent": "0e02bb8152454a7ef8ecb960",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:57fd23e32459772d0805bcf1",
+                  "node:544909bb4bdc2d6f028b4577",
+                  "node:56def37dd2720bec348b456a",
+                  "node:560d657b4bdc2da74d8b4572",
+                  "node:57d17e212459775a1179a0f5"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -1.25,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 3,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "5648b2414bdc2d3b4c8b4578"
+  },
+  "8a0933bb0777f32347aefa02": {
+    "_id": "8a0933bb0777f32347aefa02",
+    "_name": "pistolgrip_ak12_izhmash_ak12_std",
+    "_parent": "55818a684bdc2ddd698b456d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Пистолетная рукоятка АК-12",
+      "ShortName": "Рукоятка АК-12",
+      "Description": "Эргономичная рукоятка АК-12 с пеналом.",
+      "Weight": 0.065,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 35,
+      "CreditsPrice": 900,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/pistolgrip_ak12_izhmash_ak12_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "5649ad3f4bdc2df8348b4585"
+  },
+  "700c54b8cda310af49a2a70d": {
+    "_id": "700c54b8cda310af49a2a70d",
+    "_name": "stock_ak12_izhmash_ak12_std",
+    "_parent": "55818a594bdc2db9688b456a",
+    "_type": "Item",
+    "_props": {
+      "Name": "Приклад АК-12",
+      "ShortName": "Приклад АК-12",
+      "Description": "Складной регулируемый приклад АК-12.",
+      "Weight": 0.35,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 20,
+      "CreditsPrice": 1500,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/stock_ak12_izhmash_ak12_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -41,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 6,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "IsShoulderContact": false
+    },
+    "_proto": "55d4ae6c4bdc2d8b2f8b456e"
+  },
+  "f973c258d0f44f3187134719": {
+    "_id": "f973c258d0f44f3187134719",
+    "_name": "mag_ak12_izhmash_std_545x39_30",
+    "_parent": "5448bc234bdc2d3c308b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Магазин АК-12 5.45x39 на 30 патронов",
+      "ShortName": "АК-12 5.45",
+      "Description": "30-зарядный полимерный магазин АК-12 с окнами контроля патронов.",
+      "Weight": 0.215,
+      "BackgroundColor": "yellow",
+      "Width": 1,
+      "Height": 2,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 70,
+      "CreditsPrice": 2400,
+      "ItemSound": "mag_plastic",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/mag_ak12_izhmash_std_545x39_30.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 25,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": -3,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "magAnimationIndex": 0,
+      "Cartridges": [
+        {
+          "_name": "cartridges",
+          "_id": "2bdcb0ef3190812e1da16ef9",
+          "_parent": "f973c258d0f44f3187134719",
+          "_max_count": 30,
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:56dfef82d2720bbd668b4567",
+                  "node:56dff026d2720bb8668b4567",
+                  "node:56dff061d2720bb5668b4567",
+                  "node:56dff0bed2720bb0668b4567",
+                  "node:56dff216d2720bbd668b4568",
+                  "node:56dff2ced2720bb4668b4567",
+                  "node:56dff338d2720bbd668b4569",
+                  "node:56dff3afd2720bba668b4567",
+                  "node:56dff421d2720b5f5a8b4567",
+                  "node:56dff4a2d2720bbd668b456a",
+                  "node:56dff4ecd2720b5f5a8b4568"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "CanFast": false,
+      "CanHit": false,
+      "CanAdmin": false
+    },
+    "_proto": "55802d5f4bdc2dac148b458e"
+  },
+  "b3af664f7bc4480a584c0607": {
+    "_id": "b3af664f7bc4480a584c0607",
+    "_name": "muzzle_ak12_izhmash_std_545x39",
+    "_parent": "550aa4bf4bdc2dd6348b456b",
+    "_type": "Item",
+    "_props": {
+      "Name": "Дульный тормоз АК-12 5.45x39",
+      "ShortName": "ДТК АК-12",
+      "Description": "Дульный тормоз-компенсатор АК-12.",
+      "Weight": 0.1,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 60,
+      "CreditsPrice": 600,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/muzzle_ak12_izhmash_std_545x39.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 5,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -5,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "modDurab": 500,
+      "muzzleModType": "brake"
+    },
+    "_proto": "544a38634bdc2d58388b4568"
+  },
+  "d2f598e031e284cdfcc951e3": {
+    "_id": "d2f598e031e284cdfcc951e3",
+    "_name": "weapon_izhmash_ak12_545x39",
+    "_parent": "5447b5f14bdc2d61278b4567",
+    "_type": "Item",
+    "_props": {
+      "Name": "Автомат Калашникова АК-12 5.45x39",
+      "ShortName": "АК-12",
+      "Description": "АК-12 образца 2017 года со складным регулируемым прикладом и планками для навесного оборудования.",
+      "Weight": 2.1,
+      "BackgroundColor": "black",
+      "Width": 5,
+      "Height": 2,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 60,
+      "CreditsPrice": 9600,
+      "RepairCost": 46,
+      "ItemSound": "weap_ar",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/weapon_ak12_545x39_container.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 10,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_reciever",
+          "_id": "d6cd87e44484a53751436d3a",
+          "_parent": "d2f598e031e284cdfcc951e3",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:94dfa7ca7d5d29886ce5c94e"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_handguard",
+          "_id": "1e716cd0317aec05bc4ef618",
+          "_parent": "d2f598e031e284cdfcc951e3",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:0e02bb8152454a7ef8ecb960"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_pistol_grip",
+          "_id": "18f70a17f537b6fb7e9b7e1f",
+          "_parent": "d2f598e031e284cdfcc951e3",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:8a0933bb0777f32347aefa02",
+                  "node:5649ad3f4bdc2df8348b4585",
+                  "node:5649ade84bdc2d1b2b8b4587",
+                  "node:57e3dba62459770f0c32322b",
+                  "node:5649ae4a4bdc2d1b2b8b4588"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_stock",
+          "_id": "ebbed9a47e0ff7dd6178aa32",
+          "_parent": "d2f598e031e284cdfcc951e3",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:700c54b8cda310af49a2a70d"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_magazine",
+          "_id": "9a6836710971b4f57efdc679",
+          "_parent": "d2f598e031e284cdfcc951e3",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "node:f973c258d0f44f3187134719",
+                  "node:564ca9df4bdc2d35148b4569",
+                  "node:564ca99c4bdc2d16268b4589",
+                  "node:55d480c04bdc2d1d4e8b456a",
+                  "node:55d481904bdc2d8c2f8b456a",
+                  "node:55d482194bdc2d1d4e8b456b",
+                  "node:55d4837c4bdc2d1d4e8b456c",
+                  "node:5204d43f572d32c80ef5c9ae",
+                  "node:c6584bf84d6838367d155839"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c394bdc2dae468b4577"
+        },
+        {
+          "_name": "mod_muzzle",
+          "_id": "40e9dde9a22017972dd798b6",
+          "_parent": "d2f598e031e284cdfcc951e3",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:b3af664f7bc4480a584c0607",
+                  "node:5649aa744bdc2ded0b8b457e",
+                  "node:5649ab884bdc2ded0b8b457f",
+                  "node:57dc324a24597759501edc20",
+                  "node:564caa3d4bdc2d17108b458e"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "weapClass": "assaultRifle",
+      "weapUseType": "primary",
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ],
+      "ammoCaliber": "Caliber545x39",
+      "Durability": 100,
+      "MaxDurability": 100,
+      "OperatingResource": 5000,
+      "RepairComplexity": 0,
+      "durabSpawnMin": 25,
+      "durabSpawnMax": 75,
+      "isFastReload": true,
+      "RecoilForceUp": 88,
+      "RecoilForceBack": 270,
+      "Convergence": 1.5,
+      "RecoilAngle": 90,
+      "RecolDispersion": 25,
+      "bFirerate": 700,
+      "Ergonomics": 21,
+      "bEffDist": 650,
+      "bHearDist": 80,
+      "isChamberLoad": true,
+      "chamberAmmoCount": 1,
+      "isBoltCatch": false,
+      "defMagType": "node:f973c258d0f44f3187134719",
+      "shotgunDispersion": 0,
+      "Chambers": [
+        {
+          "_name": "patron_in_weapon",
+          "_id": "2df3f428dece792872584e60",
+          "_parent": "d2f598e031e284cdfcc951e3",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:56dfef82d2720bbd668b4567",
+                  "node:56dff026d2720bb8668b4567",
+                  "node:56dff061d2720bb5668b4567",
+                  "node:56dff0bed2720bb0668b4567",
+                  "node:56dff216d2720bbd668b4568",
+                  "node:56dff2ced2720bb4668b4567",
+                  "node:56dff338d2720bbd668b4569",
+                  "node:56dff3afd2720bba668b4567",
+                  "node:56dff421d2720b5f5a8b4567",
+                  "node:56dff4a2d2720bbd668b456a",
+                  "node:56dff4ecd2720b5f5a8b4568"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d4af244bdc2d962f8b4571"
+        }
+      ],
+      "CameraRecoil": 0.2,
+      "ReloadMode": "ExternalMagazine",
+      "CenterOfImpact": 0,
+      "Velocity": 0,
+      "AimPlane": 0.19,
+      "DeviationCurve": 1,
+      "DeviationMax": 100
+    },
+    "_proto": "5447a9cd4bdc2dbd208b4567"
+  },
+  "3cd81ba78f633c2556de3a10": {
+    "_id": "3cd81ba78f633c2556de3a10",
+    "_name": "reciever_m70_zastava_m70_std",
+    "_parent": "55818a304bdc2db5418b457d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Крышка ствольной коробки Zastava M70",
+      "ShortName": "Крышка M70",
+      "Description": "Крышка ствольной коробки Zastava M70.",
+      "Weight": 0.088,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 20,
+      "CreditsPrice": 400,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/reciever_m70_zastava_m70_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_mount",
+          "_id": "e6f03df9c01ef1eedd6ff1ff",
+          "_parent": "3cd81ba78f633c2556de3a10",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:5648b6ff4bdc2d3d1c8b4581"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 5,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "55d355e64bdc2d962f8b4569"
+  },
+  "0904b08feed2e4cff1eec6a5": {
+    "_id": "0904b08feed2e4cff1eec6a5",
+    "_name": "sight_rear_m70_zastava_m70_std",
+    "_parent": "55818ac54bdc2d5b648b456e",
+    "_type": "Item",
+    "_props": {
+      "Name": "Прицельная планка Zastava M70",
+      "ShortName": "Целик M70",
+      "Description": "Прицельная планка Zastava M70.",
+      "Weight": 0.025,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Not_exist",
+      "SpawnChance": 50,
+      "CreditsPrice": 370,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/sight_rear_m70_zastava_m70_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "sightModType": "iron",
+      "variableZoom": false,
+      "varZoomCount": 0,
+      "varZoomAdd": 0,
+      "aimingSensitivity": 0.65
+    },
+    "_proto": "55d5f46a4bdc2d1b198b4567"
+  },
+  "2352ba9d8bf73a60edaed547": {
+    "_id": "2352ba9d8bf73a60edaed547",
+    "_name": "handguard_m70_zastava_m70_std_wood",
+    "_parent": "55818a104bdc2db9688b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Цевье Zastava M70",
+      "ShortName": "Цевье M70",
+      "Description": "Цевье Zastava M70.",
+      "Weight": 0.26,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 20,
+      "CreditsPrice": 300,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 3,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "5648ae314bdc2d3d1c8b457f"
+  },
+  "28f20f17094129bec694c6e7": {
+    "_id": "28f20f17094129bec694c6e7",
+    "_name": "pistolgrip_m70_zastava_m70_std_plastic",
+    "_parent": "55818a684bdc2ddd698b456d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Пистолетная рукоятка Zastava M70",
+      "ShortName": "Рукоятка M70",
+      "Description": "Пистолетная рукоятка Zastava M70.",
+      "Weight": 0.07,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Superrare",
+      "SpawnChance": 35,
+      "CreditsPrice": 700,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/pistolgrip_m70_zastava_m70_std_plastic.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "55d4b9964bdc2d1d4e8b456e"
+  },
+  "0e8e28b5e04bc4c5f8b9985b": {
+    "_id": "0e8e28b5e04bc4c5f8b9985b",
+    "_name": "stock_m70_zastava_m70_std_wood",
+    "_parent": "55818a594bdc2db9688b456a",
+    "_type": "Item",
+    "_props": {
+      "Name": "Приклад Zastava M70",
+      "ShortName": "Приклад M70",
+      "Description": "Приклад Zastava M70.",
+      "Weight": 0.45,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 50,
+      "CreditsPrice": 800,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/stock_m70_zastava_m70_std_wood.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -40,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 5,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "IsShoulderContact": false
+    },
+    "_proto": "5649b0fc4bdc2d17108b4588"
+  },
+  "0f7ffdb93d71f4d8e88468de": {
+    "_id": "0f7ffdb93d71f4d8e88468de",
+    "_name": "muzzle_m70_zastava_std_762x39",
+    "_parent": "550aa4bf4bdc2dd6348b456b",
+    "_type": "Item",
+    "_props": {
+      "Name": "Дульная гайка Zastava M70",
+      "ShortName": "Гайка M70",
+      "Description": "Дульная гайка Zastava M70.",
+      "Weight": 0.1,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 60,
+      "CreditsPrice": 200,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/muzzle_m70_zastava_std_762x39.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 5,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -5,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "modDurab": 500,
+      "muzzleModType": "brake"
+    },
+    "_proto": "544a38634bdc2d58388b4568"
+  },
+  "64da47b0e1b2ba0a200b115f": {
+    "_id": "64da47b0e1b2ba0a200b115f",
+    "_name": "weapon_zastava_m70_762x39",
+    "_parent": "5447b5f14bdc2d61278b4567",
+    "_type": "Item",
+    "_props": {
+      "Name": "Автомат Zastava M70 7.62x39",
+      "ShortName": "M70",
+      "Description": "Югославский вариант автомата Калашникова с деревянным цевьем и постоянным прикладом под патрон 7.62x39.",
+      "Weight": 2.5,
+      "BackgroundColor": "black",
+      "Width": 5,
+      "Height": 2,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 60,
+      "CreditsPrice": 8800,
+      "RepairCost": 46,
+      "ItemSound": "weap_ar",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/weapon_m70_762x39_container.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 10,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_reciever",
+          "_id": "1d0b9fde07adaab197efda82",
+          "_parent": "64da47b0e1b2ba0a200b115f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:3cd81ba78f633c2556de3a10",
+                  "node:5649af094bdc2df8348b4586",
+                  "node:5649af884bdc2d1b2b8b4589"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_sight_rear",
+          "_id": "980b623cee6ed25bc50a91e2",
+          "_parent": "64da47b0e1b2ba0a200b115f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:0904b08feed2e4cff1eec6a5",
+                  "node:5649b0544bdc2d1b2b8b458a",
+                  "node:5649d9a14bdc2d79388b4580"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_handguard",
+          "_id": "f2b207f7eae45e6ca9c6c944",
+          "_parent": "64da47b0e1b2ba0a200b115f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:2352ba9d8bf73a60edaed547",
+                  "node:5648ae314bdc2d3d1c8b457f",
+                  "node:5648b0744bdc2d363b8b4578",
+                  "node:5648b1504bdc2d9d488b4584",
+                  "node:57cff947245977638e6f2a19",
+                  "node:57cffd8224597763b03fc609",
+                  "node:57cffddc24597763133760c6",
+                  "node:57cffe0024597763b03fc60b",
+                  "node:57cffe20245977632f391a9d",
+                  "node:5648b2414bdc2d3b4c8b4578",
+                  "node:5648b4534bdc2d3d1c8b4580"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_pistol_grip",
+          "_id": "be99778e8d1b6cfc416314a7",
+          "_parent": "64da47b0e1b2ba0a200b115f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:28f20f17094129bec694c6e7",
+                  "node:5649ad3f4bdc2df8348b4585",
+                  "node:5649ade84bdc2d1b2b8b4587",
+                  "node:57e3dba62459770f0c32322b",
+                  "node:5649ae4a4bdc2d1b2b8b4588"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_stock",
+          "_id": "702f3786ee42b95985150783",
+          "_parent": "64da47b0e1b2ba0a200b115f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:0e8e28b5e04bc4c5f8b9985b"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_muzzle",
+          "_id": "449945b6742e7df01a09a69e",
+          "_parent": "64da47b0e1b2ba0a200b115f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:0f7ffdb93d71f4d8e88468de",
+                  "node:5649ab884bdc2ded0b8b457f"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_magazine",
+          "_id": "9bdd44e00beb87adaea92636",
+          "_parent": "64da47b0e1b2ba0a200b115f",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "node:565829ebc877c1c0cb6dec6f"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c394bdc2dae468b4577"
+        }
+      ],
+      "weapClass": "assaultRifle",
+      "weapUseType": "primary",
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ],
+      "ammoCaliber": "Caliber762x39",
+      "Durability": 100,
+      "MaxDurability": 100,
+      "OperatingResource": 5000,
+      "RepairComplexity": 0,
+      "durabSpawnMin": 25,
+      "durabSpawnMax": 75,
+      "isFastReload": true,
+      "RecoilForceUp": 120,
+      "RecoilForceBack": 325,
+      "Convergence": 1.5,
+      "RecoilAngle": 90,
+      "RecolDispersion": 25,
+      "bFirerate": 620,
+      "Ergonomics": 15,
+      "bEffDist": 400,
+      "bHearDist": 80,
+      "isChamberLoad": true,
+      "chamberAmmoCount": 1,
+      "isBoltCatch": false,
+      "defMagType": "node:565829ebc877c1c0cb6dec6f",
+      "shotgunDispersion": 0,
+      "Chambers": [
+        {
+          "_name": "patron_in_weapon",
+          "_id": "b0e17ebb722ddb1dca340a2c",
+          "_parent": "64da47b0e1b2ba0a200b115f",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:5656d7c34bdc2d9d198b4587"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d4af244bdc2d962f8b4571"
+        }
+      ],
+      "CameraRecoil": 0.2,
+      "ReloadMode": "ExternalMagazine",
+      "CenterOfImpact": 0,
+      "Velocity": 0,
+      "AimPlane": 0.19,
+      "DeviationCurve": 1,
+      "DeviationMax": 100
+    },
+    "_proto": "5447a9cd4bdc2dbd208b4567"
+  },
+  "a9536a5d2e3e1c029c04c34a": {
+    "_id": "a9536a5d2e3e1c029c04c34a",
+    "_name": "reciever_beryl_fb_beryl_std",
+    "_parent": "55818a304bdc2db5418b457d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Крышка ствольной коробки Beryl",
+      "ShortName": "Beryl cover",
+      "Description": "Крышка ствольной коробки Beryl.",
+      "Weight": 0.088,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 20,
+      "CreditsPrice": 500,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/reciever_beryl_fb_beryl_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_mount",
+          "_id": "63d46cf4dc18bcc52a9dd41b",
+          "_parent": "a9536a5d2e3e1c029c04c34a",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:5648b6ff4bdc2d3d1c8b4581"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 5,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "55d355e64bdc2d962f8b4569"
+  },
+  "ec4a234798bf8419b81a14a0": {
+    "_id": "ec4a234798bf8419b81a14a0",
+    "_name": "mount_beryl_fb_posa_rail",
+    "_parent": "55818b224bdc2dde698b456f",
+    "_type": "Item",
+    "_props": {
+      "Name": "Съемная планка Пикатинни Beryl",
+      "ShortName": "Beryl rail",
+      "Description": "Съемная планка Пикатинни Beryl.",
+      "Weight": 0.04,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Not_exist",
+      "SpawnChance": 10,
+      "CreditsPrice": 2600,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/mount_beryl_fb_posa_rail.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 3,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_scope",
+          "_id": "4f7ab5cb35954d5e8138fe13",
+          "_parent": "ec4a234798bf8419b81a14a0",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:57ac965c24597706be5f975c",
+                  "node:57aca93d2459771f2c7e26db",
+                  "node:544a3f024bdc2d1d388b4568",
+                  "node:544a3a774bdc2d3a388b4567",
+                  "node:57adff4f24597737f373b6e6",
+                  "node:570fd79bd2720bc7458b4583",
+                  "node:570fd6c2d2720bc6458b457f",
+                  "node:558022b54bdc2dac148b458d",
+                  "node:57655f7d2459777aa2064c85",
+                  "node:576697f22459770ab53cf5f6",
+                  "node:576697fd2459770ab2362162",
+                  "node:570fd721d2720bc5458b4596",
+                  "node:560d3b2d4bdc2d773f8b4573",
+                  "node:57ae0171245977343c27bfcf",
+                  "node:544a39de4bdc2d24388b4567",
+                  "node:56ea70acd2720b844b8b4594",
+                  "node:544a3d0a4bdc2d1b388b4567",
+                  "node:577d128124597739d65d0e56",
+                  "node:6a1f00020000000000000004",
+                  "node:6a1f00020000000000000005",
+                  "node:6a1f00020000000000000006"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": -2,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "57a3459f245977764a01f703"
+  },
+  "f3a69b043f613b6289249e70": {
+    "_id": "f3a69b043f613b6289249e70",
+    "_name": "sight_rear_beryl_fb_beryl_std",
+    "_parent": "55818ac54bdc2d5b648b456e",
+    "_type": "Item",
+    "_props": {
+      "Name": "Прицельная планка Beryl",
+      "ShortName": "Beryl RS",
+      "Description": "Прицельная планка Beryl.",
+      "Weight": 0.025,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Not_exist",
+      "SpawnChance": 50,
+      "CreditsPrice": 370,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/sight_rear_beryl_fb_beryl_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "sightModType": "iron",
+      "variableZoom": false,
+      "varZoomCount": 0,
+      "varZoomAdd": 0,
+      "aimingSensitivity": 0.65
+    },
+    "_proto": "55d5f46a4bdc2d1b198b4567"
+  },
+  "4b894043f7eb05990f98514f": {
+    "_id": "4b894043f7eb05990f98514f",
+    "_name": "handguard_beryl_fb_quad_rail",
+    "_parent": "55818a104bdc2db9688b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Цевье Beryl с четырьмя планками",
+      "ShortName": "Beryl HG",
+      "Description": "Цевье Beryl с четырьмя планками.",
+      "Weight": 0.26,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Superrare",
+      "SpawnChance": 12,
+      "CreditsPrice": 3800,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 3,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_foregrip",
+          "_id": "811d78de02b543e763af9273",
+          "_parent": "4b894043f7eb05990f98514f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:558032574bdc2d89578b458a",
+                  "node:558032614bdc2de7118b4585"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_scope",
+          "_id": "ef262708b9bf072f9c92a91b",
+          "_parent": "4b894043f7eb05990f98514f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:570fd79bd2720bc7458b4583",
+                  "node:570fd6c2d2720bc6458b457f",
+                  "node:558022b54bdc2dac148b458d",
+                  "node:57655f7d2459777aa2064c85",
+                  "node:576697f22459770ab53cf5f6",
+                  "node:576697fd2459770ab2362162",
+                  "node:570fd721d2720bc5458b4596",
+                  "node:560d3b2d4bdc2d773f8b4573",
+                  "node:57ae0171245977343c27bfcf",
+                  "node:544a39de4bdc2d24388b4567",
+                  "node:57fd23e32459772d0805bcf1",
+                  "node:544909bb4bdc2d6f028b4577",
+                  "node:5649a2464bdc2d91118b45a8",
+                  "node:6a1f00020000000000000004",
+                  "node:6a1f00020000000000000005",
+                  "node:6a1f00020000000000000006"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_tactical_001",
+          "_id": "8e2df8c14c98366ec42335e3",
+          "_parent": "4b894043f7eb05990f98514f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:57fd23e32459772d0805bcf1",
+                  "node:544909bb4bdc2d6f028b4577",
+                  "node:56def37dd2720bec348b456a",
+                  "node:560d657b4bdc2da74d8b4572",
+                  "node:57d17e212459775a1179a0f5"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_tactical_002",
+          "_id": "b556060694c87d2955bed6b2",
+          "_parent": "4b894043f7eb05990f98514f",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:57fd23e32459772d0805bcf1",
+                  "node:544909bb4bdc2d6f028b4577",
+                  "node:56def37dd2720bec348b456a",
+                  "node:560d657b4bdc2da74d8b4572",
+                  "node:57d17e212459775a1179a0f5"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -1.25,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 3,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "5648b2414bdc2d3b4c8b4578"
+  },
+  "c7bb5c7e1e5fe26936863863": {
+    "_id": "c7bb5c7e1e5fe26936863863",
+    "_name": "pistolgrip_beryl_fb_beryl_std",
+    "_parent": "55818a684bdc2ddd698b456d",
+    "_type": "Item",
+    "_props": {
+      "Name": "Пистолетная рукоятка Beryl",
+      "ShortName": "Beryl grip",
+      "Description": "Пистолетная рукоятка Beryl.",
+      "Weight": 0.065,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 35,
+      "CreditsPrice": 900,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/pistolgrip_beryl_fb_beryl_std.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": false,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false
+    },
+    "_proto": "5649ad3f4bdc2df8348b4585"
+  },
+  "fc424a09ce2b72e9b07f65e8": {
+    "_id": "fc424a09ce2b72e9b07f65e8",
+    "_name": "stock_beryl_fb_beryl_fold",
+    "_parent": "55818a594bdc2db9688b456a",
+    "_type": "Item",
+    "_props": {
+      "Name": "Складной приклад Beryl",
+      "ShortName": "Beryl stock",
+      "Description": "Складной приклад Beryl.",
+      "Weight": 0.35,
+      "BackgroundColor": "blue",
+      "Width": 2,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 20,
+      "CreditsPrice": 1500,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/stock_beryl_fb_beryl_fold.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -41,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 6,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": true,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "IsShoulderContact": false
+    },
+    "_proto": "55d4ae6c4bdc2d8b2f8b456e"
+  },
+  "7984506670c43c7a2873d85c": {
+    "_id": "7984506670c43c7a2873d85c",
+    "_name": "mag_beryl_fb_std_556x45_30",
+    "_parent": "5448bc234bdc2d3c308b4569",
+    "_type": "Item",
+    "_props": {
+      "Name": "Магазин Beryl 5.56x45 на 30 патронов",
+      "ShortName": "Beryl 5.56",
+      "Description": "Магазин Beryl 5.56x45 на 30 патронов.",
+      "Weight": 0.215,
+      "BackgroundColor": "yellow",
+      "Width": 1,
+      "Height": 2,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 70,
+      "CreditsPrice": 2400,
+      "ItemSound": "mag_plastic",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/mag_beryl_fb_std_556x45_30.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 25,
+      "ExamineExperience": 2,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": 0,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": -3,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "magAnimationIndex": 0,
+      "Cartridges": [
+        {
+          "_name": "cartridges",
+          "_id": "6acc491d67c5a382b572b6fb",
+          "_parent": "7984506670c43c7a2873d85c",
+          "_max_count": 30,
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:54527a984bdc2d4e668b4567",
+                  "node:54527ac44bdc2d36668b4567",
+                  "node:m995"
+                ]
+              }
+            ]
+          },
+          "_proto": "5748538b2459770af276a261"
+        }
+      ],
+      "CanFast": false,
+      "CanHit": false,
+      "CanAdmin": false
+    },
+    "_proto": "55802d5f4bdc2dac148b458e"
+  },
+  "a276b02215d5e56c2a474458": {
+    "_id": "a276b02215d5e56c2a474458",
+    "_name": "muzzle_beryl_fb_std_556x45",
+    "_parent": "550aa4bf4bdc2dd6348b456b",
+    "_type": "Item",
+    "_props": {
+      "Name": "Пламегаситель Beryl 5.56x45",
+      "ShortName": "Beryl FH",
+      "Description": "Пламегаситель Beryl 5.56x45.",
+      "Weight": 0.1,
+      "BackgroundColor": "blue",
+      "Width": 1,
+      "Height": 1,
+      "StackMaxSize": 1,
+      "Rarity": "Common",
+      "SpawnChance": 60,
+      "CreditsPrice": 600,
+      "ItemSound": "mod",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/muzzle_beryl_fb_std_556x45.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 10,
+      "ExamineExperience": 5,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [],
+      "Durability": 100,
+      "Accuracy": 0,
+      "Recoil": -5,
+      "Loudness": 0,
+      "EffectiveDistance": 0,
+      "Ergonomics": 0,
+      "Velocity": 0,
+      "RaidModdable": true,
+      "ToolModdable": false,
+      "BlocksFolding": false,
+      "BlocksCollapsible": false,
+      "modDurab": 500,
+      "muzzleModType": "brake"
+    },
+    "_proto": "544a38634bdc2d58388b4568"
+  },
+  "a510f838f596bf81db09cc9c": {
+    "_id": "a510f838f596bf81db09cc9c",
+    "_name": "weapon_fb_beryl_556x45",
+    "_parent": "5447b5f14bdc2d61278b4567",
+    "_type": "Item",
+    "_props": {
+      "Name": "Автомат FB Beryl 5.56x45",
+      "ShortName": "Beryl",
+      "Description": "Польский автомат под патрон 5.56x45 NATO на базе системы Калашникова с планками на цевье, съемной верхней планкой и складным регулируемым прикладом.",
+      "Weight": 2.3,
+      "BackgroundColor": "black",
+      "Width": 5,
+      "Height": 2,
+      "StackMaxSize": 1,
+      "Rarity": "Rare",
+      "SpawnChance": 60,
+      "CreditsPrice": 9800,
+      "RepairCost": 46,
+      "ItemSound": "weap_ar",
+      "Prefab": {
+        "path": "assets/content/mods/com.fiak.kalashnikovs/items/weapon_beryl_556x45_container.bundle",
+        "rcid": ""
+      },
+      "StackObjectsCount": 1,
+      "NotShownInSlot": false,
+      "ExaminedByDefault": true,
+      "ExamineTime": 2,
+      "IsUnlootable": false,
+      "IsUndiscardable": false,
+      "IsUnsaleable": false,
+      "IsUnbuyable": false,
+      "IsUngivable": false,
+      "IsLockedafterEquip": false,
+      "LootExperience": 20,
+      "ExamineExperience": 10,
+      "HideEntrails": false,
+      "Grids": [],
+      "Slots": [
+        {
+          "_name": "mod_reciever",
+          "_id": "78fa4cf404bf63626c63a68f",
+          "_parent": "a510f838f596bf81db09cc9c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:a9536a5d2e3e1c029c04c34a"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_mount",
+          "_id": "2d19ef5b52aca3da98cd3120",
+          "_parent": "a510f838f596bf81db09cc9c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:ec4a234798bf8419b81a14a0"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_sight_rear",
+          "_id": "f6760cea8a3879bc8f02dc30",
+          "_parent": "a510f838f596bf81db09cc9c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:f3a69b043f613b6289249e70"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_handguard",
+          "_id": "08df31eae26943749533a700",
+          "_parent": "a510f838f596bf81db09cc9c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:4b894043f7eb05990f98514f"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_pistol_grip",
+          "_id": "f73783cce1362eed229f55e9",
+          "_parent": "a510f838f596bf81db09cc9c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:c7bb5c7e1e5fe26936863863"
+                ]
+              }
+            ]
+          },
+          "_required": true,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_stock",
+          "_id": "e41803bbc31da2f93b61b4fd",
+          "_parent": "a510f838f596bf81db09cc9c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:fc424a09ce2b72e9b07f65e8"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        },
+        {
+          "_name": "mod_magazine",
+          "_id": "bb669117389fc9ffd26c061f",
+          "_parent": "a510f838f596bf81db09cc9c",
+          "_props": {
+            "filters": [
+              {
+                "AnimationIndex": -1,
+                "Filter": [
+                  "node:7984506670c43c7a2873d85c"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c394bdc2dae468b4577"
+        },
+        {
+          "_name": "mod_muzzle",
+          "_id": "4e17703943fbf7b12a66d82b",
+          "_parent": "a510f838f596bf81db09cc9c",
+          "_props": {
+            "filters": [
+              {
+                "Shift": 0,
+                "Filter": [
+                  "node:a276b02215d5e56c2a474458",
+                  "node:5649aa744bdc2ded0b8b457e",
+                  "node:5649ab884bdc2ded0b8b457f",
+                  "node:57dc324a24597759501edc20",
+                  "node:564caa3d4bdc2d17108b458e"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d30c4c4bdc2db4468b457e"
+        }
+      ],
+      "weapClass": "assaultRifle",
+      "weapUseType": "primary",
+      "weapFireType": [
+        "single",
+        "fullauto"
+      ],
+      "ammoCaliber": "Caliber556x45NATO",
+      "Durability": 100,
+      "MaxDurability": 100,
+      "OperatingResource": 5000,
+      "RepairComplexity": 0,
+      "durabSpawnMin": 25,
+      "durabSpawnMax": 75,
+      "isFastReload": true,
+      "RecoilForceUp": 92,
+      "RecoilForceBack": 285,
+      "Convergence": 1.5,
+      "RecoilAngle": 90,
+      "RecolDispersion": 25,
+      "bFirerate": 700,
+      "Ergonomics": 20,
+      "bEffDist": 650,
+      "bHearDist": 80,
+      "isChamberLoad": true,
+      "chamberAmmoCount": 1,
+      "isBoltCatch": false,
+      "defMagType": "node:7984506670c43c7a2873d85c",
+      "shotgunDispersion": 0,
+      "Chambers": [
+        {
+          "_name": "patron_in_weapon",
+          "_id": "dd90655302bb68320538cce1",
+          "_parent": "a510f838f596bf81db09cc9c",
+          "_props": {
+            "filters": [
+              {
+                "Filter": [
+                  "node:54527a984bdc2d4e668b4567",
+                  "node:54527ac44bdc2d36668b4567",
+                  "node:m995"
+                ]
+              }
+            ]
+          },
+          "_required": false,
+          "_proto": "55d4af244bdc2d962f8b4571"
+        }
+      ],
+      "CameraRecoil": 0.2,
+      "ReloadMode": "ExternalMagazine",
+      "CenterOfImpact": 0,
+      "Velocity": 0,
+      "AimPlane": 0.19,
+      "DeviationCurve": 1,
+      "DeviationMax": 100
+    },
+    "_proto": "5447a9cd4bdc2dbd208b4567"
+  }
+}

@@ -1,0 +1,23 @@
+{
+ "_comment": "AK-19 parts: template export (exported from the alpha by export_bundle.py), slot on the AK-74N skeleton (weapon space), pieces of the split dump, attachment points on the AK-19 rails (weapon space). Bundles: Assets/Content/mods/com.fiak.kalashnikovs/items/<name>.prefab",
+ "textures": "PortWork/templates/ak19_textures",
+ "parts": {
+  "reciever_ak19_izhmash_ak19_std": {"set": "cover", "template": "dc", "slot": [0.0001, -0.4710, 0.0394],
+     "pieces": ["ak19 cover"], "new_children": {"mod_sight_rear": "mod_scope"},
+     "children": {"mod_scope": [0.0, -0.360, 0.0430], "mod_sight_rear": [0.0, -0.2470, 0.0434]}},
+  "sight_rear_ak19_izhmash_ak19_std": {"set": "rearsight", "template": "sr", "slot": [0.0, -0.2470, 0.0434],
+     "pieces": ["ak19 rear sight"], "drop_children": ["mod_aim_camera"]},
+  "handguard_ak19_izhmash_ak19_std": {"set": "handguard", "template": "hg", "slot": [0.0001, -0.4895, 0.0124],
+     "pieces": ["ak19 handguard", "ak19 hg top"],
+     "children": {"mod_scope": [0.0, -0.530, 0.0430], "mod_tactical_000": [0.0, -0.590, 0.0430],
+                  "mod_foregrip": [0.0, -0.550, -0.0260], "mod_tactical_004": [0.0, -0.600, -0.0260]},
+     "drop_children": ["mod_tactical_001", "mod_tactical_002"]},
+  "pistolgrip_ak19_izhmash_ak19_std": {"set": "grip", "template": "pg", "slot": [0.0000, -0.3038, -0.0355], "pieces": ["ak19 grip"]},
+  "stock_ak19_izhmash_ak19_std": {"set": "stock", "template": "st", "slot": [0.0001, -0.2308, -0.0186],
+     "pieces": ["ak19 stock base", "ak19 stock butt", "ak19 stock cheek"]},
+  "mag_ak19_izhmash_std_556x45_30": {"set": "mag", "template": "mag", "slot": [-0.0001, -0.4402, -0.0241], "pieces": ["ak19 mag"],
+     "children": {"patron_001": [-0.0038, -0.3510, -0.0068], "patron_002": [0.0038, -0.3510, -0.0121], "patron_003": [-0.0038, -0.3510, -0.0175]}},
+  "muzzle_ak19_izhmash_std_556x45": {"set": "muzzle", "template": "mz", "slot": [0.0003, -0.8694, -0.0005], "pieces": ["ak19 muzzle"],
+     "children": {"muzzleflash_000": [0.0, -0.893, 0.0], "muzzleflash_001": [-0.0110, -0.880, 0.0], "muzzleflash_002": [0.0110, -0.880, 0.0]}}
+ }
+}

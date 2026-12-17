@@ -1,0 +1,508 @@
+{
+    "weapon": "weapon_m70_762x39",
+    "guid": "com.fiak.kalashnikovs",
+    "modelPrefab": "Assets/Content/port/weapon_m70_762x39/weapon_m70_762x39_wo_launcher.prefab",
+    "parts": [
+        {
+            "slot": "mod_reciever",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/reciever_m70_zastava_m70_std.prefab"
+        },
+        {
+            "slot": "mod_sight_rear",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/sight_rear_m70_zastava_m70_std.prefab"
+        },
+        {
+            "slot": "mod_handguard",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab"
+        },
+        {
+            "slot": "mod_pistol_grip",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/pistolgrip_m70_zastava_m70_std_plastic.prefab"
+        },
+        {
+            "slot": "mod_stock",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/stock_m70_zastava_m70_std_wood.prefab"
+        },
+        {
+            "slot": "mod_muzzle",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/muzzle_m70_zastava_std_762x39.prefab"
+        },
+        {
+            "slot": "mod_magazine",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/mag_mpikm_suhl_std_762x39_30.prefab"
+        }
+    ],
+    "python": "python",
+    "tools": "Tools/port08",
+    "alphaStreamingAssets": "",
+    "animPlan": "PortWork/weapon_m70_762x39/plan.json",
+    "containerBundle": "client/bundles/assets/content/mods/com.fiak.kalashnikovs/items/weapon_m70_762x39_container.bundle",
+    "serverMods": "",
+    "handsSkin": "assets/content/hands/usec/usec_hands_skin.bundle",
+    "records": [
+        {
+            "prefab": "Assets/Content/port/weapon_m70_762x39/weapon_m70_762x39_wo_launcher.prefab",
+            "path": "Weapon_root/Weapon_root_anim/weapon/mod_muzzle",
+            "position": {
+                "x": 0.0,
+                "y": -0.8569999933242798,
+                "z": -0.0005000000237487257
+            },
+            "rotation": {
+                "x": -9.023804635499776e-31,
+                "y": 0.0,
+                "z": 4.743473426539931e-19,
+                "w": 1.0
+            }
+        },
+        {
+            "prefab": "Assets/Content/port/weapon_m70_762x39/weapon_m70_762x39_wo_launcher.prefab",
+            "path": "Weapon_root/Weapon_root_anim/weapon/fireport",
+            "position": {
+                "x": 0.0,
+                "y": -0.875,
+                "z": -0.0005000000237487257
+            },
+            "rotation": {
+                "x": -9.023804635499776e-31,
+                "y": 0.0,
+                "z": 4.743473426539931e-19,
+                "w": 1.0
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1/Base HumanLDigit21/Base HumanLDigit22",
+            "position": {
+                "x": -0.05621452257037163,
+                "y": -7.629394360719744e-8,
+                "z": 2.193450825416221e-7
+            },
+            "rotation": {
+                "x": -0.03634461387991905,
+                "y": -0.021534303203225137,
+                "z": 0.455885648727417,
+                "w": 0.8890352249145508
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1/Base HumanLDigit21/Base HumanLDigit22/Base HumanLDigit23",
+            "position": {
+                "x": -0.02714996226131916,
+                "y": 1.907348590179936e-8,
+                "z": -2.384185791015625e-7
+            },
+            "rotation": {
+                "x": 0.00020857575873378664,
+                "y": -0.0003781832056120038,
+                "z": 0.2697993218898773,
+                "w": 0.9629164934158325
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1/Base HumanLDigit31/Base HumanLDigit32",
+            "position": {
+                "x": -0.0587681420147419,
+                "y": -5.245208853921213e-7,
+                "z": -7.629394360719744e-8
+            },
+            "rotation": {
+                "x": -0.008227664977312088,
+                "y": 0.012955292128026486,
+                "z": 0.4162234961986542,
+                "w": 0.9091328382492065
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1/Base HumanLDigit31/Base HumanLDigit32/Base HumanLDigit33",
+            "position": {
+                "x": -0.03349921852350235,
+                "y": -3.767013367905747e-7,
+                "z": 3.00407407394232e-7
+            },
+            "rotation": {
+                "x": -0.00005367274570744485,
+                "y": -0.0005566172185353935,
+                "z": 0.14702868461608888,
+                "w": 0.9891320466995239
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1/Base HumanLDigit41/Base HumanLDigit42",
+            "position": {
+                "x": -0.050608210265636447,
+                "y": -4.1961669694501327e-7,
+                "z": -1.1444091541079615e-7
+            },
+            "rotation": {
+                "x": -0.017496759071946145,
+                "y": 0.0364016592502594,
+                "z": 0.3084447383880615,
+                "w": 0.9503844976425171
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1/Base HumanLDigit41/Base HumanLDigit42/Base HumanLDigit43",
+            "position": {
+                "x": -0.03003532625734806,
+                "y": -5.29289252426679e-7,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": -0.00021625016233883798,
+                "y": -0.0005888256710022688,
+                "z": 0.004476970061659813,
+                "w": 0.9999898076057434
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1/Base HumanLDigit51/Base HumanLDigit52/Base HumanLDigit53",
+            "position": {
+                "x": -0.019784392789006234,
+                "y": 7.629394360719744e-8,
+                "z": -2.3126601433887118e-7
+            },
+            "rotation": {
+                "x": -0.00036167685175314546,
+                "y": -0.00017386098625138402,
+                "z": 0.13993656635284425,
+                "w": 0.9901604056358337
+            }
+        },
+        {
+            "prefab": "Assets/Content/port/weapon_m70_762x39/weapon_m70_762x39_wo_launcher.prefab",
+            "path": "Weapon_root/Weapon_root_anim/weapon/aim_camera",
+            "position": {
+                "x": -8.549541234970093e-7,
+                "y": -0.11360013484954834,
+                "z": 0.05529956519603729
+            },
+            "rotation": {
+                "x": -1.3315805347247079e-7,
+                "y": 1.0,
+                "z": 9.321063885181502e-7,
+                "w": -1.2417870280233972e-13
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1",
+            "position": {
+                "x": -0.05610164254903793,
+                "y": -0.07776834070682526,
+                "z": 0.0029067194554954769
+            },
+            "rotation": {
+                "x": -0.4438106119632721,
+                "y": 0.02573239617049694,
+                "z": 0.8943209052085877,
+                "w": -0.050596971064805987
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1/Base HumanLDigit11 1",
+            "position": {
+                "x": -0.04129756614565849,
+                "y": -0.020977765321731569,
+                "z": 0.03991851583123207
+            },
+            "rotation": {
+                "x": 0.6984595656394959,
+                "y": 0.20793558657169343,
+                "z": 0.1346752941608429,
+                "w": 0.6714012622833252
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1/Base HumanLDigit11 1/Base HumanLDigit12 1",
+            "position": {
+                "x": -0.03978756070137024,
+                "y": -0.00005626678466796875,
+                "z": 0.00006399123230949044
+            },
+            "rotation": {
+                "x": 0.067489854991436,
+                "y": -0.0191661287099123,
+                "z": 0.029399609193205835,
+                "w": 0.9971025586128235
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1/Base HumanLDigit11 1/Base HumanLDigit12 1/Base HumanLDigit13",
+            "position": {
+                "x": -0.03732137382030487,
+                "y": -0.00021085950720589608,
+                "z": 0.0001971069723367691
+            },
+            "rotation": {
+                "x": -0.04646666720509529,
+                "y": -0.09749408066272736,
+                "z": -0.015539267100393772,
+                "w": 0.9940293431282044
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1/Base HumanLDigit51",
+            "position": {
+                "x": -0.09864053130149842,
+                "y": 0.0021100174635648729,
+                "z": -0.0385136604309082
+            },
+            "rotation": {
+                "x": -0.2598501741886139,
+                "y": -0.1122962161898613,
+                "z": 0.5284052491188049,
+                "w": 0.8004094958305359
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_m70_zastava_m70_std_wood.prefab",
+            "path": "Base HumanLPalm 1/Base HumanLDigit51/Base HumanLDigit52",
+            "position": {
+                "x": -0.04015865921974182,
+                "y": -0.00004446343518793583,
+                "z": 0.00002097361721098423
+            },
+            "rotation": {
+                "x": 0.21316222846508027,
+                "y": 0.06679560244083405,
+                "z": 0.2644082307815552,
+                "w": 0.9381836652755737
+            }
+        }
+    ],
+    "animLayers": [
+        {
+            "name": "Mag check layer 1",
+            "clips": "_mag_|_check_[0-9]",
+            "start": 0.1846153885126114,
+            "end": 0.8769230842590332,
+            "fadeIn": 0.0615384615957737,
+            "fadeOut": 0.0615384615957737,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.1846153885126114,
+                0.36153846979141238,
+                0.45384615659713747,
+                0.5923076868057251,
+                0.8769230842590332
+            ]
+        },
+        {
+            "name": "Mag in layer 1",
+            "clips": "^ak74n_mag_in_0$",
+            "start": 0.43396225571632388,
+            "end": 0.698113203048706,
+            "fadeIn": 0.3207547068595886,
+            "fadeOut": 0.3207547068595886,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.43396225571632388,
+                0.698113203048706
+            ]
+        }
+    ],
+    "animOffsets": [
+        {
+            "group": "Mag check layer 1",
+            "bone": "weapon_L_IK_marker",
+            "clips": "_mag_|_check_[0-9]",
+            "start": 0.1846153885126114,
+            "end": 0.8769230842590332,
+            "fadeIn": 0.0615384615957737,
+            "fadeOut": 0.0615384615957737,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.1846153885126114,
+                0.36153846979141238,
+                0.45384615659713747,
+                0.5923076868057251,
+                0.8769230842590332
+            ],
+            "keyPositions": [
+                {
+                    "x": -0.010929816402494908,
+                    "y": 0.0029826206155121328,
+                    "z": -0.00714095588773489
+                },
+                {
+                    "x": -0.010929816402494908,
+                    "y": 0.0029826206155121328,
+                    "z": -0.00714095588773489
+                },
+                {
+                    "x": -0.023645415902137758,
+                    "y": 0.008662932552397251,
+                    "z": 0.005949247162789106
+                },
+                {
+                    "x": -0.01743372157216072,
+                    "y": 0.0012932793470099569,
+                    "z": 0.022638631984591485
+                },
+                {
+                    "x": -0.010929816402494908,
+                    "y": 0.0029826206155121328,
+                    "z": -0.00714095588773489
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 9.435660217604891e-7,
+                    "y": 0.0000013822418623021804,
+                    "z": -3.558642163170589e-7,
+                    "w": 1.0
+                },
+                {
+                    "x": 9.435660217604891e-7,
+                    "y": 0.0000013822418623021804,
+                    "z": -3.558642163170589e-7,
+                    "w": 1.0
+                },
+                {
+                    "x": -9.11999791242124e-7,
+                    "y": 0.0000035468972328089878,
+                    "z": -5.95407016135141e-7,
+                    "w": 1.0000001192092896
+                },
+                {
+                    "x": 9.59845351644617e-7,
+                    "y": 0.000005358071121008834,
+                    "z": -0.000001997994559133076,
+                    "w": 1.0
+                },
+                {
+                    "x": 9.435660217604891e-7,
+                    "y": 0.0000013822418623021804,
+                    "z": -3.558642163170589e-7,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Mag in layer 1",
+            "bone": "weapon_L_IK_marker",
+            "clips": "^ak74n_mag_in_0$",
+            "start": 0.43396225571632388,
+            "end": 0.698113203048706,
+            "fadeIn": 0.3207547068595886,
+            "fadeOut": 0.3207547068595886,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.43396225571632388,
+                0.698113203048706
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.00231574266217649,
+                    "y": -0.006439834833145142,
+                    "z": -0.0024106737691909076
+                },
+                {
+                    "x": -0.004216873086988926,
+                    "y": 0.003549385815858841,
+                    "z": 0.006097724661231041
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 9.347701279693865e-7,
+                    "y": 0.0000010032529189629714,
+                    "z": -2.485223831172334e-7,
+                    "w": 1.0
+                },
+                {
+                    "x": 0.0000013347334970603698,
+                    "y": -2.955737556931126e-7,
+                    "z": 0.0000022833953607914738,
+                    "w": 1.0000001192092896
+                }
+            ]
+        }
+    ],
+    "animGroup": ""
+}

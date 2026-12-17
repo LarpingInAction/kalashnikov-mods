@@ -1,0 +1,71 @@
+{
+ "_comment": "Baked textures (ak19_bake_textures.py): one set (atlas) per prefab; size in pixels",
+ "sets": {
+  "receiver": {
+   "pieces": [
+    "ak19 receiver core"
+   ],
+   "size": 2048
+  },
+  "barrel": {
+   "pieces": [
+    "ak19 barrel core"
+   ],
+   "size": 2048
+  },
+  "action": {
+   "pieces": [
+    "ak19 bolt",
+    "ak19 trigga",
+    "ak19 selector",
+    "ak19 mag release"
+   ],
+   "size": 1024
+  },
+  "cover": {
+   "pieces": [
+    "ak19 cover"
+   ],
+   "size": 2048
+  },
+  "rearsight": {
+   "pieces": [
+    "ak19 rear sight"
+   ],
+   "size": 1024
+  },
+  "handguard": {
+   "pieces": [
+    "ak19 handguard",
+    "ak19 hg top"
+   ],
+   "size": 2048
+  },
+  "grip": {
+   "pieces": [
+    "ak19 grip"
+   ],
+   "size": 1024
+  },
+  "stock": {
+   "pieces": [
+    "ak19 stock base",
+    "ak19 stock butt",
+    "ak19 stock cheek"
+   ],
+   "size": 2048
+  },
+  "mag": {
+   "pieces": [
+    "ak19 mag"
+   ],
+   "size": 2048
+  },
+  "muzzle": {
+   "pieces": [
+    "ak19 muzzle"
+   ],
+   "size": 1024
+  }
+ }
+}

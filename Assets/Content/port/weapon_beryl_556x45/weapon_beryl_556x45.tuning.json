@@ -1,0 +1,526 @@
+{
+    "weapon": "weapon_beryl_556x45",
+    "guid": "com.fiak.kalashnikovs",
+    "modelPrefab": "Assets/Content/port/weapon_beryl_556x45/weapon_beryl_556x45_wo_launcher.prefab",
+    "parts": [
+        {
+            "slot": "mod_reciever",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/reciever_beryl_fb_beryl_std.prefab"
+        },
+        {
+            "slot": "mod_mount",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/mount_beryl_fb_posa_rail.prefab"
+        },
+        {
+            "slot": "mod_sight_rear",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/sight_rear_beryl_fb_beryl_std.prefab"
+        },
+        {
+            "slot": "mod_handguard",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab"
+        },
+        {
+            "slot": "mod_pistol_grip",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/pistolgrip_beryl_fb_beryl_std.prefab"
+        },
+        {
+            "slot": "mod_stock",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/stock_beryl_fb_beryl_fold.prefab"
+        },
+        {
+            "slot": "mod_magazine",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/mag_beryl_fb_std_556x45_30.prefab"
+        },
+        {
+            "slot": "mod_muzzle",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/muzzle_beryl_fb_std_556x45.prefab"
+        }
+    ],
+    "python": "python",
+    "tools": "Tools/port08",
+    "alphaStreamingAssets": "",
+    "animPlan": "PortWork/weapon_beryl_556x45/plan.json",
+    "containerBundle": "client/bundles/assets/content/mods/com.fiak.kalashnikovs/items/weapon_beryl_556x45_container.bundle",
+    "serverMods": "",
+    "handsSkin": "assets/content/hands/usec/usec_hands_skin.bundle",
+    "records": [
+        {
+            "prefab": "Assets/Content/port/weapon_beryl_556x45/weapon_beryl_556x45_wo_launcher.prefab",
+            "path": "Weapon_root/Weapon_root_anim/weapon/mod_muzzle",
+            "position": {
+                "x": 0.0,
+                "y": -0.890500009059906,
+                "z": -0.0005000000237487257
+            },
+            "rotation": {
+                "x": -9.023804635499776e-31,
+                "y": 0.0,
+                "z": 4.743473426539931e-19,
+                "w": 1.0
+            }
+        },
+        {
+            "prefab": "Assets/Content/port/weapon_beryl_556x45/weapon_beryl_556x45_wo_launcher.prefab",
+            "path": "Weapon_root/Weapon_root_anim/weapon/fireport",
+            "position": {
+                "x": 0.0,
+                "y": -0.953000009059906,
+                "z": -0.0005000000237487257
+            },
+            "rotation": {
+                "x": -9.023804635499776e-31,
+                "y": 0.0,
+                "z": 4.743473426539931e-19,
+                "w": 1.0
+            }
+        },
+        {
+            "prefab": "Assets/Content/port/weapon_beryl_556x45/weapon_beryl_556x45_wo_launcher.prefab",
+            "path": "Weapon_root/Weapon_root_anim/weapon/aim_camera",
+            "position": {
+                "x": 0.0,
+                "y": -0.1136000007390976,
+                "z": 0.05770000070333481
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": 0.0
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit41",
+            "position": {
+                "x": -0.10511405766010285,
+                "y": 0.009951641783118248,
+                "z": -0.01625831052660942
+            },
+            "rotation": {
+                "x": -0.2768315374851227,
+                "y": -0.20747774839401246,
+                "z": 0.4561519920825958,
+                "w": 0.8199040293693543
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit21 1/Base HumanLDigit22 1",
+            "position": {
+                "x": -0.05623302236199379,
+                "y": 0.000002229120582342148,
+                "z": -0.000021927058696746826
+            },
+            "rotation": {
+                "x": -0.10602398216724396,
+                "y": -0.1599372923374176,
+                "z": 0.38550159335136416,
+                "w": 0.9025338888168335
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit21 1/Base HumanLDigit22 1/Base HumanLDigit23 1",
+            "position": {
+                "x": -0.02714996226131916,
+                "y": 1.907348590179936e-8,
+                "z": -2.384185791015625e-7
+            },
+            "rotation": {
+                "x": 0.00012177783355582505,
+                "y": -0.0004143628175370395,
+                "z": 0.4718172550201416,
+                "w": 0.8816962838172913
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit31/Base HumanLDigit32",
+            "position": {
+                "x": -0.05876592546701431,
+                "y": -0.000010920222848653793,
+                "z": -0.0000010067597031593323
+            },
+            "rotation": {
+                "x": 0.005174730904400349,
+                "y": -0.011415057815611363,
+                "z": 0.39332881569862368,
+                "w": 0.9193124175071716
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit31/Base HumanLDigit32/Base HumanLDigit33",
+            "position": {
+                "x": -0.03350887447595596,
+                "y": -0.000009606335879652761,
+                "z": -0.00000466714845970273
+            },
+            "rotation": {
+                "x": -0.02058207243680954,
+                "y": 0.08555406332015991,
+                "z": 0.3450368642807007,
+                "w": 0.9344552159309387
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit41/Base HumanLDigit42",
+            "position": {
+                "x": -0.05059276148676872,
+                "y": -0.000037821242585778236,
+                "z": 0.000014705117791891098
+            },
+            "rotation": {
+                "x": -0.049609631299972537,
+                "y": -0.011354639194905758,
+                "z": 0.26053181290626528,
+                "w": 0.964123010635376
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit41/Base HumanLDigit42/Base HumanLDigit43",
+            "position": {
+                "x": -0.03003532625734806,
+                "y": -5.29289252426679e-7,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": -0.00033856931258924305,
+                "y": -0.0005280629266053438,
+                "z": 0.2208082526922226,
+                "w": 0.9753170609474182
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit51",
+            "position": {
+                "x": -0.09864534437656403,
+                "y": 0.0021187057718634607,
+                "z": -0.038632832467556
+            },
+            "rotation": {
+                "x": -0.2488897740840912,
+                "y": -0.08640477806329727,
+                "z": 0.5894838571548462,
+                "w": 0.7636078596115112
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit51/Base HumanLDigit52",
+            "position": {
+                "x": -0.0401604138314724,
+                "y": -0.000036865705624222755,
+                "z": 0.0000260770320892334
+            },
+            "rotation": {
+                "x": -0.19920776784420014,
+                "y": 0.019178204238414766,
+                "z": 0.1497560292482376,
+                "w": 0.9682570099830627
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit51/Base HumanLDigit52/Base HumanLDigit53 1",
+            "position": {
+                "x": -0.01980886049568653,
+                "y": -0.0000252303434535861,
+                "z": -0.000001505366526544094
+            },
+            "rotation": {
+                "x": -0.13337044417858125,
+                "y": 0.0029923568945378067,
+                "z": -0.040662236511707309,
+                "w": 0.990227222442627
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm",
+            "position": {
+                "x": -0.04801340401172638,
+                "y": -0.09184041619300842,
+                "z": -0.016459664329886438
+            },
+            "rotation": {
+                "x": -0.4433867335319519,
+                "y": 0.12162032723426819,
+                "z": 0.8809434771537781,
+                "w": -0.11205054074525833
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit11 1",
+            "position": {
+                "x": -0.041293203830718997,
+                "y": -0.02091113105416298,
+                "z": 0.04001195356249809
+            },
+            "rotation": {
+                "x": 0.7709702849388123,
+                "y": 0.39446237683296206,
+                "z": 0.11330444365739823,
+                "w": 0.48699748516082766
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit11 1/Base HumanLDigit12 1",
+            "position": {
+                "x": -0.03981862962245941,
+                "y": -0.00004625367000699043,
+                "z": 0.00008917856030166149
+            },
+            "rotation": {
+                "x": -0.10010264813899994,
+                "y": -0.14133845269680024,
+                "z": 0.10051834583282471,
+                "w": 0.9797443151473999
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_beryl_fb_quad_rail.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit11 1/Base HumanLDigit12 1/Base HumanLDigit13 1",
+            "position": {
+                "x": -0.0373571552336216,
+                "y": -0.0003350272309035063,
+                "z": 0.0004417216405272484
+            },
+            "rotation": {
+                "x": -0.008542037568986416,
+                "y": -0.1503649353981018,
+                "z": 0.24095802009105683,
+                "w": 0.9587787389755249
+            }
+        }
+    ],
+    "animLayers": [
+        {
+            "name": "Mag check layer 1",
+            "clips": "^ak74n_check_0$",
+            "start": 0.5769230723381043,
+            "end": 0.6846153736114502,
+            "fadeIn": 0.08461538702249527,
+            "fadeOut": 0.08461538702249527,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.5769230723381043,
+                0.6846153736114502
+            ]
+        }
+    ],
+    "animOffsets": [
+        {
+            "group": "Mag check layer 1",
+            "bone": "Base HumanLDigit52",
+            "clips": "^ak74n_check_0$",
+            "start": 0.5769230723381043,
+            "end": 0.6846153736114502,
+            "fadeIn": 0.08461538702249527,
+            "fadeOut": 0.08461538702249527,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.5769230723381043,
+                0.6846153736114502
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -0.10578691959381104,
+                    "y": 0.08146408200263977,
+                    "z": -0.276117205619812,
+                    "w": 0.9518045783042908
+                },
+                {
+                    "x": -0.10578692704439163,
+                    "y": 0.08146408945322037,
+                    "z": -0.2761172354221344,
+                    "w": 0.9518046379089356
+                }
+            ]
+        },
+        {
+            "group": "Mag check layer 1",
+            "bone": "Base HumanLDigit53",
+            "clips": "^ak74n_check_0$",
+            "start": 0.5769230723381043,
+            "end": 0.6846153736114502,
+            "fadeIn": 0.08461538702249527,
+            "fadeOut": 0.08461538702249527,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.5769230723381043,
+                0.6846153736114502
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -0.024857942014932634,
+                    "y": 0.051402926445007327,
+                    "z": -0.11701981723308563,
+                    "w": 0.9914869666099548
+                },
+                {
+                    "x": -0.024857938289642335,
+                    "y": 0.05140291899442673,
+                    "z": -0.11701980233192444,
+                    "w": 0.9914868474006653
+                }
+            ]
+        },
+        {
+            "group": "Mag check layer 1",
+            "bone": "Base HumanLDigit51",
+            "clips": "^ak74n_check_0$",
+            "start": 0.5769230723381043,
+            "end": 0.6846153736114502,
+            "fadeIn": 0.08461538702249527,
+            "fadeOut": 0.08461538702249527,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.5769230723381043,
+                0.6846153736114502
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -0.05869963392615318,
+                    "y": -0.06362535059452057,
+                    "z": 0.1051875576376915,
+                    "w": 0.9906774759292603
+                },
+                {
+                    "x": -0.05869963392615318,
+                    "y": -0.06362535059452057,
+                    "z": 0.1051875576376915,
+                    "w": 0.9906774759292603
+                }
+            ]
+        }
+    ],
+    "animGroup": ""
+}

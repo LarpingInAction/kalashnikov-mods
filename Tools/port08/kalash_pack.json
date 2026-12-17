@@ -1,0 +1,2949 @@
+{
+ "_comment": "Kalashnikov pack: the guns on the AK-74N skeleton (the AK-19 has its own files, ak19_*.json). Positions in weapon space (metres: x right, -y muzzle, z up). gun_port.py builds the exports, gun_items.py the items. The dumps are placed so that the metal matches the AK-74N's (its magazines, grips, covers, handguards and animations fit).",
+ "guid": "com.fiak.kalashnikovs",
+ "mod": {
+  "name": "Kalashnikov pack",
+  "author": "Fiak",
+  "description": "AK-19, AK-12, RPK-74, RPK-74M, MPi-KMS, FB Beryl and Zastava M70 with their own parts and magazines. Models: DU1701 (AK-19, RPK-74, MPi-KMS, M70), notcplkerry (RPK-74M), GoldbergR (AK-12), TastyTony (Beryl), all CC BY 4.0, modified."
+ },
+ "models": "SourceModels",
+ "guns": {
+  "rpk74": {
+   "name": "weapon_rpk74_545x39",
+   "dump": {
+    "zip": "low-poly-rpk-74.zip",
+    "transform": [
+     "0.1",
+     "-0.3612",
+     "-0.01813"
+    ]
+   },
+   "split": {
+    "rpk74 receiver core": {
+     "from": "rpk74 receiver",
+     "islands_not_in": [
+      [
+       [
+        -0.05,
+        -0.538,
+        0.04
+       ],
+       [
+        0.05,
+        -0.448,
+        0.056
+       ]
+      ]
+     ]
+    },
+    "rpk74 rear sight": {
+     "from": "rpk74 receiver",
+     "islands_in": [
+      [
+       -0.05,
+       -0.538,
+       0.04
+      ],
+      [
+       0.05,
+       -0.448,
+       0.056
+      ]
+     ]
+    }
+   },
+   "nodes": {
+    "weapon_izhmash_ak74n_545x39_LOD0": [
+     "rpk74 receiver core",
+     "rpk74 barrel"
+    ],
+    "bolt_LOD0": [
+     "rpk74 bolt"
+    ],
+    "trigger": [
+     "rpk74 trigga"
+    ],
+    "selector_LOD0": [
+     "rpk74 selector"
+    ],
+    "release_LOD0": [
+     "rpk74 mag release"
+    ]
+   },
+   "parts": {
+    "cover": {
+     "prefab": "reciever_rpk74_molot_rpk74_std",
+     "template": "dcs",
+     "slot": [
+      0.0001,
+      -0.471,
+      0.0394
+     ],
+     "pieces": [
+      "rpk74 dust cover"
+     ],
+     "text": {
+      "en": [
+       "RPK-74 dust cover",
+       "RPK-74 cover",
+       "Standard dust cover of the RPK-74."
+      ],
+      "ru": [
+       "Крышка ствольной коробки РПК-74",
+       "Крышка РПК-74",
+       "Штатная крышка ствольной коробки РПК-74."
+      ]
+     },
+     "item": {
+      "clone": "5649af094bdc2df8348b4586",
+      "base": 400,
+      "price": 900
+     }
+    },
+    "sight": {
+     "prefab": "sight_rear_rpk74_molot_rpk74_std",
+     "template": "srk",
+     "slot": [
+      0.0001,
+      -0.5162,
+      0.0473
+     ],
+     "pieces": [
+      "rpk74 rear sight"
+     ],
+     "drop_children": [
+      "mod_aim_camera"
+     ],
+     "text": {
+      "en": [
+       "RPK-74 rear sight",
+       "RPK-74 RS",
+       "Adjustable rear sight of the RPK-74, with windage."
+      ],
+      "ru": [
+       "Прицельная планка РПК-74",
+       "Целик РПК-74",
+       "Штатная прицельная планка РПК-74 с боковыми поправками."
+      ]
+     },
+     "item": {
+      "clone": "5649b0544bdc2d1b2b8b458a",
+      "base": 370,
+      "price": 700
+     }
+    },
+    "handguard": {
+     "prefab": "handguard_rpk74_molot_rpk74_std_wood",
+     "template": "hgw",
+     "slot": [
+      0.0001,
+      -0.4895,
+      0.0124
+     ],
+     "pieces": [
+      "rpk74 handguard"
+     ],
+     "text": {
+      "en": [
+       "RPK-74 handguard",
+       "RPK-74 HG",
+       "Wooden handguard and gas tube cover of the RPK-74."
+      ],
+      "ru": [
+       "Цевье РПК-74",
+       "Цевье РПК-74",
+       "Деревянное цевье с накладкой РПК-74."
+      ]
+     },
+     "item": {
+      "clone": "5648b0744bdc2d363b8b4578",
+      "base": 300,
+      "price": 900
+     }
+    },
+    "grip": {
+     "prefab": "pistolgrip_rpk74_molot_rpk74_std_wood",
+     "template": "pg",
+     "slot": [
+      0.0,
+      -0.3038,
+      -0.0355
+     ],
+     "pieces": [
+      "rpk74 grip"
+     ],
+     "text": {
+      "en": [
+       "RPK-74 pistol grip",
+       "RPK-74 grip",
+       "Wooden pistol grip of the RPK-74."
+      ],
+      "ru": [
+       "Пистолетная рукоятка РПК-74",
+       "Рукоятка РПК-74",
+       "Деревянная пистолетная рукоятка РПК-74."
+      ]
+     },
+     "item": {
+      "clone": "5649ad3f4bdc2df8348b4585",
+      "base": 800,
+      "price": 1300
+     }
+    },
+    "stock": {
+     "prefab": "stock_rpk74_molot_rpk74_std_wood",
+     "template": "st",
+     "slot": [
+      0.0001,
+      -0.2308,
+      -0.0186
+     ],
+     "pieces": [
+      "rpk74 stock"
+     ],
+     "text": {
+      "en": [
+       "RPK-74 stock",
+       "RPK-74 stock",
+       "Fixed wooden club-foot stock of the RPK-74."
+      ],
+      "ru": [
+       "Приклад РПК-74",
+       "Приклад РПК-74",
+       "Постоянный деревянный приклад РПК-74."
+      ]
+     },
+     "item": {
+      "clone": "5649b1c04bdc2d16268b457c",
+      "base": 900,
+      "price": 2200
+     }
+    },
+    "muzzle": {
+     "prefab": "muzzle_rpk74_molot_std_545x39",
+     "template": "mz",
+     "slot": [
+      0.0,
+      -1.018,
+      -0.0005
+     ],
+     "pieces": [
+      "rpk74 flash hider"
+     ],
+     "children": {
+      "muzzleflash_000": [
+       0.0,
+       -1.061,
+       0.0
+      ],
+      "muzzleflash_001": [
+       -0.011,
+       -1.048,
+       0.0
+      ],
+      "muzzleflash_002": [
+       0.011,
+       -1.048,
+       0.0
+      ]
+     },
+     "text": {
+      "en": [
+       "RPK-74 flash hider",
+       "RPK-74 FH",
+       "Slotted flash hider of the RPK-74."
+      ],
+      "ru": [
+       "Пламегаситель РПК-74",
+       "ПГ РПК-74",
+       "Щелевой пламегаситель РПК-74."
+      ]
+     },
+     "item": {
+      "clone": "5649aa744bdc2ded0b8b457e",
+      "base": 600,
+      "price": 1300
+     }
+    },
+    "bipod": {
+     "prefab": "bipod_rpk74_molot_rpk74_std",
+     "template": "srk",
+     "slot": [
+      0.0,
+      -0.978,
+      -0.0005
+     ],
+     "pieces": [
+      "rpk74 bipod base",
+      "rpk74 bipod axes",
+      "rpk74 bipod L leg",
+      "rpk74 bipod R leg"
+     ],
+     "drop_children": [
+      "mod_aim_camera"
+     ],
+     "text": {
+      "en": [
+       "RPK-74 bipod",
+       "RPK-74 bipod",
+       "Folding bipod of the RPK-74, shown folded."
+      ],
+      "ru": [
+       "Сошки РПК-74",
+       "Сошки РПК-74",
+       "Складные сошки РПК-74, в сложенном положении."
+      ]
+     },
+     "item": {
+      "clone": "56ea8222d2720b69698b4567",
+      "base": 1500,
+      "price": 2900
+     }
+    }
+   },
+   "points": {
+    "mod_muzzle": [
+     0.0,
+     -1.018,
+     -0.0005
+    ],
+    "fireport": [
+     0.0,
+     -1.061,
+     -0.0005
+    ],
+    "aim_camera": [
+     0.0,
+     -0.1136,
+     0.0534
+    ]
+   },
+   "new_points": {
+    "mod_bipod": [
+     0.0,
+     -0.978,
+     -0.0005
+    ]
+   },
+   "sizes": {
+    "receiver": 2048,
+    "barrel": 2048,
+    "cover": 2048,
+    "handguard": 2048,
+    "stock": 2048,
+    "mag": 2048
+   },
+   "item": {
+    "name": "weapon_molot_rpk74_545x39",
+    "caliber": null,
+    "ammo": null,
+    "mag_size": 45,
+    "price": 46000,
+    "base": 9800,
+    "props": {
+     "Weight": 3.2,
+     "bFirerate": 600,
+     "RecoilForceUp": 70,
+     "RecoilForceBack": 240,
+     "Ergonomics": 9,
+     "bEffDist": 800
+    },
+    "also_fits": {
+     "cover": [
+      "5649af094bdc2df8348b4586",
+      "5649af884bdc2d1b2b8b4589"
+     ],
+     "sight": [
+      "5649b0544bdc2d1b2b8b458a",
+      "5649d9a14bdc2d79388b4580"
+     ],
+     "handguard": [
+      "5648ae314bdc2d3d1c8b457f",
+      "5648b0744bdc2d363b8b4578",
+      "5648b1504bdc2d9d488b4584",
+      "57cff947245977638e6f2a19",
+      "57cffd8224597763b03fc609",
+      "57cffddc24597763133760c6",
+      "57cffe0024597763b03fc60b",
+      "57cffe20245977632f391a9d",
+      "5648b2414bdc2d3b4c8b4578",
+      "5648b4534bdc2d3d1c8b4580"
+     ],
+     "grip": [
+      "5649ad3f4bdc2df8348b4585",
+      "5649ade84bdc2d1b2b8b4587",
+      "57e3dba62459770f0c32322b",
+      "5649ae4a4bdc2d1b2b8b4588"
+     ],
+     "mag": [
+      "564ca9df4bdc2d35148b4569",
+      "564ca99c4bdc2d16268b4589",
+      "55d480c04bdc2d1d4e8b456a",
+      "55d481904bdc2d8c2f8b456a",
+      "55d482194bdc2d1d4e8b456b",
+      "55d4837c4bdc2d1d4e8b456c",
+      "@ak12/mag"
+     ],
+     "muzzle": [
+      "5649aa744bdc2ded0b8b457e",
+      "5649ab884bdc2ded0b8b457f",
+      "57dc324a24597759501edc20",
+      "564caa3d4bdc2d17108b458e"
+     ]
+    }
+   },
+   "text": {
+    "en": [
+     "Kalashnikov RPK-74 5.45x39 light machine gun",
+     "RPK-74",
+     "Light machine gun of the AK-74 family with a long heavy barrel, a bipod and 45-round magazines."
+    ],
+    "ru": [
+     "Ручной пулемет Калашникова РПК-74 5.45x39",
+     "РПК-74",
+     "Ручной пулемет на базе АК-74 с удлиненным тяжелым стволом, сошками и магазином на 45 патронов."
+    ]
+   },
+   "game_parts": {
+    "mag": {
+     "id": "564ca9df4bdc2d35148b4569",
+     "template": "mag6l18",
+     "slot": [
+      -0.0001,
+      -0.4402,
+      -0.0241
+     ],
+     "size_like": "mag45"
+    }
+   }
+  },
+  "rpk74m": {
+   "name": "weapon_rpk74m_545x39",
+   "dump": {
+    "zip": "low-poly-rpk-74m.zip",
+    "transform": [
+     "1",
+     "-0.421",
+     "0.001",
+     "yfwd"
+    ]
+   },
+   "split": {
+    "m receiver": {
+     "from": "receiver",
+     "y_above": -0.666
+    },
+    "m barrel": {
+     "from": "receiver",
+     "y_below": -0.666
+    }
+   },
+   "nodes": {
+    "weapon_izhmash_ak74n_545x39_LOD0": [
+     "m receiver",
+     "m barrel",
+     "gas_tube",
+     "lower_handguard_cover",
+     "cleaning_rod",
+     "recoil_spring_guide",
+     "recoil_spring_guide_rear",
+     "sear",
+     "hammer"
+    ],
+    "bolt_LOD0": [
+     "bolt",
+     "bolt_carrier"
+    ],
+    "trigger": [
+     "trigger"
+    ],
+    "selector_LOD0": [
+     "safety_selector"
+    ],
+    "release_LOD0": [
+     "mag_eject"
+    ]
+   },
+   "parts": {
+    "cover": {
+     "prefab": "reciever_rpk74m_molot_rpk74m_std",
+     "template": "dcs",
+     "slot": [
+      0.0001,
+      -0.471,
+      0.0394
+     ],
+     "pieces": [
+      "dust_cover"
+     ],
+     "text": {
+      "en": [
+       "RPK-74M dust cover",
+       "RPK-74M cover",
+       "Ribbed dust cover of the RPK-74M."
+      ],
+      "ru": [
+       "Крышка ствольной коробки РПК-74М",
+       "Крышка РПК-74М",
+       "Штатная крышка ствольной коробки РПК-74М."
+      ]
+     },
+     "item": {
+      "clone": "5649af094bdc2df8348b4586",
+      "base": 400,
+      "price": 900
+     }
+    },
+    "sight": {
+     "prefab": "sight_rear_rpk74m_molot_rpk74m_std",
+     "template": "srk",
+     "slot": [
+      0.0001,
+      -0.5162,
+      0.0473
+     ],
+     "pieces": [
+      "rear_sight"
+     ],
+     "drop_children": [
+      "mod_aim_camera"
+     ],
+     "text": {
+      "en": [
+       "RPK-74M rear sight",
+       "RPK-74M RS",
+       "Adjustable rear sight of the RPK-74M, with windage."
+      ],
+      "ru": [
+       "Прицельная планка РПК-74М",
+       "Целик РПК-74М",
+       "Штатная прицельная планка РПК-74М."
+      ]
+     },
+     "item": {
+      "clone": "5649b0544bdc2d1b2b8b458a",
+      "base": 370,
+      "price": 700
+     }
+    },
+    "handguard": {
+     "prefab": "handguard_rpk74m_molot_rpk74m_std_plastic",
+     "template": "hgw",
+     "slot": [
+      0.0001,
+      -0.4895,
+      0.0124
+     ],
+     "pieces": [
+      "handguard_lower",
+      "handguard_upper"
+     ],
+     "text": {
+      "en": [
+       "RPK-74M handguard",
+       "RPK-74M HG",
+       "Polymer handguard of the RPK-74M."
+      ],
+      "ru": [
+       "Цевье РПК-74М",
+       "Цевье РПК-74М",
+       "Полимерное цевье РПК-74М."
+      ]
+     },
+     "item": {
+      "clone": "5648b0744bdc2d363b8b4578",
+      "base": 300,
+      "price": 900
+     }
+    },
+    "grip": {
+     "prefab": "pistolgrip_rpk74m_molot_rpk74m_std_plastic",
+     "template": "pg",
+     "slot": [
+      0.0,
+      -0.3038,
+      -0.0355
+     ],
+     "pieces": [
+      "grip"
+     ],
+     "text": {
+      "en": [
+       "RPK-74M pistol grip",
+       "RPK-74M grip",
+       "Polymer pistol grip of the RPK-74M."
+      ],
+      "ru": [
+       "Пистолетная рукоятка РПК-74М",
+       "Рукоятка РПК-74М",
+       "Полимерная пистолетная рукоятка РПК-74М."
+      ]
+     },
+     "item": {
+      "clone": "5649ad3f4bdc2df8348b4585",
+      "base": 800,
+      "price": 1300
+     }
+    },
+    "stock": {
+     "prefab": "stock_rpk74m_molot_rpk74m_std_fold",
+     "template": "st",
+     "slot": [
+      0.0001,
+      -0.2308,
+      -0.0186
+     ],
+     "pieces": [
+      "folding_stock"
+     ],
+     "text": {
+      "en": [
+       "RPK-74M stock",
+       "RPK-74M stock",
+       "Side-folding polymer stock of the RPK-74M, shown unfolded."
+      ],
+      "ru": [
+       "Приклад РПК-74М",
+       "Приклад РПК-74М",
+       "Складной полимерный приклад РПК-74М."
+      ]
+     },
+     "item": {
+      "clone": "5649b1c04bdc2d16268b457c",
+      "base": 900,
+      "price": 2200
+     }
+    },
+    "muzzle": {
+     "prefab": "muzzle_rpk74m_molot_std_545x39",
+     "template": "mz",
+     "slot": [
+      0.0,
+      -1.057,
+      -0.0005
+     ],
+     "pieces": [
+      "Circle.002"
+     ],
+     "children": {
+      "muzzleflash_000": [
+       0.0,
+       -1.103,
+       0.0
+      ],
+      "muzzleflash_001": [
+       -0.011,
+       -1.09,
+       0.0
+      ],
+      "muzzleflash_002": [
+       0.011,
+       -1.09,
+       0.0
+      ]
+     },
+     "text": {
+      "en": [
+       "RPK-74M flash hider",
+       "RPK-74M FH",
+       "Slotted flash hider of the RPK-74M."
+      ],
+      "ru": [
+       "Пламегаситель РПК-74М",
+       "ПГ РПК-74М",
+       "Щелевой пламегаситель РПК-74М."
+      ]
+     },
+     "item": {
+      "clone": "5649aa744bdc2ded0b8b457e",
+      "base": 600,
+      "price": 1300
+     }
+    },
+    "bipod": {
+     "prefab": "bipod_rpk74m_molot_rpk74m_std",
+     "template": "srk",
+     "slot": [
+      0.0,
+      -1.001,
+      -0.0005
+     ],
+     "pieces": [
+      "bipods_base",
+      "bipod_L",
+      "bipod_R"
+     ],
+     "drop_children": [
+      "mod_aim_camera"
+     ],
+     "text": {
+      "en": [
+       "RPK-74M bipod",
+       "RPK-74M bipod",
+       "Folding bipod of the RPK-74M, shown folded."
+      ],
+      "ru": [
+       "Сошки РПК-74М",
+       "Сошки РПК-74М",
+       "Складные сошки РПК-74М, в сложенном положении."
+      ]
+     },
+     "item": {
+      "clone": "56ea8222d2720b69698b4567",
+      "base": 1500,
+      "price": 2900
+     }
+    }
+   },
+   "points": {
+    "mod_muzzle": [
+     0.0,
+     -1.057,
+     -0.0005
+    ],
+    "fireport": [
+     0.0,
+     -1.103,
+     -0.0005
+    ],
+    "aim_camera": [
+     0.0,
+     -0.1136,
+     0.0503
+    ]
+   },
+   "new_points": {
+    "mod_bipod": [
+     0.0,
+     -1.001,
+     -0.0005
+    ]
+   },
+   "sizes": {
+    "receiver": 2048,
+    "barrel": 2048,
+    "cover": 2048,
+    "handguard": 2048,
+    "stock": 2048,
+    "mag": 2048
+   },
+   "item": {
+    "name": "weapon_molot_rpk74m_545x39",
+    "caliber": null,
+    "ammo": null,
+    "mag_size": 45,
+    "price": 50000,
+    "base": 10400,
+    "props": {
+     "Weight": 3.1,
+     "bFirerate": 600,
+     "RecoilForceUp": 70,
+     "RecoilForceBack": 240,
+     "Ergonomics": 11,
+     "bEffDist": 800
+    },
+    "also_fits": {
+     "cover": [
+      "5649af094bdc2df8348b4586",
+      "5649af884bdc2d1b2b8b4589"
+     ],
+     "sight": [
+      "5649b0544bdc2d1b2b8b458a",
+      "5649d9a14bdc2d79388b4580"
+     ],
+     "handguard": [
+      "5648ae314bdc2d3d1c8b457f",
+      "5648b0744bdc2d363b8b4578",
+      "5648b1504bdc2d9d488b4584",
+      "57cff947245977638e6f2a19",
+      "57cffd8224597763b03fc609",
+      "57cffddc24597763133760c6",
+      "57cffe0024597763b03fc60b",
+      "57cffe20245977632f391a9d",
+      "5648b2414bdc2d3b4c8b4578",
+      "5648b4534bdc2d3d1c8b4580"
+     ],
+     "grip": [
+      "5649ad3f4bdc2df8348b4585",
+      "5649ade84bdc2d1b2b8b4587",
+      "57e3dba62459770f0c32322b",
+      "5649ae4a4bdc2d1b2b8b4588"
+     ],
+     "mag": [
+      "564ca9df4bdc2d35148b4569",
+      "564ca99c4bdc2d16268b4589",
+      "55d480c04bdc2d1d4e8b456a",
+      "55d481904bdc2d8c2f8b456a",
+      "55d482194bdc2d1d4e8b456b",
+      "55d4837c4bdc2d1d4e8b456c",
+      "@ak12/mag"
+     ],
+     "muzzle": [
+      "5649aa744bdc2ded0b8b457e",
+      "5649ab884bdc2ded0b8b457f",
+      "57dc324a24597759501edc20",
+      "564caa3d4bdc2d17108b458e"
+     ]
+    }
+   },
+   "text": {
+    "en": [
+     "Kalashnikov RPK-74M 5.45x39 light machine gun",
+     "RPK-74M",
+     "Modernized RPK-74 with polymer furniture and a side-folding stock."
+    ],
+    "ru": [
+     "Ручной пулемет Калашникова РПК-74М 5.45x39",
+     "РПК-74М",
+     "Модернизированный РПК-74 с полимерной фурнитурой и складным прикладом."
+    ]
+   },
+   "game_parts": {
+    "mag": {
+     "id": "55d481904bdc2d8c2f8b456a",
+     "template": "mag45",
+     "slot": [
+      -0.0001,
+      -0.4402,
+      -0.0241
+     ]
+    }
+   }
+  },
+  "mpikm": {
+   "name": "weapon_mpikm_762x39",
+   "dump": {
+    "zip": "low-poly-mpi-km-k.zip",
+    "transform": [
+     "0.1",
+     "-0.3612",
+     "-0.01813"
+    ]
+   },
+   "split": {
+    "mpikmk receiver core": {
+     "from": "mpikmk receiver",
+     "islands_not_in": [
+      [
+       [
+        -0.05,
+        -0.538,
+        0.04
+       ],
+       [
+        0.05,
+        -0.448,
+        0.056
+       ]
+      ]
+     ]
+    },
+    "mpikmk rear sight": {
+     "from": "mpikmk receiver",
+     "islands_in": [
+      [
+       -0.05,
+       -0.538,
+       0.04
+      ],
+      [
+       0.05,
+       -0.448,
+       0.056
+      ]
+     ]
+    }
+   },
+   "nodes": {
+    "weapon_izhmash_ak74n_545x39_LOD0": [
+     "mpikmk receiver core",
+     "mpikmk barrel"
+    ],
+    "bolt_LOD0": [
+     "mpikmk bolt"
+    ],
+    "trigger": [
+     "mpikmk trigga"
+    ],
+    "selector_LOD0": [
+     "mpikmk selector"
+    ],
+    "release_LOD0": [
+     "mpikmk mag release"
+    ]
+   },
+   "parts": {
+    "cover": {
+     "prefab": "reciever_mpikm_suhl_mpikm_std",
+     "template": "dcs",
+     "slot": [
+      0.0001,
+      -0.471,
+      0.0394
+     ],
+     "pieces": [
+      "mpikmk dust cover"
+     ],
+     "text": {
+      "en": [
+       "MPi-KM dust cover",
+       "MPi-KM cover",
+       "Ribbed dust cover of the MPi-KM."
+      ],
+      "ru": [
+       "Крышка ствольной коробки MPi-KM",
+       "Крышка MPi-KM",
+       "Штатная крышка ствольной коробки MPi-KM."
+      ]
+     },
+     "item": {
+      "clone": "5649af094bdc2df8348b4586",
+      "base": 400,
+      "price": 900
+     }
+    },
+    "sight": {
+     "prefab": "sight_rear_mpikm_suhl_mpikm_std",
+     "template": "srk",
+     "slot": [
+      0.0001,
+      -0.5162,
+      0.0473
+     ],
+     "pieces": [
+      "mpikmk rear sight"
+     ],
+     "drop_children": [
+      "mod_aim_camera"
+     ],
+     "text": {
+      "en": [
+       "MPi-KM rear sight",
+       "MPi-KM RS",
+       "Adjustable rear sight of the MPi-KM."
+      ],
+      "ru": [
+       "Прицельная планка MPi-KM",
+       "Целик MPi-KM",
+       "Штатная прицельная планка MPi-KM."
+      ]
+     },
+     "item": {
+      "clone": "5649b0544bdc2d1b2b8b458a",
+      "base": 370,
+      "price": 700
+     }
+    },
+    "handguard": {
+     "prefab": "handguard_mpikm_suhl_mpikm_std_plastic",
+     "template": "hgw",
+     "slot": [
+      0.0001,
+      -0.4895,
+      0.0124
+     ],
+     "pieces": [
+      "mpikmk handguard"
+     ],
+     "text": {
+      "en": [
+       "MPi-KM handguard",
+       "MPi-KM HG",
+       "Bakelite handguard of the East German MPi-KM."
+      ],
+      "ru": [
+       "Цевье MPi-KM",
+       "Цевье MPi-KM",
+       "Бакелитовое цевье MPi-KM."
+      ]
+     },
+     "item": {
+      "clone": "5648b0744bdc2d363b8b4578",
+      "base": 300,
+      "price": 900
+     }
+    },
+    "grip": {
+     "prefab": "pistolgrip_mpikm_suhl_mpikm_std_plastic",
+     "template": "pg",
+     "slot": [
+      0.0,
+      -0.3038,
+      -0.0355
+     ],
+     "pieces": [
+      "mpikmk grip"
+     ],
+     "text": {
+      "en": [
+       "MPi-KM pistol grip",
+       "MPi-KM grip",
+       "Bakelite pistol grip of the MPi-KM."
+      ],
+      "ru": [
+       "Пистолетная рукоятка MPi-KM",
+       "Рукоятка MPi-KM",
+       "Бакелитовая пистолетная рукоятка MPi-KM."
+      ]
+     },
+     "item": {
+      "clone": "5649ad3f4bdc2df8348b4585",
+      "base": 800,
+      "price": 1300
+     }
+    },
+    "stock": {
+     "prefab": "stock_mpikm_suhl_mpikms_std_fold",
+     "template": "st",
+     "slot": [
+      0.0001,
+      -0.2308,
+      -0.0186
+     ],
+     "pieces": [
+      "mpikmk stock"
+     ],
+     "text": {
+      "en": [
+       "MPi-KM stock",
+       "MPi-KM stock",
+       "Side-folding wire stock of the MPi-KMS, shown unfolded."
+      ],
+      "ru": [
+       "Приклад MPi-KM",
+       "Приклад MPi-KM",
+       "Складной проволочный приклад MPi-KMS."
+      ]
+     },
+     "item": {
+      "clone": "5649b1c04bdc2d16268b457c",
+      "base": 900,
+      "price": 2200
+     }
+    },
+    "mag": {
+     "prefab": "mag_mpikm_suhl_std_762x39_30",
+     "template": "mag",
+     "slot": [
+      -0.0001,
+      -0.4402,
+      -0.0241
+     ],
+     "pieces": [
+      "akm 30rnd empty steel mag"
+     ],
+     "children": {
+      "patron_001": [
+       -0.0038,
+       -0.384,
+       -0.0078
+      ],
+      "patron_002": [
+       0.0038,
+       -0.384,
+       -0.0131
+      ],
+      "patron_003": [
+       -0.0038,
+       -0.384,
+       -0.0185
+      ]
+     },
+     "text": {
+      "en": [
+       "AK 30-round 7.62x39 steel magazine",
+       "AK 7.62 30rnd",
+       "30-round ribbed steel AKM-type magazine for 7.62x39. Fits the MPi-KMS and the Zastava M70."
+      ],
+      "ru": [
+       "Магазин АК 7.62x39 на 30 патронов, сталь",
+       "АК 7.62 30п",
+       "30-зарядный ребристый стальной магазин под патрон 7.62x39. Подходит к MPi-KMS и Zastava M70."
+      ]
+     },
+     "item": {
+      "clone": "55d480c04bdc2d1d4e8b456a",
+      "base": 2700,
+      "price": 3900
+     }
+    },
+    "muzzle": {
+     "prefab": "muzzle_mpikm_suhl_std_762x39",
+     "template": "mz",
+     "slot": [
+      0.0,
+      -0.76,
+      -0.0005
+     ],
+     "pieces": [
+      "mpikmk flash hider"
+     ],
+     "children": {
+      "muzzleflash_000": [
+       0.0,
+       -0.803,
+       0.0
+      ],
+      "muzzleflash_001": [
+       -0.011,
+       -0.79,
+       0.0
+      ],
+      "muzzleflash_002": [
+       0.011,
+       -0.79,
+       0.0
+      ]
+     },
+     "text": {
+      "en": [
+       "MPi-KM flash hider",
+       "MPi-KM FH",
+       "Flash hider of the MPi-KM."
+      ],
+      "ru": [
+       "Пламегаситель MPi-KM",
+       "ПГ MPi-KM",
+       "Пламегаситель MPi-KM."
+      ]
+     },
+     "item": {
+      "clone": "5649aa744bdc2ded0b8b457e",
+      "base": 600,
+      "price": 1300
+     }
+    }
+   },
+   "points": {
+    "mod_muzzle": [
+     0.0,
+     -0.76,
+     -0.0005
+    ],
+    "fireport": [
+     0.0,
+     -0.803,
+     -0.0005
+    ],
+    "aim_camera": [
+     0.0,
+     -0.1136,
+     0.0529
+    ]
+   },
+   "new_points": {},
+   "sizes": {
+    "receiver": 2048,
+    "barrel": 2048,
+    "cover": 2048,
+    "handguard": 2048,
+    "stock": 2048,
+    "mag": 2048
+   },
+   "item": {
+    "name": "weapon_suhl_mpikms_762x39",
+    "caliber": "Caliber762x39",
+    "ammo": [
+     "5656d7c34bdc2d9d198b4587"
+    ],
+    "mag_size": 30,
+    "price": 38000,
+    "base": 9000,
+    "props": {
+     "Weight": 2.2,
+     "bFirerate": 600,
+     "RecoilForceUp": 125,
+     "RecoilForceBack": 340,
+     "Ergonomics": 16,
+     "bEffDist": 400,
+     "Width": 4
+    },
+    "also_fits": {
+     "cover": [
+      "5649af094bdc2df8348b4586",
+      "5649af884bdc2d1b2b8b4589"
+     ],
+     "sight": [
+      "5649b0544bdc2d1b2b8b458a",
+      "5649d9a14bdc2d79388b4580"
+     ],
+     "handguard": [
+      "5648ae314bdc2d3d1c8b457f",
+      "5648b0744bdc2d363b8b4578",
+      "5648b1504bdc2d9d488b4584",
+      "57cff947245977638e6f2a19",
+      "57cffd8224597763b03fc609",
+      "57cffddc24597763133760c6",
+      "57cffe0024597763b03fc60b",
+      "57cffe20245977632f391a9d",
+      "5648b2414bdc2d3b4c8b4578",
+      "5648b4534bdc2d3d1c8b4580"
+     ],
+     "grip": [
+      "5649ad3f4bdc2df8348b4585",
+      "5649ade84bdc2d1b2b8b4587",
+      "57e3dba62459770f0c32322b",
+      "5649ae4a4bdc2d1b2b8b4588"
+     ],
+     "muzzle": [
+      "5649ab884bdc2ded0b8b457f"
+     ]
+    }
+   },
+   "text": {
+    "en": [
+     "MPi-KMS 7.62x39 assault rifle",
+     "MPi-KMS",
+     "East German AKM with bakelite furniture and a side-folding wire stock, chambered in 7.62x39."
+    ],
+    "ru": [
+     "Автомат MPi-KMS 7.62x39",
+     "MPi-KMS",
+     "Восточногерманский вариант АКМ с бакелитовой фурнитурой и складным проволочным прикладом под патрон 7.62x39."
+    ]
+   }
+  },
+  "ak12": {
+   "name": "weapon_ak12_545x39",
+   "dump": {
+    "zip": "ak-12-2017-low-poly.zip",
+    "transform": [
+     "1",
+     "-0.270",
+     "-0.092",
+     "yback"
+    ],
+    "materials": {
+     "AK-12 2017 1 Material 1": "h-190",
+     "AK-12 2017 1 Material 2": "stell",
+     "AK-12 2017 1 Material 3": "finish_milled",
+     "AK-12 2017 1 Material 4": "polymer",
+     "AK-12 2017 1 Material 5": "polymer",
+     "AK-12 2017 1 Material 6": "polymer_rough"
+    },
+    "peephole": {
+     "piece": "AK-12 2017 1 Rear Sight Aperture 1",
+     "centre": [
+      0.0,
+      0.0541
+     ],
+     "hole": 0.00107,
+     "to": 0.0026,
+     "keep": 0.0039
+    }
+   },
+   "split": {
+    "ak12 handguard shell": {
+     "from": "AK-12 2017 1",
+     "islands_in": [
+      [
+       -0.03,
+       -0.57,
+       -0.02
+      ],
+      [
+       0.03,
+       -0.55,
+       0.03
+      ]
+     ]
+    },
+    "ak12 cover shell": {
+     "from": "AK-12 2017 1",
+     "islands_in": [
+      [
+       -0.03,
+       -0.36,
+       0.015
+      ],
+      [
+       0.03,
+       -0.35,
+       0.022
+      ]
+     ]
+    },
+    "ak12 cover rail": {
+     "from": "AK-12 2017 1",
+     "islands_in": [
+      [
+       -0.03,
+       -0.375,
+       0.035
+      ],
+      [
+       0.03,
+       -0.36,
+       0.04
+      ]
+     ]
+    },
+    "ak12 grip shell": {
+     "from": "AK-12 2017 1",
+     "islands_in": [
+      [
+       -0.03,
+       -0.3,
+       -0.12
+      ],
+      [
+       0.03,
+       -0.25,
+       -0.06
+      ]
+     ]
+    },
+    "ak12 barrel": {
+     "from": "AK-12 2017 1",
+     "islands_in": [
+      [
+       -0.03,
+       -1.0,
+       -0.05
+      ],
+      [
+       0.03,
+       -0.575,
+       0.06
+      ]
+     ]
+    },
+    "ak12 receiver": {
+     "from": "AK-12 2017 1",
+     "islands_not_in": [
+      [
+       [
+        -0.03,
+        -0.57,
+        -0.02
+       ],
+       [
+        0.03,
+        -0.55,
+        0.03
+       ]
+      ],
+      [
+       [
+        -0.03,
+        -0.36,
+        0.015
+       ],
+       [
+        0.03,
+        -0.35,
+        0.022
+       ]
+      ],
+      [
+       [
+        -0.03,
+        -0.375,
+        0.035
+       ],
+       [
+        0.03,
+        -0.36,
+        0.04
+       ]
+      ],
+      [
+       [
+        -0.03,
+        -0.3,
+        -0.12
+       ],
+       [
+        0.03,
+        -0.25,
+        -0.06
+       ]
+      ],
+      [
+       [
+        -0.03,
+        -1.0,
+        -0.05
+       ],
+       [
+        0.03,
+        -0.575,
+        0.06
+       ]
+      ]
+     ]
+    }
+   },
+   "nodes": {
+    "weapon_izhmash_ak74n_545x39_LOD0": [
+     "ak12 receiver",
+     "ak12 barrel",
+     "AK-12 2017 1 Part 1",
+     "AK-12 2017 1 Part 2",
+     "AK-12 2017 1 Part 3",
+     "AK-12 2017 1 Hammer 1"
+    ],
+    "bolt_LOD0": [
+     "AK-12 2017 1 Bolt 1",
+     "AK-12 2017 1 Bolt Carrier 1"
+    ],
+    "trigger": [
+     "AK-12 2017 1 Trigger 1"
+    ],
+    "selector_LOD0": [
+     "AK-12 2017 1 Selector 1"
+    ],
+    "release_LOD0": [
+     "AK-12 2017 1 Release 1"
+    ]
+   },
+   "parts": {
+    "cover": {
+     "prefab": "reciever_ak12_izhmash_ak12_std",
+     "template": "dc",
+     "slot": [
+      0.0001,
+      -0.471,
+      0.0394
+     ],
+     "pieces": [
+      "ak12 cover shell",
+      "ak12 cover rail"
+     ],
+     "new_children": {
+      "mod_sight_rear": "mod_scope"
+     },
+     "children": {
+      "mod_scope": [
+       0.0,
+       -0.395,
+       0.0415
+      ],
+      "mod_sight_rear": [
+       0.0,
+       -0.31,
+       0.0415
+      ]
+     },
+     "text": {
+      "en": [
+       "AK-12 dust cover with rail",
+       "AK-12 cover",
+       "Dust cover of the AK-12 with a full-length Picatinny rail."
+      ],
+      "ru": [
+       "Крышка ствольной коробки АК-12 с планкой",
+       "Крышка АК-12",
+       "Крышка ствольной коробки АК-12 с планкой Пикатинни."
+      ]
+     },
+     "item": {
+      "clone": "5649af884bdc2d1b2b8b4589",
+      "base": 2400,
+      "price": 4200
+     }
+    },
+    "sight": {
+     "prefab": "sight_rear_ak12_izhmash_ak12_std",
+     "template": "sr",
+     "slot": [
+      0.0,
+      -0.31,
+      0.0415
+     ],
+     "pieces": [
+      "AK-12 2017 1 Rear Sight 1",
+      "AK-12 2017 1 Rear Sight Aperture 1",
+      "AK-12 2017 1 Rear Sight Base 1",
+      "AK-12 2017 1 Rear Sight Slider 1"
+     ],
+     "drop_children": [
+      "mod_aim_camera"
+     ],
+     "on": "cover",
+     "text": {
+      "en": [
+       "AK-12 rear sight",
+       "AK-12 RS",
+       "Detachable diopter rear sight of the AK-12. Mounts on the rail of the dust cover."
+      ],
+      "ru": [
+       "Целик АК-12",
+       "Целик АК-12",
+       "Съемный диоптрический целик АК-12."
+      ]
+     },
+     "item": {
+      "clone": "5649b0544bdc2d1b2b8b458a",
+      "base": 370,
+      "price": 1400
+     }
+    },
+    "handguard": {
+     "prefab": "handguard_ak12_izhmash_ak12_std",
+     "template": "hg",
+     "slot": [
+      0.0001,
+      -0.4895,
+      0.0124
+     ],
+     "pieces": [
+      "ak12 handguard shell",
+      "AK-12 2017 1 Handguard Side Rail 1",
+      "AK-12 2017 1 Handguard Side Rail 1.001"
+     ],
+     "children": {
+      "mod_scope": [
+       0.0,
+       -0.545,
+       0.0415
+      ],
+      "mod_tactical_000": [
+       0.0,
+       -0.612,
+       0.0415
+      ],
+      "mod_foregrip": [
+       0.0,
+       -0.575,
+       -0.0275
+      ],
+      "mod_tactical_004": [
+       0.0,
+       -0.617,
+       -0.0275
+      ],
+      "mod_tactical_001": [
+       -0.0229,
+       -0.6145,
+       0.0251
+      ],
+      "mod_tactical_002": [
+       0.0229,
+       -0.6145,
+       0.0251
+      ]
+     },
+     "text": {
+      "en": [
+       "AK-12 handguard",
+       "AK-12 HG",
+       "Handguard of the AK-12 with rails on the top, the bottom and both sides."
+      ],
+      "ru": [
+       "Цевье АК-12",
+       "Цевье АК-12",
+       "Цевье АК-12 с планками сверху, снизу и по бокам."
+      ]
+     },
+     "item": {
+      "clone": "5648b4534bdc2d3d1c8b4580",
+      "base": 3600,
+      "price": 5600
+     }
+    },
+    "grip": {
+     "prefab": "pistolgrip_ak12_izhmash_ak12_std",
+     "template": "pg",
+     "slot": [
+      0.0,
+      -0.3038,
+      -0.0355
+     ],
+     "pieces": [
+      "ak12 grip shell",
+      "AK-12 2017 1 Grip Storage 1"
+     ],
+     "text": {
+      "en": [
+       "AK-12 pistol grip",
+       "AK-12 grip",
+       "Ergonomic pistol grip of the AK-12 with a storage compartment."
+      ],
+      "ru": [
+       "Пистолетная рукоятка АК-12",
+       "Рукоятка АК-12",
+       "Эргономичная рукоятка АК-12 с пеналом."
+      ]
+     },
+     "item": {
+      "clone": "5649ade84bdc2d1b2b8b4587",
+      "base": 900,
+      "price": 1700
+     }
+    },
+    "stock": {
+     "prefab": "stock_ak12_izhmash_ak12_std",
+     "template": "st",
+     "slot": [
+      0.0001,
+      -0.2308,
+      -0.0186
+     ],
+     "pieces": [
+      "AK-12 2017 1 Stock 1",
+      "AK-12 2017 1 Stock 2",
+      "AK-12 2017 1 Stock 2 Butt Plate 1",
+      "AK-12 2017 1 Stock 2 Part 1",
+      "AK-12 2017 1 Stock 2 Part 2",
+      "AK-12 2017 1 Stock 2 Part 3",
+      "AK-12 2017 1 Stock Lever 1",
+      "AK-12 2017 1 Stock Lever Spring 1"
+     ],
+     "text": {
+      "en": [
+       "AK-12 adjustable stock",
+       "AK-12 stock",
+       "Folding stock of the AK-12, adjustable for length."
+      ],
+      "ru": [
+       "Приклад АК-12",
+       "Приклад АК-12",
+       "Складной регулируемый приклад АК-12."
+      ]
+     },
+     "item": {
+      "clone": "5649b0fc4bdc2d17108b4588",
+      "base": 1500,
+      "price": 4300
+     }
+    },
+    "mag": {
+     "prefab": "mag_ak12_izhmash_std_545x39_30",
+     "template": "mag",
+     "slot": [
+      -0.0001,
+      -0.4402,
+      -0.0241
+     ],
+     "pieces": [
+      "AK-12 2017 1 Magazine 1",
+      "AK-12 2017 1 Magazine Follower 1"
+     ],
+     "children": {
+      "patron_001": [
+       -0.003,
+       -0.38,
+       -0.0115
+      ],
+      "patron_002": [
+       0.003,
+       -0.381,
+       -0.0185
+      ],
+      "patron_003": [
+       -0.003,
+       -0.381,
+       -0.0265
+      ]
+     },
+     "text": {
+      "en": [
+       "AK-12 30-round 5.45x39 magazine",
+       "AK-12 5.45",
+       "30-round polymer magazine of the AK-12 with round-count windows."
+      ],
+      "ru": [
+       "Магазин АК-12 5.45x39 на 30 патронов",
+       "АК-12 5.45",
+       "30-зарядный полимерный магазин АК-12 с окнами контроля патронов."
+      ]
+     },
+     "item": {
+      "clone": "55d480c04bdc2d1d4e8b456a",
+      "base": 2400,
+      "price": 2900
+     }
+    },
+    "muzzle": {
+     "prefab": "muzzle_ak12_izhmash_std_545x39",
+     "template": "mz",
+     "slot": [
+      0.0,
+      -0.805,
+      -0.0005
+     ],
+     "pieces": [
+      "AK-12 2017 1 Muzzle Brake 1"
+     ],
+     "children": {
+      "muzzleflash_000": [
+       0.0,
+       -0.892,
+       0.0
+      ],
+      "muzzleflash_001": [
+       -0.011,
+       -0.875,
+       0.0
+      ],
+      "muzzleflash_002": [
+       0.011,
+       -0.875,
+       0.0
+      ]
+     },
+     "text": {
+      "en": [
+       "AK-12 5.45x39 muzzle brake",
+       "AK-12 MB",
+       "Muzzle brake-compensator of the AK-12."
+      ],
+      "ru": [
+       "Дульный тормоз АК-12 5.45x39",
+       "ДТК АК-12",
+       "Дульный тормоз-компенсатор АК-12."
+      ]
+     },
+     "item": {
+      "clone": "5649aa744bdc2ded0b8b457e",
+      "base": 600,
+      "price": 2100
+     }
+    }
+   },
+   "points": {
+    "mod_muzzle": [
+     0.0,
+     -0.805,
+     -0.0005
+    ],
+    "fireport": [
+     0.0,
+     -0.892,
+     -0.0005
+    ],
+    "aim_camera": [
+     0.0,
+     -0.1136,
+     0.0548
+    ]
+   },
+   "new_points": {},
+   "sizes": {
+    "receiver": 2048,
+    "barrel": 2048,
+    "cover": 2048,
+    "handguard": 2048,
+    "stock": 2048,
+    "mag": 2048
+   },
+   "item": {
+    "name": "weapon_izhmash_ak12_545x39",
+    "caliber": null,
+    "ammo": null,
+    "mag_size": 30,
+    "price": 54000,
+    "base": 9600,
+    "props": {
+     "Weight": 2.1,
+     "bFirerate": 700,
+     "RecoilForceUp": 88,
+     "RecoilForceBack": 270,
+     "Ergonomics": 21,
+     "bEffDist": 650
+    },
+    "also_fits": {
+     "grip": [
+      "5649ad3f4bdc2df8348b4585",
+      "5649ade84bdc2d1b2b8b4587",
+      "57e3dba62459770f0c32322b",
+      "5649ae4a4bdc2d1b2b8b4588"
+     ],
+     "mag": [
+      "564ca9df4bdc2d35148b4569",
+      "564ca99c4bdc2d16268b4589",
+      "55d480c04bdc2d1d4e8b456a",
+      "55d481904bdc2d8c2f8b456a",
+      "55d482194bdc2d1d4e8b456b",
+      "55d4837c4bdc2d1d4e8b456c"
+     ],
+     "muzzle": [
+      "5649aa744bdc2ded0b8b457e",
+      "5649ab884bdc2ded0b8b457f",
+      "57dc324a24597759501edc20",
+      "564caa3d4bdc2d17108b458e"
+     ]
+    }
+   },
+   "text": {
+    "en": [
+     "Kalashnikov AK-12 5.45x39 assault rifle",
+     "AK-12",
+     "2017-pattern AK-12 with a free-floating barrel, an adjustable folding stock and rails all around."
+    ],
+    "ru": [
+     "Автомат Калашникова АК-12 5.45x39",
+     "АК-12",
+     "АК-12 образца 2017 года со складным регулируемым прикладом и планками для навесного оборудования."
+    ]
+   }
+  },
+  "m70": {
+   "name": "weapon_m70_762x39",
+   "dump": {
+    "zip": "low-poly-zastava-m70.zip",
+    "transform": [
+     "0.1",
+     "-0.3612",
+     "-0.01813"
+    ],
+    "materials": {
+     "resin": "polymer_rough"
+    }
+   },
+   "split": {
+    "zstvm70 receiver core": {
+     "from": "zstvm70 receiver",
+     "islands_not_in": [
+      [
+       [
+        -0.05,
+        -0.538,
+        0.04
+       ],
+       [
+        0.05,
+        -0.448,
+        0.056
+       ]
+      ]
+     ]
+    },
+    "zstvm70 rear sight": {
+     "from": "zstvm70 receiver",
+     "islands_in": [
+      [
+       -0.05,
+       -0.538,
+       0.04
+      ],
+      [
+       0.05,
+       -0.448,
+       0.056
+      ]
+     ]
+    }
+   },
+   "nodes": {
+    "weapon_izhmash_ak74n_545x39_LOD0": [
+     "zstvm70 receiver core",
+     "zstvm70 barrel"
+    ],
+    "bolt_LOD0": [
+     "zstvm70 bolt"
+    ],
+    "trigger": [
+     "zstvm70 trigga"
+    ],
+    "selector_LOD0": [
+     "zstvm70 selector"
+    ],
+    "release_LOD0": [
+     "zstvm70 mag release"
+    ]
+   },
+   "parts": {
+    "cover": {
+     "prefab": "reciever_m70_zastava_m70_std",
+     "template": "dcs",
+     "slot": [
+      0.0001,
+      -0.471,
+      0.0394
+     ],
+     "pieces": [
+      "zstvm70 dust cover"
+     ],
+     "text": {
+      "en": [
+       "Zastava M70 dust cover",
+       "M70 cover",
+       "Dust cover of the Zastava M70."
+      ],
+      "ru": [
+       "Крышка ствольной коробки Zastava M70",
+       "Крышка M70",
+       "Крышка ствольной коробки Zastava M70."
+      ]
+     },
+     "item": {
+      "clone": "5649af094bdc2df8348b4586",
+      "base": 400,
+      "price": 900
+     }
+    },
+    "sight": {
+     "prefab": "sight_rear_m70_zastava_m70_std",
+     "template": "srk",
+     "slot": [
+      0.0001,
+      -0.5162,
+      0.0473
+     ],
+     "pieces": [
+      "zstvm70 rear sight"
+     ],
+     "drop_children": [
+      "mod_aim_camera"
+     ],
+     "text": {
+      "en": [
+       "Zastava M70 rear sight",
+       "M70 RS",
+       "Adjustable rear sight of the Zastava M70."
+      ],
+      "ru": [
+       "Прицельная планка Zastava M70",
+       "Целик M70",
+       "Прицельная планка Zastava M70."
+      ]
+     },
+     "item": {
+      "clone": "5649b0544bdc2d1b2b8b458a",
+      "base": 370,
+      "price": 700
+     }
+    },
+    "handguard": {
+     "prefab": "handguard_m70_zastava_m70_std_wood",
+     "template": "hgw",
+     "slot": [
+      0.0001,
+      -0.4895,
+      0.0124
+     ],
+     "pieces": [
+      "zstvm70 handguard"
+     ],
+     "text": {
+      "en": [
+       "Zastava M70 handguard",
+       "M70 HG",
+       "Wooden handguard of the Zastava M70 with its three cooling slots."
+      ],
+      "ru": [
+       "Цевье Zastava M70",
+       "Цевье M70",
+       "Цевье Zastava M70."
+      ]
+     },
+     "item": {
+      "clone": "5648b0744bdc2d363b8b4578",
+      "base": 300,
+      "price": 900
+     }
+    },
+    "grip": {
+     "prefab": "pistolgrip_m70_zastava_m70_std_plastic",
+     "template": "pg",
+     "slot": [
+      0.0,
+      -0.3038,
+      -0.0355
+     ],
+     "pieces": [
+      "zstvm70 grip"
+     ],
+     "text": {
+      "en": [
+       "Zastava M70 pistol grip",
+       "M70 grip",
+       "Ribbed polymer pistol grip of the Zastava M70."
+      ],
+      "ru": [
+       "Пистолетная рукоятка Zastava M70",
+       "Рукоятка M70",
+       "Пистолетная рукоятка Zastava M70."
+      ]
+     },
+     "item": {
+      "clone": "5649ad3f4bdc2df8348b4585",
+      "base": 700,
+      "price": 1200
+     }
+    },
+    "stock": {
+     "prefab": "stock_m70_zastava_m70_std_wood",
+     "template": "st",
+     "slot": [
+      0.0001,
+      -0.2308,
+      -0.0186
+     ],
+     "pieces": [
+      "zstvm70 stock"
+     ],
+     "text": {
+      "en": [
+       "Zastava M70 stock",
+       "M70 stock",
+       "Fixed wooden stock of the Zastava M70 with a rubber butt pad."
+      ],
+      "ru": [
+       "Приклад Zastava M70",
+       "Приклад M70",
+       "Приклад Zastava M70."
+      ]
+     },
+     "item": {
+      "clone": "5649b1c04bdc2d16268b457c",
+      "base": 800,
+      "price": 1900
+     }
+    },
+    "muzzle": {
+     "prefab": "muzzle_m70_zastava_std_762x39",
+     "template": "mz",
+     "slot": [
+      0.0,
+      -0.857,
+      -0.0005
+     ],
+     "pieces": [
+      "zstvm70 muzzle nut"
+     ],
+     "children": {
+      "muzzleflash_000": [
+       0.0,
+       -0.875,
+       0.0
+      ],
+      "muzzleflash_001": [
+       -0.011,
+       -0.868,
+       0.0
+      ],
+      "muzzleflash_002": [
+       0.011,
+       -0.868,
+       0.0
+      ]
+     },
+     "text": {
+      "en": [
+       "Zastava M70 muzzle nut",
+       "M70 nut",
+       "Thread protector of the Zastava M70's barrel."
+      ],
+      "ru": [
+       "Дульная гайка Zastava M70",
+       "Гайка M70",
+       "Дульная гайка Zastava M70."
+      ]
+     },
+     "item": {
+      "clone": "5649aa744bdc2ded0b8b457e",
+      "base": 200,
+      "price": 500
+     }
+    }
+   },
+   "points": {
+    "mod_muzzle": [
+     0.0,
+     -0.857,
+     -0.0005
+    ],
+    "fireport": [
+     0.0,
+     -0.875,
+     -0.0005
+    ],
+    "aim_camera": [
+     0.0,
+     -0.1136,
+     0.0543
+    ]
+   },
+   "new_points": {},
+   "sizes": {
+    "receiver": 2048,
+    "barrel": 2048,
+    "cover": 2048,
+    "handguard": 2048,
+    "stock": 2048,
+    "mag": 2048
+   },
+   "game_parts": {
+    "mag": {
+     "uses": "mpikm/mag",
+     "slot": [
+      -0.0001,
+      -0.4402,
+      -0.0241
+     ]
+    }
+   },
+   "item": {
+    "name": "weapon_zastava_m70_762x39",
+    "caliber": "Caliber762x39",
+    "ammo": [
+     "5656d7c34bdc2d9d198b4587"
+    ],
+    "mag_size": 30,
+    "price": 36000,
+    "base": 8800,
+    "props": {
+     "Weight": 2.5,
+     "bFirerate": 620,
+     "RecoilForceUp": 120,
+     "RecoilForceBack": 325,
+     "Ergonomics": 15,
+     "bEffDist": 400
+    },
+    "also_fits": {
+     "cover": [
+      "5649af094bdc2df8348b4586",
+      "5649af884bdc2d1b2b8b4589"
+     ],
+     "sight": [
+      "5649b0544bdc2d1b2b8b458a",
+      "5649d9a14bdc2d79388b4580"
+     ],
+     "handguard": [
+      "5648ae314bdc2d3d1c8b457f",
+      "5648b0744bdc2d363b8b4578",
+      "5648b1504bdc2d9d488b4584",
+      "57cff947245977638e6f2a19",
+      "57cffd8224597763b03fc609",
+      "57cffddc24597763133760c6",
+      "57cffe0024597763b03fc60b",
+      "57cffe20245977632f391a9d",
+      "5648b2414bdc2d3b4c8b4578",
+      "5648b4534bdc2d3d1c8b4580"
+     ],
+     "grip": [
+      "5649ad3f4bdc2df8348b4585",
+      "5649ade84bdc2d1b2b8b4587",
+      "57e3dba62459770f0c32322b",
+      "5649ae4a4bdc2d1b2b8b4588"
+     ],
+     "muzzle": [
+      "5649ab884bdc2ded0b8b457f"
+     ]
+    }
+   },
+   "text": {
+    "en": [
+     "Zastava M70 7.62x39 assault rifle",
+     "M70",
+     "Yugoslav AK with a heavy receiver, a long wooden handguard and a fixed wooden stock, chambered in 7.62x39."
+    ],
+    "ru": [
+     "Автомат Zastava M70 7.62x39",
+     "M70",
+     "Югославский вариант автомата Калашникова с деревянным цевьем и постоянным прикладом под патрон 7.62x39."
+    ]
+   }
+  },
+  "beryl": {
+   "name": "weapon_beryl_556x45",
+   "dump": {
+    "zip": "low-poly-fb-beryl.zip",
+    "transform": [
+     "0.0935",
+     "-0.4275",
+     "-0.0660"
+    ],
+    "materials": {
+     "Material.001": "h-190",
+     "Material.002": "finish_milled",
+     "Material.004": "finish_milled",
+     "Material.005": "h-190",
+     "Material.006": "finish_milled",
+     "Material.007": "polymer",
+     "Material.008": "polymer_rough",
+     "Material.010": "finish_milled",
+     "Material.012": "finish_milled",
+     "Material.015": "polymer",
+     "Material.016": "h-190",
+     "Material.017": "h-190",
+     "Material.003": "h-190"
+    },
+    "borrow": [
+     {
+      "as": "beryl bolt assembly",
+      "from": "rpk74",
+      "pieces": [
+       "rpk74 bolt"
+      ],
+      "narrow": [
+       0.0156,
+       0.0115
+      ]
+     },
+     {
+      "as": "beryl hammer",
+      "from": "rpk74m",
+      "pieces": [
+       "hammer"
+      ]
+     },
+     {
+      "as": "beryl sear",
+      "from": "rpk74m",
+      "pieces": [
+       "sear"
+      ],
+      "narrow": [
+       0.0165,
+       0.0115
+      ]
+     },
+     {
+      "as": "beryl recoil guide",
+      "from": "rpk74m",
+      "pieces": [
+       "recoil_spring_guide"
+      ]
+     },
+     {
+      "as": "beryl recoil spring",
+      "from": "ak12",
+      "pieces": [
+       "AK-12 2017 1 Recoil Spring 1"
+      ]
+     },
+     {
+      "as": "beryl follower",
+      "from": "ak12",
+      "pieces": [
+       "AK-12 2017 1 Magazine Follower 1"
+      ],
+      "move": [
+       0.0,
+       0.004,
+       0.008
+      ]
+     }
+    ],
+    "shell": {
+     "thickness": 0.0009,
+     "least": 30,
+     "pieces": [
+      "beryl cover",
+      "beryl rail",
+      "beryl handguard",
+      "beryl mag",
+      "beryl muzzle",
+      "beryl receiver",
+      "beryl grip"
+     ]
+    }
+   },
+   "split": {
+    "_regions": {
+     "from": "Cube.002",
+     "order": [
+      [
+       "beryl mag",
+       null,
+       [
+        "Material.015"
+       ]
+      ],
+      [
+       "beryl rounds",
+       null,
+       [
+        "Material.011",
+        "Material.013",
+        "Material.014"
+       ]
+      ],
+      [
+       "beryl rail",
+       [
+        [
+         -0.012,
+         -0.46,
+         0.0405
+        ],
+        [
+         0.012,
+         -0.24,
+         0.06
+        ]
+       ]
+      ],
+      [
+       "beryl rail",
+       [
+        [
+         0.004,
+         -0.455,
+         0.034
+        ],
+        [
+         0.012,
+         -0.44,
+         0.039
+        ]
+       ]
+      ],
+      [
+       "beryl rail",
+       [
+        [
+         -0.012,
+         -0.455,
+         0.034
+        ],
+        [
+         -0.004,
+         -0.44,
+         0.039
+        ]
+       ]
+      ],
+      [
+       "beryl rail",
+       [
+        [
+         -0.003,
+         -0.474,
+         0.032
+        ],
+        [
+         0.003,
+         -0.472,
+         0.036
+        ]
+       ],
+       [
+        "Material.004"
+       ]
+      ],
+      [
+       "beryl rail",
+       [
+        [
+         -0.003,
+         -0.252,
+         0.024
+        ],
+        [
+         0.003,
+         -0.25,
+         0.027
+        ]
+       ],
+       [
+        "Material.001"
+       ]
+      ],
+      [
+       "beryl sight",
+       [
+        [
+         -0.0095,
+         -0.515,
+         0.0455
+        ],
+        [
+         0.0095,
+         -0.455,
+         0.052
+        ]
+       ],
+       [
+        "Material.001",
+        "Material.002",
+        "Material.004",
+        "Material.006",
+        "Material.010"
+       ]
+      ],
+      [
+       "beryl handguard",
+       [
+        [
+         -0.03,
+         -0.63,
+         -0.03
+        ],
+        [
+         0.03,
+         -0.503,
+         0.052
+        ]
+       ],
+       [
+        "Material.005"
+       ]
+      ],
+      [
+       "beryl cover",
+       [
+        [
+         -0.017,
+         -0.447,
+         0.012
+        ],
+        [
+         0.017,
+         -0.24,
+         0.04
+        ]
+       ],
+       [
+        "Material.005"
+       ]
+      ],
+      [
+       "beryl bolt",
+       null,
+       [
+        "Material.012"
+       ]
+      ],
+      [
+       "beryl trigger",
+       [
+        [
+         -0.003,
+         -0.32,
+         -0.045
+        ],
+        [
+         0.003,
+         -0.314,
+         -0.04
+        ]
+       ],
+       [
+        "Material.002"
+       ]
+      ],
+      [
+       "beryl selector",
+       [
+        [
+         0.0155,
+         -0.345,
+         -0.008
+        ],
+        [
+         0.02,
+         -0.285,
+         0.001
+        ]
+       ]
+      ],
+      [
+       "beryl release",
+       [
+        [
+         -0.003,
+         -0.368,
+         -0.062
+        ],
+        [
+         0.003,
+         -0.364,
+         -0.056
+        ]
+       ],
+       [
+        "Material.004"
+       ]
+      ],
+      [
+       "beryl grip",
+       [
+        [
+         -0.02,
+         -0.3,
+         -0.1
+        ],
+        [
+         0.02,
+         -0.23,
+         -0.07
+        ]
+       ],
+       [
+        "Material.007"
+       ]
+      ],
+      [
+       "beryl stock",
+       [
+        [
+         -0.03,
+         -0.1995,
+         -0.12
+        ],
+        [
+         0.03,
+         0.02,
+         0.03
+        ]
+       ]
+      ],
+      [
+       "beryl barrel all",
+       [
+        [
+         -0.03,
+         -1.0,
+         -0.03
+        ],
+        [
+         0.03,
+         -0.632,
+         0.06
+        ]
+       ]
+      ]
+     ],
+     "rest": "beryl receiver"
+    },
+    "beryl muzzle": {
+     "from": "beryl barrel all",
+     "y_below": -0.8905
+    },
+    "beryl barrel": {
+     "from": "beryl barrel all",
+     "y_above": -0.8905
+    }
+   },
+   "nodes": {
+    "weapon_izhmash_ak74n_545x39_LOD0": [
+     "beryl receiver",
+     "beryl barrel",
+     "beryl hammer",
+     "beryl sear",
+     "beryl recoil guide",
+     "beryl recoil spring"
+    ],
+    "bolt_LOD0": [
+     "beryl bolt assembly"
+    ],
+    "trigger": [
+     "beryl trigger"
+    ],
+    "selector_LOD0": [
+     "beryl selector"
+    ],
+    "release_LOD0": [
+     "beryl release"
+    ]
+   },
+   "parts": {
+    "cover": {
+     "prefab": "reciever_beryl_fb_beryl_std",
+     "template": "dcs",
+     "slot": [
+      0.0001,
+      -0.471,
+      0.0394
+     ],
+     "pieces": [
+      "beryl cover"
+     ],
+     "item": {
+      "clone": "5649af094bdc2df8348b4586",
+      "base": 500,
+      "price": 1100
+     },
+     "text": {
+      "en": [
+       "Beryl dust cover",
+       "Beryl cover",
+       "Dust cover of the FB Beryl."
+      ],
+      "ru": [
+       "Крышка ствольной коробки Beryl",
+       "Beryl cover",
+       "Крышка ствольной коробки Beryl."
+      ]
+     }
+    },
+    "rail": {
+     "prefab": "mount_beryl_fb_posa_rail",
+     "template": "dc",
+     "slot": [
+      0.0,
+      -0.3535,
+      0.041
+     ],
+     "pieces": [
+      "beryl rail"
+     ],
+     "children": {
+      "mod_scope": [
+       0.0,
+       -0.36,
+       0.056
+      ]
+     },
+     "item": {
+      "clone": "57acb6222459771ec34b5cb0",
+      "base": 2600,
+      "price": 4400
+     },
+     "text": {
+      "en": [
+       "Beryl top rail",
+       "Beryl rail",
+       "Detachable Picatinny rail of the FB Beryl. The channel along its middle leaves the iron sights usable."
+      ],
+      "ru": [
+       "Съемная планка Пикатинни Beryl",
+       "Beryl rail",
+       "Съемная планка Пикатинни Beryl."
+      ]
+     }
+    },
+    "sight": {
+     "prefab": "sight_rear_beryl_fb_beryl_std",
+     "template": "srk",
+     "slot": [
+      0.0001,
+      -0.5162,
+      0.0473
+     ],
+     "pieces": [
+      "beryl sight"
+     ],
+     "drop_children": [
+      "mod_aim_camera"
+     ],
+     "item": {
+      "clone": "5649b0544bdc2d1b2b8b458a",
+      "base": 370,
+      "price": 900
+     },
+     "text": {
+      "en": [
+       "Beryl rear sight",
+       "Beryl RS",
+       "Adjustable rear sight of the FB Beryl."
+      ],
+      "ru": [
+       "Прицельная планка Beryl",
+       "Beryl RS",
+       "Прицельная планка Beryl."
+      ]
+     }
+    },
+    "handguard": {
+     "prefab": "handguard_beryl_fb_quad_rail",
+     "template": "hg",
+     "slot": [
+      0.0001,
+      -0.4895,
+      0.0124
+     ],
+     "pieces": [
+      "beryl handguard"
+     ],
+     "children": {
+      "mod_scope": [
+       0.0,
+       -0.57,
+       0.051
+      ],
+      "mod_tactical_000": [
+       0.0,
+       -0.615,
+       0.051
+      ],
+      "mod_foregrip": [
+       0.0,
+       -0.57,
+       -0.0255
+      ],
+      "mod_tactical_004": [
+       0.0,
+       -0.615,
+       -0.0255
+      ],
+      "mod_tactical_001": [
+       -0.0255,
+       -0.605,
+       0.0045
+      ],
+      "mod_tactical_002": [
+       0.0255,
+       -0.605,
+       0.0045
+      ]
+     },
+     "item": {
+      "clone": "5648b4534bdc2d3d1c8b4580",
+      "base": 3800,
+      "price": 5900
+     },
+     "text": {
+      "en": [
+       "Beryl quad rail handguard",
+       "Beryl HG",
+       "Handguard of the FB Beryl with rails on all four sides."
+      ],
+      "ru": [
+       "Цевье Beryl с четырьмя планками",
+       "Beryl HG",
+       "Цевье Beryl с четырьмя планками."
+      ]
+     }
+    },
+    "grip": {
+     "prefab": "pistolgrip_beryl_fb_beryl_std",
+     "template": "pg",
+     "slot": [
+      0.0,
+      -0.3038,
+      -0.0355
+     ],
+     "pieces": [
+      "beryl grip"
+     ],
+     "item": {
+      "clone": "5649ade84bdc2d1b2b8b4587",
+      "base": 900,
+      "price": 1600
+     },
+     "text": {
+      "en": [
+       "Beryl pistol grip",
+       "Beryl grip",
+       "Pistol grip of the FB Beryl."
+      ],
+      "ru": [
+       "Пистолетная рукоятка Beryl",
+       "Beryl grip",
+       "Пистолетная рукоятка Beryl."
+      ]
+     }
+    },
+    "stock": {
+     "prefab": "stock_beryl_fb_beryl_fold",
+     "template": "st",
+     "slot": [
+      0.0001,
+      -0.2308,
+      -0.0186
+     ],
+     "pieces": [
+      "beryl stock"
+     ],
+     "item": {
+      "clone": "5649b0fc4bdc2d17108b4588",
+      "base": 1500,
+      "price": 4100
+     },
+     "text": {
+      "en": [
+       "Beryl adjustable stock",
+       "Beryl stock",
+       "Folding stock of the FB Beryl, adjustable for length."
+      ],
+      "ru": [
+       "Складной приклад Beryl",
+       "Beryl stock",
+       "Складной приклад Beryl."
+      ]
+     }
+    },
+    "mag": {
+     "prefab": "mag_beryl_fb_std_556x45_30",
+     "template": "mag",
+     "slot": [
+      -0.0001,
+      -0.4402,
+      -0.0241
+     ],
+     "pieces": [
+      "beryl mag",
+      "beryl follower"
+     ],
+     "children": {
+      "patron_001": [
+       -0.003,
+       -0.382,
+       -0.0055
+      ],
+      "patron_002": [
+       0.003,
+       -0.382,
+       -0.012
+      ],
+      "patron_003": [
+       -0.0032,
+       -0.382,
+       -0.0165
+      ]
+     },
+     "item": {
+      "clone": "55d480c04bdc2d1d4e8b456a",
+      "base": 2400,
+      "price": 3000
+     },
+     "text": {
+      "en": [
+       "Beryl 30-round 5.56x45 magazine",
+       "Beryl 5.56",
+       "30-round polymer magazine of the FB Beryl in 5.56x45 NATO."
+      ],
+      "ru": [
+       "Магазин Beryl 5.56x45 на 30 патронов",
+       "Beryl 5.56",
+       "Магазин Beryl 5.56x45 на 30 патронов."
+      ]
+     }
+    },
+    "muzzle": {
+     "prefab": "muzzle_beryl_fb_std_556x45",
+     "template": "mz",
+     "slot": [
+      0.0,
+      -0.8905,
+      -0.0005
+     ],
+     "pieces": [
+      "beryl muzzle"
+     ],
+     "children": {
+      "muzzleflash_000": [
+       0.0,
+       -0.953,
+       0.0
+      ],
+      "muzzleflash_001": [
+       -0.011,
+       -0.938,
+       0.0
+      ],
+      "muzzleflash_002": [
+       0.011,
+       -0.938,
+       0.0
+      ]
+     },
+     "item": {
+      "clone": "5649aa744bdc2ded0b8b457e",
+      "base": 600,
+      "price": 1700
+     },
+     "text": {
+      "en": [
+       "Beryl 5.56x45 flash hider",
+       "Beryl FH",
+       "Flash hider of the FB Beryl, also takes rifle grenades."
+      ],
+      "ru": [
+       "Пламегаситель Beryl 5.56x45",
+       "Beryl FH",
+       "Пламегаситель Beryl 5.56x45."
+      ]
+     }
+    }
+   },
+   "points": {
+    "mod_muzzle": [
+     0.0,
+     -0.8905,
+     -0.0005
+    ],
+    "fireport": [
+     0.0,
+     -0.953,
+     -0.0005
+    ],
+    "aim_camera": [
+     0.0,
+     -0.1136,
+     0.0577
+    ]
+   },
+   "new_points": {
+    "mod_mount": [
+     0.0,
+     -0.3535,
+     0.041
+    ]
+   },
+   "sizes": {
+    "receiver": 2048,
+    "barrel": 2048,
+    "cover": 2048,
+    "handguard": 2048,
+    "stock": 2048,
+    "mag": 2048
+   },
+   "item": {
+    "name": "weapon_fb_beryl_556x45",
+    "caliber": "Caliber556x45NATO",
+    "ammo": [
+     "54527a984bdc2d4e668b4567",
+     "54527ac44bdc2d36668b4567",
+     "m995"
+    ],
+    "mag_size": 30,
+    "price": 56000,
+    "base": 9800,
+    "props": {
+     "Weight": 2.3,
+     "bFirerate": 700,
+     "RecoilForceUp": 92,
+     "RecoilForceBack": 285,
+     "Ergonomics": 20,
+     "bEffDist": 650
+    },
+    "also_fits": {
+     "muzzle": [
+      "5649aa744bdc2ded0b8b457e",
+      "5649ab884bdc2ded0b8b457f",
+      "57dc324a24597759501edc20",
+      "564caa3d4bdc2d17108b458e"
+     ]
+    }
+   },
+   "text": {
+    "en": [
+     "FB Beryl 5.56x45 assault rifle",
+     "Beryl",
+     "Polish 5.56x45 NATO rifle on the Kalashnikov system with a quad rail handguard, a detachable top rail and an adjustable folding stock."
+    ],
+    "ru": [
+     "Автомат FB Beryl 5.56x45",
+     "Beryl",
+     "Польский автомат под патрон 5.56x45 NATO на базе системы Калашникова с планками на цевье, съемной верхней планкой и складным регулируемым прикладом."
+    ]
+   }
+  }
+ },
+ "extra_offers": [
+  {
+   "key": "762ps",
+   "tpl": "5656d7c34bdc2d9d198b4587",
+   "price": 35,
+   "count": 900,
+   "level": 1
+  },
+  {
+   "key": "6l18",
+   "tpl": "564ca9df4bdc2d35148b4569",
+   "price": 3900,
+   "count": 50,
+   "level": 1
+  }
+ ],
+ "retired": {
+  "_comment": "items of earlier versions: kept so that saves holding them stay valid, as look-alikes of the game's own; not sold",
+  "items": [
+   {
+    "name": "mag_rpk74_molot_bakelite_545x39_45",
+    "as": "564ca9df4bdc2d35148b4569"
+   },
+   {
+    "name": "mag_rpk74m_molot_ribbed_545x39_45",
+    "as": "55d481904bdc2d8c2f8b456a"
+   }
+  ]
+ }
+}

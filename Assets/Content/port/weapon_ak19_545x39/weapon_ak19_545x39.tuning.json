@@ -1,0 +1,4938 @@
+{
+    "weapon": "weapon_ak19_545x39",
+    "guid": "com.fiak.kalashnikovs",
+    "modelPrefab": "Assets/Content/port/weapon_ak19_545x39/weapon_ak19_545x39_wo_launcher.prefab",
+    "parts": [
+        {
+            "slot": "mod_reciever",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/reciever_ak19_izhmash_ak19_std.prefab"
+        },
+        {
+            "slot": "mod_handguard",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab"
+        },
+        {
+            "slot": "mod_pistol_grip",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/pistolgrip_ak19_izhmash_ak19_std.prefab"
+        },
+        {
+            "slot": "mod_stock",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/stock_ak19_izhmash_ak19_std.prefab"
+        },
+        {
+            "slot": "mod_magazine",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/mag_ak19_izhmash_std_556x45_30.prefab"
+        },
+        {
+            "slot": "mod_muzzle",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/muzzle_ak19_izhmash_std_556x45.prefab"
+        },
+        {
+            "slot": "mod_sight_rear",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/sight_rear_ak19_izhmash_ak19_std.prefab"
+        }
+    ],
+    "python": "python",
+    "tools": "Tools/port08",
+    "alphaStreamingAssets": "",
+    "animPlan": "PortWork/weapon_ak19_545x39/plan.json",
+    "containerBundle": "client/bundles/assets/content/mods/com.fiak.kalashnikovs/items/weapon_ak19_545x39_container.bundle",
+    "serverMods": "",
+    "handsSkin": "assets/content/hands/usec/usec_hands_skin.bundle",
+    "records": [
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/pistolgrip_ak19_izhmash_ak19_std.prefab",
+            "path": "pistolgrip_ak19_izhmash_ak19_std_LOD0",
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": -0.7071068286895752,
+                "y": 6.374710324053012e-7,
+                "z": 8.692787787367706e-7,
+                "w": 0.7071067094802856
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/stock_ak19_izhmash_ak19_std.prefab",
+            "path": "stock_ak19_izhmash_ak19_std_LOD1",
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": -0.7071068286895752,
+                "y": 6.480074148385029e-7,
+                "z": 9.11425217964279e-7,
+                "w": 0.7071067094802856
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/muzzle_ak19_izhmash_std_556x45.prefab",
+            "path": "muzzle_ak19_izhmash_std_556x45_LOD0",
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": -0.7071068286895752,
+                "y": 6.374710324053012e-7,
+                "z": 8.692787787367706e-7,
+                "w": 0.7071067094802856
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm",
+            "position": {
+                "x": -0.06764370948076248,
+                "y": -0.0956825390458107,
+                "z": -0.014650603756308556
+            },
+            "rotation": {
+                "x": -0.3453371822834015,
+                "y": 0.1650346964597702,
+                "z": 0.9177294969558716,
+                "w": -0.10619985312223435
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit11 1",
+            "position": {
+                "x": -0.04129195585846901,
+                "y": -0.020868148654699327,
+                "z": 0.04007404297590256
+            },
+            "rotation": {
+                "x": 0.6699186563491821,
+                "y": 0.10377785563468933,
+                "z": -0.025454306975007058,
+                "w": 0.7347049117088318
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit11 1/Base HumanLDigit12 1",
+            "position": {
+                "x": -0.03977043181657791,
+                "y": 2.527236802052357e-7,
+                "z": -2.288818308215923e-7
+            },
+            "rotation": {
+                "x": -0.07980729639530182,
+                "y": -0.023961873725056649,
+                "z": -0.10558896511793137,
+                "w": 0.9909125566482544
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit11 1/Base HumanLDigit12 1/Base HumanLDigit13 1",
+            "position": {
+                "x": -0.0372731052339077,
+                "y": 3.814697180359872e-8,
+                "z": 2.38418573772492e-9
+            },
+            "rotation": {
+                "x": -0.18245401978492738,
+                "y": -0.0761742815375328,
+                "z": -0.035886939615011218,
+                "w": 0.979602038860321
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit21 1/Base HumanLDigit22 1",
+            "position": {
+                "x": -0.05621452257037163,
+                "y": -7.629394360719744e-8,
+                "z": 2.193450825416221e-7
+            },
+            "rotation": {
+                "x": -0.1781255304813385,
+                "y": -0.10433972626924515,
+                "z": 0.6234645247459412,
+                "w": 0.7541065216064453
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit21 1/Base HumanLDigit22 1/Base HumanLDigit23 1",
+            "position": {
+                "x": -0.02714996226131916,
+                "y": 1.907348590179936e-8,
+                "z": -2.384185791015625e-7
+            },
+            "rotation": {
+                "x": -0.05648732930421829,
+                "y": -0.1090259850025177,
+                "z": 0.2208646833896637,
+                "w": 0.9675439596176148
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit31/Base HumanLDigit32",
+            "position": {
+                "x": -0.05877342447638512,
+                "y": -0.000033567193895578384,
+                "z": -0.000007874332368373871
+            },
+            "rotation": {
+                "x": -0.016048479825258256,
+                "y": -0.07977525889873505,
+                "z": 0.4204878509044647,
+                "w": 0.9036417007446289
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit31/Base HumanLDigit32/Base HumanLDigit33",
+            "position": {
+                "x": -0.03349921852350235,
+                "y": -3.767013367905747e-7,
+                "z": 3.00407407394232e-7
+            },
+            "rotation": {
+                "x": -0.00016239275282714516,
+                "y": -0.0005386524135246873,
+                "z": 0.3391781747341156,
+                "w": 0.9407219886779785
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit41",
+            "position": {
+                "x": -0.10511123389005661,
+                "y": 0.009925984777510167,
+                "z": -0.01628517173230648
+            },
+            "rotation": {
+                "x": -0.24439647793769837,
+                "y": -0.17458763718605042,
+                "z": 0.4570610523223877,
+                "w": 0.8371886014938355
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit41/Base HumanLDigit42",
+            "position": {
+                "x": -0.050608210265636447,
+                "y": -4.1961669694501327e-7,
+                "z": -1.1444091541079615e-7
+            },
+            "rotation": {
+                "x": -0.027444487437605859,
+                "y": 0.0173475481569767,
+                "z": 0.3401932120323181,
+                "w": 0.9397948980331421
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit41/Base HumanLDigit42/Base HumanLDigit43",
+            "position": {
+                "x": -0.03003532625734806,
+                "y": -5.29289252426679e-7,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": -0.000329705944750458,
+                "y": -0.0005194174591451883,
+                "z": 0.2160637080669403,
+                "w": 0.9763790965080261
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit51/Base HumanLDigit52",
+            "position": {
+                "x": -0.0401640310883522,
+                "y": 1.5258788721439488e-7,
+                "z": 8.106231774718253e-8
+            },
+            "rotation": {
+                "x": -0.037674445658922198,
+                "y": -0.02929719164967537,
+                "z": 0.2475602775812149,
+                "w": 0.9676963686943054
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit51/Base HumanLDigit52/Base HumanLDigit53 1",
+            "position": {
+                "x": -0.019784392789006234,
+                "y": 7.629394360719744e-8,
+                "z": -2.3126601433887118e-7
+            },
+            "rotation": {
+                "x": -0.00038049384602345526,
+                "y": -0.000058287332649342716,
+                "z": 0.34639889001846316,
+                "w": 0.9380872845649719
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/reciever_ak19_izhmash_ak19_std.prefab",
+            "path": "mod_scope",
+            "position": {
+                "x": -0.00009999999747378752,
+                "y": 0.003599999938160181,
+                "z": -0.1080000028014183
+            },
+            "rotation": {
+                "x": -0.7071067690849304,
+                "y": -8.404288109886693e-8,
+                "z": 2.272364696409568e-8,
+                "w": 0.7071068286895752
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "mod_foregrip",
+            "position": {
+                "x": -0.00009999999747378752,
+                "y": -0.03840000182390213,
+                "z": 0.051899999380111697
+            },
+            "rotation": {
+                "x": 5.338508302088485e-8,
+                "y": 0.7071068286895752,
+                "z": -0.7071068286895752,
+                "w": -5.338508302088485e-8
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "mod_tactical_000",
+            "position": {
+                "x": 0.0,
+                "y": 0.03099999949336052,
+                "z": 0.05999999865889549
+            },
+            "rotation": {
+                "x": -0.7071068286895752,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 0.7071068286895752
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "mod_tactical_004",
+            "position": {
+                "x": -0.00009999999747378752,
+                "y": -0.03840000182390213,
+                "z": 0.09200000017881394
+            },
+            "rotation": {
+                "x": 5.338508302088485e-8,
+                "y": 0.7071068286895752,
+                "z": -0.7071068286895752,
+                "w": -5.338508302088485e-8
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit21 1",
+            "position": {
+                "x": -0.10534881055355072,
+                "y": 0.0003134918224532157,
+                "z": 0.03603358939290047
+            },
+            "rotation": {
+                "x": -0.13580107688903809,
+                "y": -0.1906505823135376,
+                "z": 0.0336432084441185,
+                "w": 0.9716370701789856
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit31",
+            "position": {
+                "x": -0.10749061405658722,
+                "y": 0.011883468367159367,
+                "z": 0.00885692611336708
+            },
+            "rotation": {
+                "x": -0.21747572720050813,
+                "y": -0.18493646383285523,
+                "z": 0.29475122690200808,
+                "w": 0.911934494972229
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak19_izhmash_ak19_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit51",
+            "position": {
+                "x": -0.09864439815282822,
+                "y": 0.002115697832778096,
+                "z": -0.03864883631467819
+            },
+            "rotation": {
+                "x": -0.26269128918647768,
+                "y": -0.13781815767288209,
+                "z": 0.5414583683013916,
+                "w": 0.7866526246070862
+            }
+        },
+        {
+            "prefab": "Assets/Content/port/weapon_ak19_545x39/weapon_ak19_545x39_wo_launcher.prefab",
+            "path": "Weapon_root/Weapon_root_anim/weapon/aim_camera",
+            "position": {
+                "x": 0.0,
+                "y": -0.11360000818967819,
+                "z": 0.06099982559680939
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0,
+                "w": 0.0
+            }
+        }
+    ],
+    "animLayers": [
+        {
+            "name": "Right hand (all animations)",
+            "clips": "",
+            "start": 0.0,
+            "end": 1.0,
+            "fadeIn": 0.0,
+            "fadeOut": 0.0,
+            "enabled": true,
+            "local": false,
+            "gripBone": "weapon_R_IK_marker",
+            "gripPosition": {
+                "x": 0.03189000114798546,
+                "y": -0.16588999330997468,
+                "z": -0.11636999994516373
+            },
+            "gripRotation": {
+                "x": 0.7030896544456482,
+                "y": 0.703429639339447,
+                "z": -0.07365996390581131,
+                "w": 0.07365996390581131
+            },
+            "keys": []
+        },
+        {
+            "name": "Mag in fix",
+            "clips": "_mag_|_check_[0-9]",
+            "start": 0.1320754736661911,
+            "end": 0.9811320900917053,
+            "fadeIn": 0.07547169923782349,
+            "fadeOut": 0.07547169923782349,
+            "enabled": true,
+            "local": false,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.1320754736661911,
+                0.9811320900917053
+            ]
+        },
+        {
+            "name": "Mag in layer 1",
+            "clips": "^ak74n_mag_in_0$",
+            "start": 0.30188679695129397,
+            "end": 0.6415094137191773,
+            "fadeIn": 0.15094339847564698,
+            "fadeOut": 0.15094339847564698,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.30188679695129397,
+                0.43396228551864626,
+                0.6415094137191773
+            ]
+        },
+        {
+            "name": "Mag out layer 1",
+            "clips": "^ak74n_mag_out_0$",
+            "start": 0.09302325546741486,
+            "end": 0.6744186282157898,
+            "fadeIn": 0.1860465109348297,
+            "fadeOut": 0.1860465109348297,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.09302325546741486,
+                0.1627907007932663,
+                0.25581395626068118,
+                0.39534884691238406,
+                0.6744186282157898
+            ]
+        },
+        {
+            "name": "Mag check layer 1",
+            "clips": "^ak74n_check_0$",
+            "start": 0.14615385234355927,
+            "end": 0.8384615182876587,
+            "fadeIn": 0.0615384615957737,
+            "fadeOut": 0.0615384615957737,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.14615385234355927,
+                0.26923078298568728,
+                0.3461538553237915,
+                0.39230769872665408,
+                0.45384615659713747,
+                0.4769230782985687,
+                0.4923076927661896,
+                0.8384615182876587
+            ]
+        },
+        {
+            "name": "Reload, empty (charging) layer 1",
+            "clips": "^ak74n_reload_charge_0$",
+            "start": 0.4693877696990967,
+            "end": 0.6122449040412903,
+            "fadeIn": 0.16326530277729035,
+            "fadeOut": 0.16326530277729035,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4693877696990967,
+                0.6122449040412903
+            ]
+        },
+        {
+            "name": "Chamber check layer 1",
+            "clips": "^ak74n_check_chamber$",
+            "start": 0.21176470816135407,
+            "end": 0.6117647290229797,
+            "fadeIn": 0.03529411926865578,
+            "fadeOut": 0.03529411926865578,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.21176470816135407,
+                0.6117647290229797
+            ]
+        },
+        {
+            "name": "Fire mode switch layer 1",
+            "clips": "^ak74n_firemode_0$",
+            "start": 0.4000000059604645,
+            "end": 0.5428571701049805,
+            "fadeIn": 0.22857142984867097,
+            "fadeOut": 0.22857142984867097,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4000000059604645,
+                0.5428571701049805
+            ]
+        },
+        {
+            "name": "Jam layer 1",
+            "clips": "^ak74n_jam$",
+            "start": 0.46666666865348818,
+            "end": 0.550000011920929,
+            "fadeIn": 0.13333334028720857,
+            "fadeOut": 0.13333334028720857,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.46666666865348818,
+                0.550000011920929
+            ]
+        },
+        {
+            "name": "Inspect layer 1",
+            "clips": "^ak74n_look$",
+            "start": 0.1599999964237213,
+            "end": 0.38999998569488528,
+            "fadeIn": 0.07999999821186066,
+            "fadeOut": 0.07999999821186066,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.1599999964237213,
+                0.38999998569488528
+            ]
+        }
+    ],
+    "animOffsets": [
+        {
+            "group": "Right hand (all animations)",
+            "bone": "weapon_R_IK_marker",
+            "clips": "",
+            "start": 0.0,
+            "end": 1.0,
+            "fadeIn": 0.0,
+            "fadeOut": 0.0,
+            "enabled": true,
+            "local": false,
+            "gripBone": "weapon_R_IK_marker",
+            "gripPosition": {
+                "x": 0.03189000114798546,
+                "y": -0.16588999330997468,
+                "z": -0.11636999994516373
+            },
+            "gripRotation": {
+                "x": 0.7030896544456482,
+                "y": 0.703429639339447,
+                "z": -0.07365996390581131,
+                "w": 0.07365996390581131
+            },
+            "position": {
+                "x": -0.00004587695002555847,
+                "y": 0.02671349048614502,
+                "z": -0.005725055932998657
+            },
+            "rotation": {
+                "x": -0.000004638727659767028,
+                "y": 0.00000446484045824036,
+                "z": -0.0000023527966277470115,
+                "w": 1.0000001192092896
+            },
+            "keys": [],
+            "keyPositions": [],
+            "keyRotations": []
+        },
+        {
+            "group": "Mag in fix",
+            "bone": "weapon_L_IK_marker",
+            "clips": "_mag_|_check_[0-9]",
+            "start": 0.1320754736661911,
+            "end": 0.9811320900917053,
+            "fadeIn": 0.07547169923782349,
+            "fadeOut": 0.07547169923782349,
+            "enabled": true,
+            "local": false,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": -0.002055235207080841,
+                "y": 0.03401044011116028,
+                "z": -0.017786860466003419
+            },
+            "rotation": {
+                "x": 0.000016873787899385206,
+                "y": 0.0000022389278910850409,
+                "z": 0.000011445091331552248,
+                "w": 1.0000001192092896
+            },
+            "keys": [
+                0.1320754736661911,
+                0.9811320900917053
+            ],
+            "keyPositions": [
+                {
+                    "x": -0.002055235207080841,
+                    "y": 0.03401044011116028,
+                    "z": -0.017786860466003419
+                },
+                {
+                    "x": -0.002055235207080841,
+                    "y": 0.03401044011116028,
+                    "z": -0.017786860466003419
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 0.000016873787899385206,
+                    "y": 0.0000022389278910850409,
+                    "z": 0.000011445091331552248,
+                    "w": 1.0000001192092896
+                },
+                {
+                    "x": 0.000016873787899385206,
+                    "y": 0.0000022389278910850409,
+                    "z": 0.000011445091331552248,
+                    "w": 1.0000001192092896
+                }
+            ]
+        },
+        {
+            "group": "Right hand (all animations)",
+            "bone": "Base HumanRDigit12",
+            "clips": "",
+            "start": 0.0,
+            "end": 1.0,
+            "fadeIn": 0.0,
+            "fadeOut": 0.0,
+            "enabled": true,
+            "local": false,
+            "gripBone": "weapon_R_IK_marker",
+            "gripPosition": {
+                "x": 0.03189000114798546,
+                "y": -0.16588999330997468,
+                "z": -0.11636999994516373
+            },
+            "gripRotation": {
+                "x": 0.7030896544456482,
+                "y": 0.703429639339447,
+                "z": -0.07365996390581131,
+                "w": 0.07365996390581131
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": -4.2685421419719208e-8,
+                "y": -5.846128026121278e-10,
+                "z": 0.04361943155527115,
+                "w": 0.9990482926368713
+            },
+            "keys": [],
+            "keyPositions": [],
+            "keyRotations": []
+        },
+        {
+            "group": "Right hand (all animations)",
+            "bone": "Base HumanRDigit13",
+            "clips": "",
+            "start": 0.0,
+            "end": 1.0,
+            "fadeIn": 0.0,
+            "fadeOut": 0.0,
+            "enabled": true,
+            "local": false,
+            "gripBone": "weapon_R_IK_marker",
+            "gripPosition": {
+                "x": 0.03189000114798546,
+                "y": -0.16588999330997468,
+                "z": -0.11636999994516373
+            },
+            "gripRotation": {
+                "x": 0.7030896544456482,
+                "y": 0.703429639339447,
+                "z": -0.07365996390581131,
+                "w": 0.07365996390581131
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": -1.0973424835469814e-8,
+                "y": 1.0525298854702214e-8,
+                "z": 0.04361938685178757,
+                "w": 0.9990482926368713
+            },
+            "keys": [],
+            "keyPositions": [],
+            "keyRotations": []
+        },
+        {
+            "group": "Right hand (all animations)",
+            "bone": "Base HumanRDigit22",
+            "clips": "",
+            "start": 0.0,
+            "end": 1.0,
+            "fadeIn": 0.0,
+            "fadeOut": 0.0,
+            "enabled": true,
+            "local": false,
+            "gripBone": "weapon_R_IK_marker",
+            "gripPosition": {
+                "x": 0.03189000114798546,
+                "y": -0.16588999330997468,
+                "z": -0.11636999994516373
+            },
+            "gripRotation": {
+                "x": 0.7030896544456482,
+                "y": 0.703429639339447,
+                "z": -0.07365996390581131,
+                "w": 0.07365996390581131
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 6.230958804476217e-11,
+                "y": -6.090014603721272e-11,
+                "z": 0.04361962154507637,
+                "w": 0.9990482330322266
+            },
+            "keys": [],
+            "keyPositions": [],
+            "keyRotations": []
+        },
+        {
+            "group": "Right hand (all animations)",
+            "bone": "Base HumanRDigit23",
+            "clips": "",
+            "start": 0.0,
+            "end": 1.0,
+            "fadeIn": 0.0,
+            "fadeOut": 0.0,
+            "enabled": true,
+            "local": false,
+            "gripBone": "weapon_R_IK_marker",
+            "gripPosition": {
+                "x": 0.03189000114798546,
+                "y": -0.16588999330997468,
+                "z": -0.11636999994516373
+            },
+            "gripRotation": {
+                "x": 0.7030896544456482,
+                "y": 0.703429639339447,
+                "z": -0.07365996390581131,
+                "w": 0.07365996390581131
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": -2.3702168699957227e-12,
+                "y": -3.777347323818958e-10,
+                "z": 0.04361950233578682,
+                "w": 0.9990482330322266
+            },
+            "keys": [],
+            "keyPositions": [],
+            "keyRotations": []
+        },
+        {
+            "group": "Right hand (all animations)",
+            "bone": "Base HumanRDigit32",
+            "clips": "",
+            "start": 0.0,
+            "end": 1.0,
+            "fadeIn": 0.0,
+            "fadeOut": 0.0,
+            "enabled": true,
+            "local": false,
+            "gripBone": "weapon_R_IK_marker",
+            "gripPosition": {
+                "x": 0.03189000114798546,
+                "y": -0.16588999330997468,
+                "z": -0.11636999994516373
+            },
+            "gripRotation": {
+                "x": 0.7030896544456482,
+                "y": 0.703429639339447,
+                "z": -0.07365996390581131,
+                "w": 0.07365996390581131
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 9.539562473293018e-10,
+                "y": 3.3557000927997296e-11,
+                "z": 0.04361911118030548,
+                "w": 0.9990482926368713
+            },
+            "keys": [],
+            "keyPositions": [],
+            "keyRotations": []
+        },
+        {
+            "group": "Right hand (all animations)",
+            "bone": "Base HumanRDigit33",
+            "clips": "",
+            "start": 0.0,
+            "end": 1.0,
+            "fadeIn": 0.0,
+            "fadeOut": 0.0,
+            "enabled": true,
+            "local": false,
+            "gripBone": "weapon_R_IK_marker",
+            "gripPosition": {
+                "x": 0.03189000114798546,
+                "y": -0.16588999330997468,
+                "z": -0.11636999994516373
+            },
+            "gripRotation": {
+                "x": 0.7030896544456482,
+                "y": 0.703429639339447,
+                "z": -0.07365996390581131,
+                "w": 0.07365996390581131
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": -2.0101696307506246e-8,
+                "y": 7.2882562207610139e-9,
+                "z": 0.04361937940120697,
+                "w": 0.9990482926368713
+            },
+            "keys": [],
+            "keyPositions": [],
+            "keyRotations": []
+        },
+        {
+            "group": "Right hand (all animations)",
+            "bone": "Base HumanRDigit42",
+            "clips": "",
+            "start": 0.0,
+            "end": 1.0,
+            "fadeIn": 0.0,
+            "fadeOut": 0.0,
+            "enabled": true,
+            "local": false,
+            "gripBone": "weapon_R_IK_marker",
+            "gripPosition": {
+                "x": 0.03189000114798546,
+                "y": -0.16588999330997468,
+                "z": -0.11636999994516373
+            },
+            "gripRotation": {
+                "x": 0.7030896544456482,
+                "y": 0.703429639339447,
+                "z": -0.07365996390581131,
+                "w": 0.07365996390581131
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": -1.836892415951752e-8,
+                "y": 1.7692745046815618e-8,
+                "z": 0.0436193086206913,
+                "w": 0.9990482926368713
+            },
+            "keys": [],
+            "keyPositions": [],
+            "keyRotations": []
+        },
+        {
+            "group": "Right hand (all animations)",
+            "bone": "Base HumanRDigit43",
+            "clips": "",
+            "start": 0.0,
+            "end": 1.0,
+            "fadeIn": 0.0,
+            "fadeOut": 0.0,
+            "enabled": true,
+            "local": false,
+            "gripBone": "weapon_R_IK_marker",
+            "gripPosition": {
+                "x": 0.03189000114798546,
+                "y": -0.16588999330997468,
+                "z": -0.11636999994516373
+            },
+            "gripRotation": {
+                "x": 0.7030896544456482,
+                "y": 0.703429639339447,
+                "z": -0.07365996390581131,
+                "w": 0.07365996390581131
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 1.658847992302981e-8,
+                "y": -1.152226403178247e-8,
+                "z": 0.043619319796562198,
+                "w": 0.9990482926368713
+            },
+            "keys": [],
+            "keyPositions": [],
+            "keyRotations": []
+        },
+        {
+            "group": "Right hand (all animations)",
+            "bone": "Base HumanRDigit52",
+            "clips": "",
+            "start": 0.0,
+            "end": 1.0,
+            "fadeIn": 0.0,
+            "fadeOut": 0.0,
+            "enabled": true,
+            "local": false,
+            "gripBone": "weapon_R_IK_marker",
+            "gripPosition": {
+                "x": 0.03189000114798546,
+                "y": -0.16588999330997468,
+                "z": -0.11636999994516373
+            },
+            "gripRotation": {
+                "x": 0.7030896544456482,
+                "y": 0.703429639339447,
+                "z": -0.07365996390581131,
+                "w": 0.07365996390581131
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 4.506019557481977e-9,
+                "y": -1.015064032827695e-9,
+                "z": 0.043619304895401,
+                "w": 0.9990481734275818
+            },
+            "keys": [],
+            "keyPositions": [],
+            "keyRotations": []
+        },
+        {
+            "group": "Right hand (all animations)",
+            "bone": "Base HumanRDigit53",
+            "clips": "",
+            "start": 0.0,
+            "end": 1.0,
+            "fadeIn": 0.0,
+            "fadeOut": 0.0,
+            "enabled": true,
+            "local": false,
+            "gripBone": "weapon_R_IK_marker",
+            "gripPosition": {
+                "x": 0.03189000114798546,
+                "y": -0.16588999330997468,
+                "z": -0.11636999994516373
+            },
+            "gripRotation": {
+                "x": 0.7030896544456482,
+                "y": 0.703429639339447,
+                "z": -0.07365996390581131,
+                "w": 0.07365996390581131
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 6.3003642303272049e-9,
+                "y": -3.3670790600126567e-9,
+                "z": 0.04361946880817413,
+                "w": 0.9990482330322266
+            },
+            "keys": [],
+            "keyPositions": [],
+            "keyRotations": []
+        },
+        {
+            "group": "Mag in layer 1",
+            "bone": "weapon_L_IK_marker",
+            "clips": "^ak74n_mag_in_0$",
+            "start": 0.30188679695129397,
+            "end": 0.6415094137191773,
+            "fadeIn": 0.15094339847564698,
+            "fadeOut": 0.15094339847564698,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.30188679695129397,
+                0.43396228551864626,
+                0.6415094137191773
+            ],
+            "keyPositions": [
+                {
+                    "x": -0.005930446553975344,
+                    "y": -0.03873826563358307,
+                    "z": 0.07084384560585022
+                },
+                {
+                    "x": -0.013229848816990853,
+                    "y": -0.000847195798996836,
+                    "z": 0.011054846458137036
+                },
+                {
+                    "x": -0.012297136709094048,
+                    "y": -0.0024408777244389059,
+                    "z": 0.0004750480584334582
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 0.06568904966115952,
+                    "y": -0.08869018405675888,
+                    "z": -0.13719835877418519,
+                    "w": 0.9843758344650269
+                },
+                {
+                    "x": 1.9649812088573527e-7,
+                    "y": -0.000013648776985064615,
+                    "z": 0.000022619378796662204,
+                    "w": 1.0
+                },
+                {
+                    "x": 0.0000011796666967711645,
+                    "y": 0.0000018634077605383937,
+                    "z": -3.706838072048413e-7,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Mag out layer 1",
+            "bone": "weapon_L_IK_marker",
+            "clips": "^ak74n_mag_out_0$",
+            "start": 0.09302325546741486,
+            "end": 0.6744186282157898,
+            "fadeIn": 0.1860465109348297,
+            "fadeOut": 0.1860465109348297,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.09302325546741486,
+                0.1627907007932663,
+                0.25581395626068118,
+                0.39534884691238406,
+                0.6744186282157898
+            ],
+            "keyPositions": [
+                {
+                    "x": -0.00068542396184057,
+                    "y": -0.004484766628593206,
+                    "z": 0.03257560729980469
+                },
+                {
+                    "x": -0.01539765577763319,
+                    "y": -0.008300961926579476,
+                    "z": 0.008976205252110958
+                },
+                {
+                    "x": -0.02538958564400673,
+                    "y": -0.004484530538320541,
+                    "z": 0.01761694625020027
+                },
+                {
+                    "x": -0.026885464787483217,
+                    "y": -0.004484514705836773,
+                    "z": 0.016235023736953737
+                },
+                {
+                    "x": -0.02538958564400673,
+                    "y": -0.004484530538320541,
+                    "z": 0.01761694625020027
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 0.0000026850634640140926,
+                    "y": -0.000007584635113744298,
+                    "z": -0.0000032383454708906358,
+                    "w": 1.0
+                },
+                {
+                    "x": 0.0000036386177271197086,
+                    "y": -0.000006717900305375224,
+                    "z": -0.0000029284897209436169,
+                    "w": 1.0
+                },
+                {
+                    "x": 0.000004045821242470993,
+                    "y": -0.000003957758508477127,
+                    "z": -0.00000183402050879522,
+                    "w": 1.0
+                },
+                {
+                    "x": 0.000004158004230703227,
+                    "y": -0.000003713699243235169,
+                    "z": -0.000001684402604951174,
+                    "w": 1.0
+                },
+                {
+                    "x": 0.000004045821242470993,
+                    "y": -0.000003957758508477127,
+                    "z": -0.00000183402050879522,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Mag out layer 1",
+            "bone": "Base HumanLDigit13",
+            "clips": "^ak74n_mag_out_0$",
+            "start": 0.09302325546741486,
+            "end": 0.6744186282157898,
+            "fadeIn": 0.1860465109348297,
+            "fadeOut": 0.1860465109348297,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.09302325546741486,
+                0.1627907007932663,
+                0.25581395626068118,
+                0.39534884691238406,
+                0.6744186282157898
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                {
+                    "x": 5.2226991620329958e-9,
+                    "y": 4.0938239465049268e-9,
+                    "z": 0.004984619095921516,
+                    "w": 0.9999876022338867
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                {
+                    "x": -9.954628410469013e-8,
+                    "y": -7.802957213698392e-8,
+                    "z": -0.09500840306282044,
+                    "w": 0.995476484298706
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Mag out layer 1",
+            "bone": "Base HumanLDigit21",
+            "clips": "^ak74n_mag_out_0$",
+            "start": 0.09302325546741486,
+            "end": 0.6744186282157898,
+            "fadeIn": 0.1860465109348297,
+            "fadeOut": 0.1860465109348297,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.09302325546741486,
+                0.1627907007932663,
+                0.25581395626068118,
+                0.39534884691238406,
+                0.6744186282157898
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                {
+                    "x": -8.097991610611644e-9,
+                    "y": -4.404406617197765e-9,
+                    "z": -0.008509420789778233,
+                    "w": 0.9999637603759766
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                {
+                    "x": 1.5442462597548e-7,
+                    "y": 8.398982487278772e-8,
+                    "z": 0.16227039694786073,
+                    "w": 0.9867463707923889
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Mag out layer 1",
+            "bone": "Base HumanLDigit31",
+            "clips": "^ak74n_mag_out_0$",
+            "start": 0.09302325546741486,
+            "end": 0.6744186282157898,
+            "fadeIn": 0.1860465109348297,
+            "fadeOut": 0.1860465109348297,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.09302325546741486,
+                0.1627907007932663,
+                0.25581395626068118,
+                0.39534884691238406,
+                0.6744186282157898
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                {
+                    "x": -1.3067248394449394e-9,
+                    "y": 2.2595731952179678e-9,
+                    "z": -0.006988997105509043,
+                    "w": 0.9999755620956421
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                {
+                    "x": 2.4912626628292857e-8,
+                    "y": -4.307862155883413e-8,
+                    "z": 0.13324478268623353,
+                    "w": 0.9910831451416016
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Mag out layer 1",
+            "bone": "Base HumanLDigit41",
+            "clips": "^ak74n_mag_out_0$",
+            "start": 0.09302325546741486,
+            "end": 0.6744186282157898,
+            "fadeIn": 0.1860465109348297,
+            "fadeOut": 0.1860465109348297,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.09302325546741486,
+                0.1627907007932663,
+                0.25581395626068118,
+                0.39534884691238406,
+                0.6744186282157898
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                {
+                    "x": -1.2741727672960224e-8,
+                    "y": 2.23861063020081e-9,
+                    "z": -0.009901730343699456,
+                    "w": 0.9999509453773499
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                {
+                    "x": 2.430419385746063e-7,
+                    "y": -4.2700353475311206e-8,
+                    "z": 0.18887044489383698,
+                    "w": 0.9820020794868469
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Mag out layer 1",
+            "bone": "Base HumanLDigit51",
+            "clips": "^ak74n_mag_out_0$",
+            "start": 0.09302325546741486,
+            "end": 0.6744186282157898,
+            "fadeIn": 0.1860465109348297,
+            "fadeOut": 0.1860465109348297,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.09302325546741486,
+                0.1627907007932663,
+                0.25581395626068118,
+                0.39534884691238406,
+                0.6744186282157898
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                {
+                    "x": -6.130920215952074e-9,
+                    "y": 6.733896773525316e-10,
+                    "z": -0.01909543201327324,
+                    "w": 0.9998177289962769
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                {
+                    "x": 1.1727308191211705e-7,
+                    "y": -1.2880690292149666e-8,
+                    "z": 0.3652600646018982,
+                    "w": 0.9309055805206299
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Mag out layer 1",
+            "bone": "Base HumanLDigit12",
+            "clips": "^ak74n_mag_out_0$",
+            "start": 0.09302325546741486,
+            "end": 0.6744186282157898,
+            "fadeIn": 0.1860465109348297,
+            "fadeOut": 0.1860465109348297,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.09302325546741486,
+                0.1627907007932663,
+                0.25581395626068118,
+                0.39534884691238406,
+                0.6744186282157898
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -0.030225845053792,
+                    "y": -0.10361576825380326,
+                    "z": 0.07133413851261139,
+                    "w": 0.9915955066680908
+                },
+                {
+                    "x": -0.017836973071098329,
+                    "y": -0.06114606559276581,
+                    "z": 0.04209592938423157,
+                    "w": 0.9970811605453491
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Mag check layer 1",
+            "bone": "weapon_L_IK_marker",
+            "clips": "^ak74n_check_0$",
+            "start": 0.14615385234355927,
+            "end": 0.8384615182876587,
+            "fadeIn": 0.0615384615957737,
+            "fadeOut": 0.0615384615957737,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.14615385234355927,
+                0.26923078298568728,
+                0.3461538553237915,
+                0.39230769872665408,
+                0.45384615659713747,
+                0.4769230782985687,
+                0.4923076927661896,
+                0.8384615182876587
+            ],
+            "keyPositions": [
+                {
+                    "x": -0.014008789323270321,
+                    "y": 5.0230273274110007e-8,
+                    "z": 0.0038766367360949518
+                },
+                {
+                    "x": -0.017566010355949403,
+                    "y": 0.003635373432189226,
+                    "z": 0.006623029243201017
+                },
+                {
+                    "x": 0.000029606055250042118,
+                    "y": 0.0012463717721402646,
+                    "z": 0.052493348717689517
+                },
+                {
+                    "x": -0.008081257343292237,
+                    "y": -0.02129858359694481,
+                    "z": 0.03942538797855377
+                },
+                {
+                    "x": -0.010803782381117344,
+                    "y": -0.020528608933091165,
+                    "z": 0.036871537566185
+                },
+                {
+                    "x": -0.0037114161532372238,
+                    "y": -0.012709463946521283,
+                    "z": 0.03395571559667587
+                },
+                {
+                    "x": -0.0026041145902127029,
+                    "y": -0.0011899946257472039,
+                    "z": 0.004002712666988373
+                },
+                {
+                    "x": -0.007308585569262505,
+                    "y": -0.010756293311715126,
+                    "z": 0.002789749763906002
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 0.0000030582637009501924,
+                    "y": 1.3237976759228332e-7,
+                    "z": -0.0000010455561323396979,
+                    "w": 1.0
+                },
+                {
+                    "x": 0.00000805328818387352,
+                    "y": 0.000010232158274448011,
+                    "z": -0.000007789904884702992,
+                    "w": 1.0
+                },
+                {
+                    "x": 0.000006709878562105587,
+                    "y": 0.000015256658116413746,
+                    "z": -0.000004788942078448599,
+                    "w": 1.0000001192092896
+                },
+                {
+                    "x": 0.000007382579951809021,
+                    "y": 0.000020470966774155386,
+                    "z": -0.0000041982802940765399,
+                    "w": 1.0000001192092896
+                },
+                {
+                    "x": 0.000004841491318074986,
+                    "y": 0.00002035786565102171,
+                    "z": -0.0000024613211735413644,
+                    "w": 0.9999999403953552
+                },
+                {
+                    "x": -0.000005331267857400235,
+                    "y": 0.000015019259080872871,
+                    "z": -0.000003336567942824331,
+                    "w": 0.9999998807907105
+                },
+                {
+                    "x": -0.0000015674673932153383,
+                    "y": 0.000004522056769928895,
+                    "z": 0.00000277723120234441,
+                    "w": 1.0
+                },
+                {
+                    "x": -4.191531104424939e-7,
+                    "y": -1.4401089742932528e-7,
+                    "z": 0.000002495635044397204,
+                    "w": 0.9999999403953552
+                }
+            ]
+        },
+        {
+            "group": "Reload, empty (charging) layer 1",
+            "bone": "weapon_R_IK_marker",
+            "clips": "^ak74n_reload_charge_0$",
+            "start": 0.4693877696990967,
+            "end": 0.6122449040412903,
+            "fadeIn": 0.16326530277729035,
+            "fadeOut": 0.16326530277729035,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4693877696990967,
+                0.6122449040412903
+            ],
+            "keyPositions": [
+                {
+                    "x": -0.011449635960161686,
+                    "y": -0.013788807205855847,
+                    "z": 0.0006661040242761374
+                },
+                {
+                    "x": -0.011449635960161686,
+                    "y": -0.013788807205855847,
+                    "z": 0.0006661040242761374
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 0.000010331576959288213,
+                    "y": 0.000005961755050520878,
+                    "z": -0.00001659352346905507,
+                    "w": 1.0
+                },
+                {
+                    "x": 0.000010331576959288213,
+                    "y": 0.000005961755050520878,
+                    "z": -0.00001659352346905507,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Chamber check layer 1",
+            "bone": "weapon_R_IK_marker",
+            "clips": "^ak74n_check_chamber$",
+            "start": 0.21176470816135407,
+            "end": 0.6117647290229797,
+            "fadeIn": 0.03529411926865578,
+            "fadeOut": 0.03529411926865578,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.21176470816135407,
+                0.6117647290229797
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.013456558808684349,
+                    "y": -0.00006455581751652062,
+                    "z": 0.012401570565998555
+                },
+                {
+                    "x": 0.024127071723341943,
+                    "y": -0.012527653947472573,
+                    "z": -0.004326092544943094
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -0.0000062532053561881188,
+                    "y": 0.00000932963394006947,
+                    "z": 0.0000012355333183222684,
+                    "w": 1.0000001192092896
+                },
+                {
+                    "x": -0.0000056452181524946358,
+                    "y": 0.000012370919648674317,
+                    "z": 0.0000019759488623094514,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Fire mode switch layer 1",
+            "bone": "weapon_R_IK_marker",
+            "clips": "^ak74n_firemode_0$",
+            "start": 0.4000000059604645,
+            "end": 0.5428571701049805,
+            "fadeIn": 0.22857142984867097,
+            "fadeOut": 0.22857142984867097,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4000000059604645,
+                0.5428571701049805
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0267932191491127,
+                    "y": 0.0011953286593779922,
+                    "z": -0.036863453686237338
+                },
+                {
+                    "x": 0.0267932191491127,
+                    "y": 0.0011953286593779922,
+                    "z": -0.036863453686237338
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -0.000005587485702562844,
+                    "y": 0.000008475390131934546,
+                    "z": -0.0000019150913885823685,
+                    "w": 1.0000001192092896
+                },
+                {
+                    "x": -0.0000055874852478154939,
+                    "y": 0.000008475389222439844,
+                    "z": -0.000001915091161208693,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Jam layer 1",
+            "bone": "weapon_R_IK_marker",
+            "clips": "^ak74n_jam$",
+            "start": 0.46666666865348818,
+            "end": 0.550000011920929,
+            "fadeIn": 0.13333334028720857,
+            "fadeOut": 0.13333334028720857,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.46666666865348818,
+                0.550000011920929
+            ],
+            "keyPositions": [
+                {
+                    "x": -0.011591802351176739,
+                    "y": -0.013365872204303742,
+                    "z": 0.001804461469873786
+                },
+                {
+                    "x": 0.05344991758465767,
+                    "y": 0.02331388182938099,
+                    "z": -0.00487362639978528
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 0.000010356992788729258,
+                    "y": 0.000005974235591565957,
+                    "z": -0.00001662861177464947,
+                    "w": 1.0000001192092896
+                },
+                {
+                    "x": 0.000013993176253279671,
+                    "y": 0.000005481923381012166,
+                    "z": -0.000016910835256567225,
+                    "w": 1.0
+                }
+            ]
+        },
+        {
+            "group": "Reload, empty (charging) layer 1",
+            "bone": "Base HumanRDigit12",
+            "clips": "^ak74n_reload_charge_0$",
+            "start": 0.4693877696990967,
+            "end": 0.6122449040412903,
+            "fadeIn": 0.16326530277729035,
+            "fadeOut": 0.16326530277729035,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4693877696990967,
+                0.6122449040412903
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -4.2683439005486437e-8,
+                    "y": -5.833237226582355e-10,
+                    "z": 0.04361942410469055,
+                    "w": 0.9990482926368713
+                },
+                {
+                    "x": -4.2683439005486437e-8,
+                    "y": -5.833237226582355e-10,
+                    "z": 0.04361942410469055,
+                    "w": 0.9990482926368713
+                }
+            ]
+        },
+        {
+            "group": "Reload, empty (charging) layer 1",
+            "bone": "Base HumanRDigit13",
+            "clips": "^ak74n_reload_charge_0$",
+            "start": 0.4693877696990967,
+            "end": 0.6122449040412903,
+            "fadeIn": 0.16326530277729035,
+            "fadeOut": 0.16326530277729035,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4693877696990967,
+                0.6122449040412903
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -1.0950886419891504e-8,
+                    "y": 1.0539606520865164e-8,
+                    "z": 0.043619364500045779,
+                    "w": 0.9990482330322266
+                },
+                {
+                    "x": -1.0950886419891504e-8,
+                    "y": 1.0539606520865164e-8,
+                    "z": 0.043619364500045779,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Reload, empty (charging) layer 1",
+            "bone": "Base HumanRDigit22",
+            "clips": "^ak74n_reload_charge_0$",
+            "start": 0.4693877696990967,
+            "end": 0.6122449040412903,
+            "fadeIn": 0.16326530277729035,
+            "fadeOut": 0.16326530277729035,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4693877696990967,
+                0.6122449040412903
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 7.790936645823976e-11,
+                    "y": -4.18514077560328e-11,
+                    "z": 0.043619632720947269,
+                    "w": 0.9990481734275818
+                },
+                {
+                    "x": 7.790937339713366e-11,
+                    "y": -4.185141122547975e-11,
+                    "z": 0.043619636446237567,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Reload, empty (charging) layer 1",
+            "bone": "Base HumanRDigit23",
+            "clips": "^ak74n_reload_charge_0$",
+            "start": 0.4693877696990967,
+            "end": 0.6122449040412903,
+            "fadeIn": 0.16326530277729035,
+            "fadeOut": 0.16326530277729035,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4693877696990967,
+                0.6122449040412903
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -2.7576513988991637e-11,
+                    "y": -3.936814763072505e-10,
+                    "z": 0.04361950606107712,
+                    "w": 0.9990482926368713
+                },
+                {
+                    "x": -2.7576513988991637e-11,
+                    "y": -3.936814763072505e-10,
+                    "z": 0.04361950606107712,
+                    "w": 0.9990482926368713
+                }
+            ]
+        },
+        {
+            "group": "Reload, empty (charging) layer 1",
+            "bone": "Base HumanRDigit32",
+            "clips": "^ak74n_reload_charge_0$",
+            "start": 0.4693877696990967,
+            "end": 0.6122449040412903,
+            "fadeIn": 0.16326530277729035,
+            "fadeOut": 0.16326530277729035,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4693877696990967,
+                0.6122449040412903
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 9.562267644369627e-10,
+                    "y": 3.489511110621457e-11,
+                    "z": 0.043619122356176379,
+                    "w": 0.9990482330322266
+                },
+                {
+                    "x": 9.562267644369627e-10,
+                    "y": 3.489511110621457e-11,
+                    "z": 0.043619122356176379,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Reload, empty (charging) layer 1",
+            "bone": "Base HumanRDigit33",
+            "clips": "^ak74n_reload_charge_0$",
+            "start": 0.4693877696990967,
+            "end": 0.6122449040412903,
+            "fadeIn": 0.16326530277729035,
+            "fadeOut": 0.16326530277729035,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4693877696990967,
+                0.6122449040412903
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -2.0102877584804447e-8,
+                    "y": 7.295579695920651e-9,
+                    "z": 0.043619394302368167,
+                    "w": 0.9990482330322266
+                },
+                {
+                    "x": -2.0102877584804447e-8,
+                    "y": 7.295579695920651e-9,
+                    "z": 0.043619394302368167,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Reload, empty (charging) layer 1",
+            "bone": "Base HumanRDigit42",
+            "clips": "^ak74n_reload_charge_0$",
+            "start": 0.4693877696990967,
+            "end": 0.6122449040412903,
+            "fadeIn": 0.16326530277729035,
+            "fadeOut": 0.16326530277729035,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4693877696990967,
+                0.6122449040412903
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -1.83690360699984e-8,
+                    "y": 1.7692896037146967e-8,
+                    "z": 0.043619297444820407,
+                    "w": 0.9990483522415161
+                },
+                {
+                    "x": -1.8369034293641563e-8,
+                    "y": 1.7692894260790127e-8,
+                    "z": 0.043619293719530109,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Reload, empty (charging) layer 1",
+            "bone": "Base HumanRDigit43",
+            "clips": "^ak74n_reload_charge_0$",
+            "start": 0.4693877696990967,
+            "end": 0.6122449040412903,
+            "fadeIn": 0.16326530277729035,
+            "fadeOut": 0.16326530277729035,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4693877696990967,
+                0.6122449040412903
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 1.658818327143763e-8,
+                    "y": -1.1520030263056924e-8,
+                    "z": 0.043619319796562198,
+                    "w": 0.9990481734275818
+                },
+                {
+                    "x": 1.6588185047794469e-8,
+                    "y": -1.1520031151235344e-8,
+                    "z": 0.04361932352185249,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Reload, empty (charging) layer 1",
+            "bone": "Base HumanRDigit52",
+            "clips": "^ak74n_reload_charge_0$",
+            "start": 0.4693877696990967,
+            "end": 0.6122449040412903,
+            "fadeIn": 0.16326530277729035,
+            "fadeOut": 0.16326530277729035,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4693877696990967,
+                0.6122449040412903
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 4.505582129610275e-9,
+                    "y": -1.0171662401248228e-9,
+                    "z": 0.043619297444820407,
+                    "w": 0.9990483522415161
+                },
+                {
+                    "x": 4.505581685521065e-9,
+                    "y": -1.0171661291025203e-9,
+                    "z": 0.043619293719530109,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Reload, empty (charging) layer 1",
+            "bone": "Base HumanRDigit53",
+            "clips": "^ak74n_reload_charge_0$",
+            "start": 0.4693877696990967,
+            "end": 0.6122449040412903,
+            "fadeIn": 0.16326530277729035,
+            "fadeOut": 0.16326530277729035,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4693877696990967,
+                0.6122449040412903
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 6.297870669413896e-9,
+                    "y": -3.367518486285803e-9,
+                    "z": 0.04361947625875473,
+                    "w": 0.9990482926368713
+                },
+                {
+                    "x": 6.297870669413896e-9,
+                    "y": -3.367518486285803e-9,
+                    "z": 0.04361947625875473,
+                    "w": 0.9990482926368713
+                }
+            ]
+        },
+        {
+            "group": "Chamber check layer 1",
+            "bone": "Base HumanRDigit12",
+            "clips": "^ak74n_check_chamber$",
+            "start": 0.21176470816135407,
+            "end": 0.6117647290229797,
+            "fadeIn": 0.03529411926865578,
+            "fadeOut": 0.03529411926865578,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.21176470816135407,
+                0.6117647290229797
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -4.273685050293352e-8,
+                    "y": -5.394388824520036e-10,
+                    "z": 0.04361943155527115,
+                    "w": 0.9990482330322266
+                },
+                {
+                    "x": -4.2634390240436917e-8,
+                    "y": -6.225625570621673e-10,
+                    "z": 0.04361942782998085,
+                    "w": 0.9990482926368713
+                }
+            ]
+        },
+        {
+            "group": "Chamber check layer 1",
+            "bone": "Base HumanRDigit13",
+            "clips": "^ak74n_check_chamber$",
+            "start": 0.21176470816135407,
+            "end": 0.6117647290229797,
+            "fadeIn": 0.03529411926865578,
+            "fadeOut": 0.03529411926865578,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.21176470816135407,
+                0.6117647290229797
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -1.1212907047308818e-8,
+                    "y": 1.0530738059344458e-8,
+                    "z": 0.04361938312649727,
+                    "w": 0.9990482330322266
+                },
+                {
+                    "x": -1.0717776888213848e-8,
+                    "y": 1.0667100092121018e-8,
+                    "z": 0.04361937567591667,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Chamber check layer 1",
+            "bone": "Base HumanRDigit22",
+            "clips": "^ak74n_check_chamber$",
+            "start": 0.21176470816135407,
+            "end": 0.6117647290229797,
+            "fadeIn": 0.03529411926865578,
+            "fadeOut": 0.03529411926865578,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.21176470816135407,
+                0.6117647290229797
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 7.187592188095948e-11,
+                    "y": -5.26182326876512e-11,
+                    "z": 0.04361961781978607,
+                    "w": 0.9990482926368713
+                },
+                {
+                    "x": 6.023920945397166e-11,
+                    "y": -8.71827193771324e-11,
+                    "z": 0.04361962154507637,
+                    "w": 0.9990483522415161
+                }
+            ]
+        },
+        {
+            "group": "Chamber check layer 1",
+            "bone": "Base HumanRDigit23",
+            "clips": "^ak74n_check_chamber$",
+            "start": 0.21176470816135407,
+            "end": 0.6117647290229797,
+            "fadeIn": 0.03529411926865578,
+            "fadeOut": 0.03529411926865578,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.21176470816135407,
+                0.6117647290229797
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 1.0687654754260035e-11,
+                    "y": -4.053098134892963e-10,
+                    "z": 0.043619487434625629,
+                    "w": 0.9990482330322266
+                },
+                {
+                    "x": 1.4708134016272468e-11,
+                    "y": -3.816893467956106e-10,
+                    "z": 0.04361949488520622,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Chamber check layer 1",
+            "bone": "Base HumanRDigit32",
+            "clips": "^ak74n_check_chamber$",
+            "start": 0.21176470816135407,
+            "end": 0.6117647290229797,
+            "fadeIn": 0.03529411926865578,
+            "fadeOut": 0.03529411926865578,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.21176470816135407,
+                0.6117647290229797
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 1.0093154090284884e-9,
+                    "y": -1.3695791029055826e-11,
+                    "z": 0.043619103729724887,
+                    "w": 0.9990482926368713
+                },
+                {
+                    "x": 9.648618570778922e-10,
+                    "y": 2.5924009466882226e-11,
+                    "z": 0.04361911863088608,
+                    "w": 0.9990481734275818
+                }
+            ]
+        },
+        {
+            "group": "Chamber check layer 1",
+            "bone": "Base HumanRDigit33",
+            "clips": "^ak74n_check_chamber$",
+            "start": 0.21176470816135407,
+            "end": 0.6117647290229797,
+            "fadeIn": 0.03529411926865578,
+            "fadeOut": 0.03529411926865578,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.21176470816135407,
+                0.6117647290229797
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -1.9665597150719806e-8,
+                    "y": 7.389922451750408e-9,
+                    "z": 0.043619364500045779,
+                    "w": 0.9990483522415161
+                },
+                {
+                    "x": -1.9649931459753135e-8,
+                    "y": 7.807902768774966e-9,
+                    "z": 0.043619390577077869,
+                    "w": 0.9990483522415161
+                }
+            ]
+        },
+        {
+            "group": "Chamber check layer 1",
+            "bone": "Base HumanRDigit42",
+            "clips": "^ak74n_check_chamber$",
+            "start": 0.21176470816135407,
+            "end": 0.6117647290229797,
+            "fadeIn": 0.03529411926865578,
+            "fadeOut": 0.03529411926865578,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.21176470816135407,
+                0.6117647290229797
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -1.8301852477975445e-8,
+                    "y": 1.7703111865330358e-8,
+                    "z": 0.04361933842301369,
+                    "w": 0.9990482330322266
+                },
+                {
+                    "x": -1.8371689947116466e-8,
+                    "y": 1.771429758434806e-8,
+                    "z": 0.043619297444820407,
+                    "w": 0.9990483522415161
+                }
+            ]
+        },
+        {
+            "group": "Chamber check layer 1",
+            "bone": "Base HumanRDigit43",
+            "clips": "^ak74n_check_chamber$",
+            "start": 0.21176470816135407,
+            "end": 0.6117647290229797,
+            "fadeIn": 0.03529411926865578,
+            "fadeOut": 0.03529411926865578,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.21176470816135407,
+                0.6117647290229797
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 1.6962184545832316e-8,
+                    "y": -1.1534121213685467e-8,
+                    "z": 0.0436193086206913,
+                    "w": 0.9990482330322266
+                },
+                {
+                    "x": 1.603306820641137e-8,
+                    "y": -1.0306976605534146e-8,
+                    "z": 0.04361933097243309,
+                    "w": 0.9990481734275818
+                }
+            ]
+        },
+        {
+            "group": "Chamber check layer 1",
+            "bone": "Base HumanRDigit52",
+            "clips": "^ak74n_check_chamber$",
+            "start": 0.21176470816135407,
+            "end": 0.6117647290229797,
+            "fadeIn": 0.03529411926865578,
+            "fadeOut": 0.03529411926865578,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.21176470816135407,
+                0.6117647290229797
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 4.459220104280348e-9,
+                    "y": -9.915298582185983e-10,
+                    "z": 0.043619304895401,
+                    "w": 0.9990482926368713
+                },
+                {
+                    "x": 4.5066883558320118e-9,
+                    "y": -9.96102311745517e-10,
+                    "z": 0.043619319796562198,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Chamber check layer 1",
+            "bone": "Base HumanRDigit53",
+            "clips": "^ak74n_check_chamber$",
+            "start": 0.21176470816135407,
+            "end": 0.6117647290229797,
+            "fadeIn": 0.03529411926865578,
+            "fadeOut": 0.03529411926865578,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.21176470816135407,
+                0.6117647290229797
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 6.129786012110117e-9,
+                    "y": -3.924310210123849e-9,
+                    "z": 0.04361946880817413,
+                    "w": 0.9990482926368713
+                },
+                {
+                    "x": 6.671484253928384e-9,
+                    "y": -2.9520610400624038e-9,
+                    "z": 0.043619461357593539,
+                    "w": 0.9990482926368713
+                }
+            ]
+        },
+        {
+            "group": "Fire mode switch layer 1",
+            "bone": "Base HumanRDigit12",
+            "clips": "^ak74n_firemode_0$",
+            "start": 0.4000000059604645,
+            "end": 0.5428571701049805,
+            "fadeIn": 0.22857142984867097,
+            "fadeOut": 0.22857142984867097,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4000000059604645,
+                0.5428571701049805
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -4.2582438908311818e-8,
+                    "y": -1.1295864243976439e-9,
+                    "z": 0.04361942782998085,
+                    "w": 0.9990482926368713
+                },
+                {
+                    "x": -4.2582438908311818e-8,
+                    "y": -1.1295864243976439e-9,
+                    "z": 0.04361942782998085,
+                    "w": 0.9990482926368713
+                }
+            ]
+        },
+        {
+            "group": "Fire mode switch layer 1",
+            "bone": "Base HumanRDigit13",
+            "clips": "^ak74n_firemode_0$",
+            "start": 0.4000000059604645,
+            "end": 0.5428571701049805,
+            "fadeIn": 0.22857142984867097,
+            "fadeOut": 0.22857142984867097,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4000000059604645,
+                0.5428571701049805
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -9.782458398888139e-9,
+                    "y": 1.0421699947471552e-8,
+                    "z": 0.04361938685178757,
+                    "w": 0.9990484118461609
+                },
+                {
+                    "x": -9.782457510709719e-9,
+                    "y": 1.0421699059293133e-8,
+                    "z": 0.04361938312649727,
+                    "w": 0.9990482926368713
+                }
+            ]
+        },
+        {
+            "group": "Fire mode switch layer 1",
+            "bone": "Base HumanRDigit22",
+            "clips": "^ak74n_firemode_0$",
+            "start": 0.4000000059604645,
+            "end": 0.5428571701049805,
+            "fadeIn": 0.22857142984867097,
+            "fadeOut": 0.22857142984867097,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4000000059604645,
+                0.5428571701049805
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -2.580220481718243e-10,
+                    "y": 3.4452041219878995e-10,
+                    "z": 0.043619610369205478,
+                    "w": 0.9990481734275818
+                },
+                {
+                    "x": -2.580220759273999e-10,
+                    "y": 3.4452043995436556e-10,
+                    "z": 0.04361961409449577,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Fire mode switch layer 1",
+            "bone": "Base HumanRDigit23",
+            "clips": "^ak74n_firemode_0$",
+            "start": 0.4000000059604645,
+            "end": 0.5428571701049805,
+            "fadeIn": 0.22857142984867097,
+            "fadeOut": 0.22857142984867097,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4000000059604645,
+                0.5428571701049805
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -3.8948627309465245e-12,
+                    "y": -3.7842887157246709e-10,
+                    "z": 0.043619513511657718,
+                    "w": 0.9990483522415161
+                },
+                {
+                    "x": -3.8948622972656555e-12,
+                    "y": -3.7842881606131586e-10,
+                    "z": 0.043619509786367419,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Fire mode switch layer 1",
+            "bone": "Base HumanRDigit32",
+            "clips": "^ak74n_firemode_0$",
+            "start": 0.4000000059604645,
+            "end": 0.5428571701049805,
+            "fadeIn": 0.22857142984867097,
+            "fadeOut": 0.22857142984867097,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4000000059604645,
+                0.5428571701049805
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 9.795393385303442e-10,
+                    "y": -8.971730025564284e-10,
+                    "z": 0.04361911118030548,
+                    "w": 0.9990482926368713
+                },
+                {
+                    "x": 9.795393385303442e-10,
+                    "y": -8.971730025564284e-10,
+                    "z": 0.04361911118030548,
+                    "w": 0.9990482926368713
+                }
+            ]
+        },
+        {
+            "group": "Fire mode switch layer 1",
+            "bone": "Base HumanRDigit33",
+            "clips": "^ak74n_firemode_0$",
+            "start": 0.4000000059604645,
+            "end": 0.5428571701049805,
+            "fadeIn": 0.22857142984867097,
+            "fadeOut": 0.22857142984867097,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4000000059604645,
+                0.5428571701049805
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -2.011373112509318e-8,
+                    "y": 7.295550386032801e-9,
+                    "z": 0.04361935332417488,
+                    "w": 0.9990481734275818
+                },
+                {
+                    "x": -2.011373290145002e-8,
+                    "y": 7.295550830122011e-9,
+                    "z": 0.04361935704946518,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Fire mode switch layer 1",
+            "bone": "Base HumanRDigit42",
+            "clips": "^ak74n_firemode_0$",
+            "start": 0.4000000059604645,
+            "end": 0.5428571701049805,
+            "fadeIn": 0.22857142984867097,
+            "fadeOut": 0.22857142984867097,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4000000059604645,
+                0.5428571701049805
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -1.8218319297602649e-8,
+                    "y": 1.8007387581064905e-8,
+                    "z": 0.043619297444820407,
+                    "w": 0.9990482926368713
+                },
+                {
+                    "x": -1.8218319297602649e-8,
+                    "y": 1.8007387581064905e-8,
+                    "z": 0.043619297444820407,
+                    "w": 0.9990482926368713
+                }
+            ]
+        },
+        {
+            "group": "Fire mode switch layer 1",
+            "bone": "Base HumanRDigit43",
+            "clips": "^ak74n_firemode_0$",
+            "start": 0.4000000059604645,
+            "end": 0.5428571701049805,
+            "fadeIn": 0.22857142984867097,
+            "fadeOut": 0.22857142984867097,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4000000059604645,
+                0.5428571701049805
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 1.6592107243695865e-8,
+                    "y": -1.1508737962628857e-8,
+                    "z": 0.04361933097243309,
+                    "w": 0.9990482926368713
+                },
+                {
+                    "x": 1.6592107243695865e-8,
+                    "y": -1.1508737962628857e-8,
+                    "z": 0.04361933097243309,
+                    "w": 0.9990482926368713
+                }
+            ]
+        },
+        {
+            "group": "Fire mode switch layer 1",
+            "bone": "Base HumanRDigit52",
+            "clips": "^ak74n_firemode_0$",
+            "start": 0.4000000059604645,
+            "end": 0.5428571701049805,
+            "fadeIn": 0.22857142984867097,
+            "fadeOut": 0.22857142984867097,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4000000059604645,
+                0.5428571701049805
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 3.030945272541885e-9,
+                    "y": -5.071036923709471e-10,
+                    "z": 0.043619316071271899,
+                    "w": 0.999048113822937
+                },
+                {
+                    "x": 3.030945716631095e-9,
+                    "y": -5.071037478820983e-10,
+                    "z": 0.043619319796562198,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Fire mode switch layer 1",
+            "bone": "Base HumanRDigit53",
+            "clips": "^ak74n_firemode_0$",
+            "start": 0.4000000059604645,
+            "end": 0.5428571701049805,
+            "fadeIn": 0.22857142984867097,
+            "fadeOut": 0.22857142984867097,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.4000000059604645,
+                0.5428571701049805
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 6.254827766838389e-9,
+                    "y": -3.3525571208059547e-9,
+                    "z": 0.043619461357593539,
+                    "w": 0.9990483522415161
+                },
+                {
+                    "x": 6.254826878659969e-9,
+                    "y": -3.3525566767167449e-9,
+                    "z": 0.04361945763230324,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Jam layer 1",
+            "bone": "Base HumanRDigit12",
+            "clips": "^ak74n_jam$",
+            "start": 0.46666666865348818,
+            "end": 0.550000011920929,
+            "fadeIn": 0.13333334028720857,
+            "fadeOut": 0.13333334028720857,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.46666666865348818,
+                0.550000011920929
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -4.426617294939206e-8,
+                    "y": -1.2884873168417244e-9,
+                    "z": 0.04361942410469055,
+                    "w": 0.9990482330322266
+                },
+                {
+                    "x": -4.426617294939206e-8,
+                    "y": -1.2884873168417244e-9,
+                    "z": 0.04361942410469055,
+                    "w": 0.9990482330322266
+                }
+            ]
+        },
+        {
+            "group": "Jam layer 1",
+            "bone": "Base HumanRDigit13",
+            "clips": "^ak74n_jam$",
+            "start": 0.46666666865348818,
+            "end": 0.550000011920929,
+            "fadeIn": 0.13333334028720857,
+            "fadeOut": 0.13333334028720857,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.46666666865348818,
+                0.550000011920929
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -1.6246657352780859e-8,
+                    "y": 1.7794631546053098e-8,
+                    "z": 0.04361938685178757,
+                    "w": 0.999048113822937
+                },
+                {
+                    "x": -1.3494472206332376e-8,
+                    "y": 1.1771557062445482e-8,
+                    "z": 0.04361938685178757,
+                    "w": 0.9990483522415161
+                }
+            ]
+        },
+        {
+            "group": "Jam layer 1",
+            "bone": "Base HumanRDigit22",
+            "clips": "^ak74n_jam$",
+            "start": 0.46666666865348818,
+            "end": 0.550000011920929,
+            "fadeIn": 0.13333334028720857,
+            "fadeOut": 0.13333334028720857,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.46666666865348818,
+                0.550000011920929
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 8.669201467803589e-11,
+                    "y": -8.282834140782569e-11,
+                    "z": 0.04361962527036667,
+                    "w": 0.9990481734275818
+                },
+                {
+                    "x": 8.669201467803589e-11,
+                    "y": -8.282834140782569e-11,
+                    "z": 0.04361962527036667,
+                    "w": 0.9990481734275818
+                }
+            ]
+        },
+        {
+            "group": "Jam layer 1",
+            "bone": "Base HumanRDigit23",
+            "clips": "^ak74n_jam$",
+            "start": 0.46666666865348818,
+            "end": 0.550000011920929,
+            "fadeIn": 0.13333334028720857,
+            "fadeOut": 0.13333334028720857,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.46666666865348818,
+                0.550000011920929
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -8.216850810871535e-12,
+                    "y": -3.6929101443483605e-10,
+                    "z": 0.04361950606107712,
+                    "w": 0.9990481734275818
+                },
+                {
+                    "x": -8.216850810871535e-12,
+                    "y": -3.6929101443483605e-10,
+                    "z": 0.04361950606107712,
+                    "w": 0.9990481734275818
+                }
+            ]
+        },
+        {
+            "group": "Jam layer 1",
+            "bone": "Base HumanRDigit32",
+            "clips": "^ak74n_jam$",
+            "start": 0.46666666865348818,
+            "end": 0.550000011920929,
+            "fadeIn": 0.13333334028720857,
+            "fadeOut": 0.13333334028720857,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.46666666865348818,
+                0.550000011920929
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 9.578099424700782e-10,
+                    "y": 8.925687966510054e-11,
+                    "z": 0.043619152158498767,
+                    "w": 0.9990483522415161
+                },
+                {
+                    "x": 9.578099424700782e-10,
+                    "y": 8.925687966510054e-11,
+                    "z": 0.043619152158498767,
+                    "w": 0.9990483522415161
+                }
+            ]
+        },
+        {
+            "group": "Jam layer 1",
+            "bone": "Base HumanRDigit33",
+            "clips": "^ak74n_jam$",
+            "start": 0.46666666865348818,
+            "end": 0.550000011920929,
+            "fadeIn": 0.13333334028720857,
+            "fadeOut": 0.13333334028720857,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.46666666865348818,
+                0.550000011920929
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -2.0084312879475875e-8,
+                    "y": 7.289731041026926e-9,
+                    "z": 0.04361937195062637,
+                    "w": 0.999048113822937
+                },
+                {
+                    "x": -2.0084312879475875e-8,
+                    "y": 7.289731041026926e-9,
+                    "z": 0.04361937195062637,
+                    "w": 0.999048113822937
+                }
+            ]
+        },
+        {
+            "group": "Jam layer 1",
+            "bone": "Base HumanRDigit42",
+            "clips": "^ak74n_jam$",
+            "start": 0.46666666865348818,
+            "end": 0.550000011920929,
+            "fadeIn": 0.13333334028720857,
+            "fadeOut": 0.13333334028720857,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.46666666865348818,
+                0.550000011920929
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -1.8412475100149096e-8,
+                    "y": 1.7714464561890965e-8,
+                    "z": 0.043619297444820407,
+                    "w": 0.9990481734275818
+                },
+                {
+                    "x": -1.8412475100149096e-8,
+                    "y": 1.7714464561890965e-8,
+                    "z": 0.043619297444820407,
+                    "w": 0.9990481734275818
+                }
+            ]
+        },
+        {
+            "group": "Jam layer 1",
+            "bone": "Base HumanRDigit43",
+            "clips": "^ak74n_jam$",
+            "start": 0.46666666865348818,
+            "end": 0.550000011920929,
+            "fadeIn": 0.13333334028720857,
+            "fadeOut": 0.13333334028720857,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.46666666865348818,
+                0.550000011920929
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 1.6526879420553088e-8,
+                    "y": -1.1484267758987699e-8,
+                    "z": 0.04361932352185249,
+                    "w": 0.9990481734275818
+                },
+                {
+                    "x": 1.6526879420553088e-8,
+                    "y": -1.1484267758987699e-8,
+                    "z": 0.04361932352185249,
+                    "w": 0.9990481734275818
+                }
+            ]
+        },
+        {
+            "group": "Jam layer 1",
+            "bone": "Base HumanRDigit52",
+            "clips": "^ak74n_jam$",
+            "start": 0.46666666865348818,
+            "end": 0.550000011920929,
+            "fadeIn": 0.13333334028720857,
+            "fadeOut": 0.13333334028720857,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.46666666865348818,
+                0.550000011920929
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 4.515682494599105e-9,
+                    "y": -1.0400138528154912e-9,
+                    "z": 0.0436193011701107,
+                    "w": 0.9990482926368713
+                },
+                {
+                    "x": 4.515682494599105e-9,
+                    "y": -1.0400138528154912e-9,
+                    "z": 0.0436193011701107,
+                    "w": 0.9990482926368713
+                }
+            ]
+        },
+        {
+            "group": "Jam layer 1",
+            "bone": "Base HumanRDigit53",
+            "clips": "^ak74n_jam$",
+            "start": 0.46666666865348818,
+            "end": 0.550000011920929,
+            "fadeIn": 0.13333334028720857,
+            "fadeOut": 0.13333334028720857,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.46666666865348818,
+                0.550000011920929
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": 6.276359432177969e-9,
+                    "y": -3.3809559596420515e-9,
+                    "z": 0.04361945390701294,
+                    "w": 0.999048113822937
+                },
+                {
+                    "x": 6.276359432177969e-9,
+                    "y": -3.3809559596420515e-9,
+                    "z": 0.04361945390701294,
+                    "w": 0.999048113822937
+                }
+            ]
+        },
+        {
+            "group": "Inspect layer 1",
+            "bone": "weapon_L_IK_marker",
+            "clips": "^ak74n_look$",
+            "start": 0.1599999964237213,
+            "end": 0.38999998569488528,
+            "fadeIn": 0.07999999821186066,
+            "fadeOut": 0.07999999821186066,
+            "enabled": true,
+            "local": true,
+            "gripBone": "",
+            "gripPosition": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "gripRotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "position": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+            },
+            "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0,
+                "w": 1.0
+            },
+            "keys": [
+                0.1599999964237213,
+                0.38999998569488528
+            ],
+            "keyPositions": [
+                {
+                    "x": 0.014573203399777413,
+                    "y": -0.024403752759099008,
+                    "z": 0.03319667652249336
+                },
+                {
+                    "x": 0.014573203399777413,
+                    "y": -0.024403752759099008,
+                    "z": 0.03319667652249336
+                }
+            ],
+            "keyRotations": [
+                {
+                    "x": -0.03595675155520439,
+                    "y": -0.12714816629886628,
+                    "z": 0.030743442475795747,
+                    "w": 0.990755021572113
+                },
+                {
+                    "x": -0.03595674782991409,
+                    "y": -0.12714815139770509,
+                    "z": 0.030743438750505449,
+                    "w": 0.9907549023628235
+                }
+            ]
+        }
+    ]
+}

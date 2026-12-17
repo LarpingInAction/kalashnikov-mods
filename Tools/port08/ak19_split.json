@@ -1,0 +1,10 @@
+{
+ "ak19 receiver core": {"from": "ak19 receiver", "islands_not_in": [[[-0.05, -0.36, -0.16], [0.05, -0.19, -0.02]], [[-0.05, -0.62, 0.025], [0.05, -0.46, 0.05]]]},
+ "ak19 grip":          {"from": "ak19 receiver", "islands_in": [[-0.05, -0.36, -0.16], [0.05, -0.19, -0.02]]},
+ "ak19 hg top":        {"from": "ak19 receiver", "islands_in": [[-0.05, -0.62, 0.025], [0.05, -0.46, 0.05]]},
+ "ak19 barrel core":   {"from": "ak19 barrel", "y_above": -0.815},
+ "ak19 muzzle":        {"from": "ak19 barrel", "y_below": -0.815},
+ "ak19 mag":           {"from": "ak101 30rnd mag (polymer)", "drop_materials": ["brass", "copper"]},
+ "ak19 cover":         {"from": "ak19 receiver cover", "islands_not_in": [[[-0.05, -0.30, 0.040], [0.05, -0.20, 0.060]]]},
+ "ak19 rear sight":    {"from": "ak19 receiver cover", "islands_in": [[-0.05, -0.30, 0.040], [0.05, -0.20, 0.060]]}
+}

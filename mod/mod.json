@@ -1,0 +1,13 @@
+{
+    "guid": "com.fiak.kalashnikovs",
+    "name": "Kalashnikov pack",
+    "version": "1.0.0",
+    "author": "Fiak",
+    "description": "AK-19, AK-12, RPK-74, RPK-74M, MPi-KMS, FB Beryl and Zastava M70 with their own parts and magazines. Models: DU1701 (AK-19, RPK-74, MPi-KMS, M70), notcplkerry (RPK-74M), GoldbergR (AK-12), TastyTony (Beryl), all CC BY 4.0, modified.",
+    "side": "both",
+    "required": true,
+    "restart": false,
+    "apiVersion": 2,
+    "loadOrder": 10,
+    "dependencies": []
+}

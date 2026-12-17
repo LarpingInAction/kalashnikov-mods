@@ -1,0 +1,332 @@
+{
+    "weapon": "weapon_ak12_545x39",
+    "guid": "com.fiak.kalashnikovs",
+    "modelPrefab": "Assets/Content/port/weapon_ak12_545x39/weapon_ak12_545x39_wo_launcher.prefab",
+    "parts": [
+        {
+            "slot": "mod_reciever",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/reciever_ak12_izhmash_ak12_std.prefab"
+        },
+        {
+            "slot": "mod_sight_rear",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/sight_rear_ak12_izhmash_ak12_std.prefab"
+        },
+        {
+            "slot": "mod_handguard",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab"
+        },
+        {
+            "slot": "mod_pistol_grip",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/pistolgrip_ak12_izhmash_ak12_std.prefab"
+        },
+        {
+            "slot": "mod_stock",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/stock_ak12_izhmash_ak12_std.prefab"
+        },
+        {
+            "slot": "mod_magazine",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/mag_ak12_izhmash_std_545x39_30.prefab"
+        },
+        {
+            "slot": "mod_muzzle",
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/muzzle_ak12_izhmash_std_545x39.prefab"
+        }
+    ],
+    "python": "python",
+    "tools": "Tools/port08",
+    "alphaStreamingAssets": "",
+    "animPlan": "PortWork/weapon_ak12_545x39/plan.json",
+    "containerBundle": "client/bundles/assets/content/mods/com.fiak.kalashnikovs/items/weapon_ak12_545x39_container.bundle",
+    "serverMods": "",
+    "handsSkin": "assets/content/hands/usec/usec_hands_skin.bundle",
+    "records": [
+        {
+            "prefab": "Assets/Content/port/weapon_ak12_545x39/weapon_ak12_545x39_wo_launcher.prefab",
+            "path": "Weapon_root/Weapon_root_anim/weapon/mod_muzzle",
+            "position": {
+                "x": 0.0,
+                "y": -0.8050000071525574,
+                "z": -0.0005000000237487257
+            },
+            "rotation": {
+                "x": -9.023804635499776e-31,
+                "y": 0.0,
+                "z": 4.743473426539931e-19,
+                "w": 1.0
+            }
+        },
+        {
+            "prefab": "Assets/Content/port/weapon_ak12_545x39/weapon_ak12_545x39_wo_launcher.prefab",
+            "path": "Weapon_root/Weapon_root_anim/weapon/fireport",
+            "position": {
+                "x": 0.0,
+                "y": -0.8920000195503235,
+                "z": -0.0005000000237487257
+            },
+            "rotation": {
+                "x": -9.023804635499776e-31,
+                "y": 0.0,
+                "z": 4.743473426539931e-19,
+                "w": 1.0
+            }
+        },
+        {
+            "prefab": "Assets/Content/port/weapon_ak12_545x39/weapon_ak12_545x39_wo_launcher.prefab",
+            "path": "Weapon_root/Weapon_root_anim/weapon/aim_camera",
+            "position": {
+                "x": 0.0,
+                "y": -0.11360000818967819,
+                "z": 0.05529995262622833
+            },
+            "rotation": {
+                "x": -1.3315805347247079e-7,
+                "y": 1.0,
+                "z": 9.321063885181502e-7,
+                "w": -1.2417870280233972e-13
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm",
+            "position": {
+                "x": -0.06447336077690125,
+                "y": -0.07902219891548157,
+                "z": -0.015092752873897553
+            },
+            "rotation": {
+                "x": -0.3135642409324646,
+                "y": 0.09980805963277817,
+                "z": 0.9432020783424377,
+                "w": -0.04566880315542221
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit11 1",
+            "position": {
+                "x": -0.04128190502524376,
+                "y": -0.0211244598031044,
+                "z": 0.039677806198596957
+            },
+            "rotation": {
+                "x": 0.8494122624397278,
+                "y": 0.26503631472587588,
+                "z": -0.09700829535722733,
+                "w": 0.44591930508613589
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit11 1/Base HumanLDigit12 1",
+            "position": {
+                "x": -0.03976926952600479,
+                "y": -0.000058187637478113174,
+                "z": 0.00003304693382233381
+            },
+            "rotation": {
+                "x": -0.11467593908309937,
+                "y": -0.017700986936688424,
+                "z": -0.0918370857834816,
+                "w": 0.9889904856681824
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit11 1/Base HumanLDigit12 1/Base HumanLDigit13 1",
+            "position": {
+                "x": -0.037271350622177127,
+                "y": -0.00012068822979927063,
+                "z": 0.00006250222213566303
+            },
+            "rotation": {
+                "x": -0.04081081226468086,
+                "y": 0.08240427821874619,
+                "z": -0.012867065146565438,
+                "w": 0.9956799149513245
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit21 1",
+            "position": {
+                "x": -0.10535087436437607,
+                "y": 0.00031637027859687805,
+                "z": 0.03599417209625244
+            },
+            "rotation": {
+                "x": -0.16841569542884828,
+                "y": -0.16134418547153474,
+                "z": 0.25327664613723757,
+                "w": 0.9388583898544312
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit21 1/Base HumanLDigit22 1",
+            "position": {
+                "x": -0.0562429279088974,
+                "y": 0.000015825964510440826,
+                "z": -0.000018168240785598755
+            },
+            "rotation": {
+                "x": -0.031118175014853479,
+                "y": -0.05027337744832039,
+                "z": 0.6282956600189209,
+                "w": 0.7757247686386108
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit21 1/Base HumanLDigit22 1/Base HumanLDigit23 1",
+            "position": {
+                "x": -0.02716667950153351,
+                "y": 0.000015290243027266115,
+                "z": -0.000018448103219270706
+            },
+            "rotation": {
+                "x": -0.11095637083053589,
+                "y": -0.05016390606760979,
+                "z": 0.1968332827091217,
+                "w": 0.9728458523750305
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit31",
+            "position": {
+                "x": -0.10749343037605286,
+                "y": 0.011897323653101921,
+                "z": 0.008851051330566407
+            },
+            "rotation": {
+                "x": -0.2542172074317932,
+                "y": -0.13674689829349519,
+                "z": 0.47706338763237,
+                "w": 0.830111026763916
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit31/Base HumanLDigit32",
+            "position": {
+                "x": -0.05876559019088745,
+                "y": -0.000012435950338840485,
+                "z": -0.0000012135133147239686
+            },
+            "rotation": {
+                "x": -0.008554108440876007,
+                "y": 0.012742133811116219,
+                "z": 0.39299607276916506,
+                "w": 0.9194121360778809
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit31/Base HumanLDigit32/Base HumanLDigit33",
+            "position": {
+                "x": -0.03351692855358124,
+                "y": -0.000023272306862054393,
+                "z": -0.000014267629012465477
+            },
+            "rotation": {
+                "x": 0.021649891510605813,
+                "y": -0.03483530133962631,
+                "z": 0.20182140171527863,
+                "w": 0.9785632491111755
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit41",
+            "position": {
+                "x": -0.10511277616024018,
+                "y": 0.009936981834471226,
+                "z": -0.01627371832728386
+            },
+            "rotation": {
+                "x": -0.2666114270687103,
+                "y": -0.13806281983852387,
+                "z": 0.5719869136810303,
+                "w": 0.7633400559425354
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit41/Base HumanLDigit42",
+            "position": {
+                "x": -0.050607841461896899,
+                "y": -0.000005983514711260796,
+                "z": 0.0000013764947652816773
+            },
+            "rotation": {
+                "x": -0.017201334238052369,
+                "y": 0.03654218837618828,
+                "z": 0.3161318302154541,
+                "w": 0.9478551745414734
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit41/Base HumanLDigit42/Base HumanLDigit43",
+            "position": {
+                "x": -0.030043285340070726,
+                "y": -0.000011409450962673873,
+                "z": -0.0000031618401408195497
+            },
+            "rotation": {
+                "x": 0.0288079921156168,
+                "y": -0.018959907814860345,
+                "z": 0.07569241523742676,
+                "w": 0.9965347051620483
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit51",
+            "position": {
+                "x": -0.09865333139896393,
+                "y": 0.0021301829256117346,
+                "z": -0.03856794536113739
+            },
+            "rotation": {
+                "x": -0.2772379517555237,
+                "y": -0.10519631206989289,
+                "z": 0.632756233215332,
+                "w": 0.7153267860412598
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit51/Base HumanLDigit52",
+            "position": {
+                "x": -0.04016144946217537,
+                "y": -0.000012875418178737164,
+                "z": 0.000008709263056516647
+            },
+            "rotation": {
+                "x": -0.00013876191223971546,
+                "y": -0.0001295853580813855,
+                "z": 0.23839154839515687,
+                "w": 0.971169114112854
+            }
+        },
+        {
+            "prefab": "Assets/Content/mods/com.fiak.kalashnikovs/items/handguard_ak12_izhmash_ak12_std.prefab",
+            "path": "Base HumanLPalm/Base HumanLDigit51/Base HumanLDigit52/Base HumanLDigit53 1",
+            "position": {
+                "x": -0.019794080406427385,
+                "y": -0.000026411680664750747,
+                "z": 0.000004580250788421836
+            },
+            "rotation": {
+                "x": 0.007915039546787739,
+                "y": -0.010678729973733426,
+                "z": -0.04437717795372009,
+                "w": 0.9989264607429504
+            }
+        }
+    ],
+    "animLayers": [],
+    "animOffsets": [],
+    "animGroup": ""
+}

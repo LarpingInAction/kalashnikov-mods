@@ -1,0 +1,294 @@
+{
+  "templates": {
+    "node_1ba070cc4221d6fbdb4bfa38": {
+      "Name": "AK-19 dust cover with rail",
+      "ShortName": "AK-19 cover",
+      "Description": "Standard AK-19 dust cover with an integrated Picatinny rail for optics."
+    },
+    "node_46ea833b39b84de3c3b66295": {
+      "Name": "AK-19 handguard",
+      "ShortName": "AK-19 HG",
+      "Description": "Standard AK-19 handguard with rails for foregrips, lights, lasers and optics."
+    },
+    "node_874601b6f65446fdffdead71": {
+      "Name": "AK-19 rear sight",
+      "ShortName": "AK-19 RS",
+      "Description": "Standard detachable diopter rear sight of the AK-19. Mounts on the rail of the dust cover."
+    },
+    "node_71302cf5e1259f7cfc8d1713": {
+      "Name": "AK-19 pistol grip",
+      "ShortName": "AK-19 grip",
+      "Description": "Standard polymer pistol grip of the AK-19."
+    },
+    "node_3bc6827a3fb6606e94ebba12": {
+      "Name": "AK-19 stock",
+      "ShortName": "AK-19 stock",
+      "Description": "Standard adjustable folding stock of the AK-19."
+    },
+    "node_5bdf29a3467d159f66229473": {
+      "Name": "AK-19 30-round 5.56x45 magazine",
+      "ShortName": "AK-19 5.56",
+      "Description": "30-round polymer magazine for the AK-19 in 5.56x45 NATO."
+    },
+    "node_22f0bed882ae00d241e62cda": {
+      "Name": "AK-19 5.56x45 muzzle brake",
+      "ShortName": "AK-19 MB",
+      "Description": "Standard muzzle brake-compensator of the AK-19."
+    },
+    "node_692bf442cdbfc4a2f2e8a4dd": {
+      "Name": "Kalashnikov AK-19 5.56x45 assault rifle",
+      "ShortName": "AK-19",
+      "Description": "Assault rifle of the AK-12 family chambered in 5.56x45 NATO, with a folding adjustable stock and rails for optics and attachments."
+    },
+    "node_aaf0a3320aa09e741a60fce2": {
+      "Name": "RPK-74 dust cover",
+      "ShortName": "RPK-74 cover",
+      "Description": "Standard dust cover of the RPK-74."
+    },
+    "node_05d6edf8abccb2f349232790": {
+      "Name": "RPK-74 rear sight",
+      "ShortName": "RPK-74 RS",
+      "Description": "Adjustable rear sight of the RPK-74, with windage."
+    },
+    "node_046d5736f492a8fe559033d0": {
+      "Name": "RPK-74 handguard",
+      "ShortName": "RPK-74 HG",
+      "Description": "Wooden handguard and gas tube cover of the RPK-74."
+    },
+    "node_37dfe6590067d02da0da5582": {
+      "Name": "RPK-74 pistol grip",
+      "ShortName": "RPK-74 grip",
+      "Description": "Wooden pistol grip of the RPK-74."
+    },
+    "node_df76321a4eb0985f7ead8923": {
+      "Name": "RPK-74 stock",
+      "ShortName": "RPK-74 stock",
+      "Description": "Fixed wooden club-foot stock of the RPK-74."
+    },
+    "node_278311f7d6ecf4e79a85f65e": {
+      "Name": "RPK-74 flash hider",
+      "ShortName": "RPK-74 FH",
+      "Description": "Slotted flash hider of the RPK-74."
+    },
+    "node_bf65651bf4912f9dd978911f": {
+      "Name": "RPK-74 bipod",
+      "ShortName": "RPK-74 bipod",
+      "Description": "Folding bipod of the RPK-74, shown folded."
+    },
+    "node_b2e63d2768bf905340922ce3": {
+      "Name": "Kalashnikov RPK-74 5.45x39 light machine gun",
+      "ShortName": "RPK-74",
+      "Description": "Light machine gun of the AK-74 family with a long heavy barrel, a bipod and 45-round magazines."
+    },
+    "node_6bfb6e694351dcee1926101f": {
+      "Name": "RPK-74M dust cover",
+      "ShortName": "RPK-74M cover",
+      "Description": "Ribbed dust cover of the RPK-74M."
+    },
+    "node_30a8930f153e0d33fca864aa": {
+      "Name": "RPK-74M rear sight",
+      "ShortName": "RPK-74M RS",
+      "Description": "Adjustable rear sight of the RPK-74M, with windage."
+    },
+    "node_f3747a6a61c8578dc82df01b": {
+      "Name": "RPK-74M handguard",
+      "ShortName": "RPK-74M HG",
+      "Description": "Polymer handguard of the RPK-74M."
+    },
+    "node_ee887c302be81c1fd0eb3c52": {
+      "Name": "RPK-74M pistol grip",
+      "ShortName": "RPK-74M grip",
+      "Description": "Polymer pistol grip of the RPK-74M."
+    },
+    "node_ad014c4137322417ef4fe168": {
+      "Name": "RPK-74M stock",
+      "ShortName": "RPK-74M stock",
+      "Description": "Side-folding polymer stock of the RPK-74M, shown unfolded."
+    },
+    "node_8b5e00e230d4f163af27daf2": {
+      "Name": "RPK-74M flash hider",
+      "ShortName": "RPK-74M FH",
+      "Description": "Slotted flash hider of the RPK-74M."
+    },
+    "node_8a33aad86d1bdb62d19dc7c2": {
+      "Name": "RPK-74M bipod",
+      "ShortName": "RPK-74M bipod",
+      "Description": "Folding bipod of the RPK-74M, shown folded."
+    },
+    "node_ef1d11223fc1541bf765b39c": {
+      "Name": "Kalashnikov RPK-74M 5.45x39 light machine gun",
+      "ShortName": "RPK-74M",
+      "Description": "Modernized RPK-74 with polymer furniture and a side-folding stock."
+    },
+    "node_2ccef2820390e9ab09fbfc95": {
+      "Name": "MPi-KM dust cover",
+      "ShortName": "MPi-KM cover",
+      "Description": "Ribbed dust cover of the MPi-KM."
+    },
+    "node_e5bbecc9f598e3d27ed816a0": {
+      "Name": "MPi-KM rear sight",
+      "ShortName": "MPi-KM RS",
+      "Description": "Adjustable rear sight of the MPi-KM."
+    },
+    "node_a90b86f4f2173e2f3aeb07eb": {
+      "Name": "MPi-KM handguard",
+      "ShortName": "MPi-KM HG",
+      "Description": "Bakelite handguard of the East German MPi-KM."
+    },
+    "node_a0f4ca33776e509ad97b644a": {
+      "Name": "MPi-KM pistol grip",
+      "ShortName": "MPi-KM grip",
+      "Description": "Bakelite pistol grip of the MPi-KM."
+    },
+    "node_a8beaaa3f55663f5ef2d449e": {
+      "Name": "MPi-KM stock",
+      "ShortName": "MPi-KM stock",
+      "Description": "Side-folding wire stock of the MPi-KMS, shown unfolded."
+    },
+    "node_565829ebc877c1c0cb6dec6f": {
+      "Name": "AK 30-round 7.62x39 steel magazine",
+      "ShortName": "AK 7.62 30rnd",
+      "Description": "30-round ribbed steel AKM-type magazine for 7.62x39. Fits the MPi-KMS and the Zastava M70."
+    },
+    "node_f6f09f5edc6041664bded6cb": {
+      "Name": "MPi-KM flash hider",
+      "ShortName": "MPi-KM FH",
+      "Description": "Flash hider of the MPi-KM."
+    },
+    "node_f951f20410a560d7bf4c342d": {
+      "Name": "MPi-KMS 7.62x39 assault rifle",
+      "ShortName": "MPi-KMS",
+      "Description": "East German AKM with bakelite furniture and a side-folding wire stock, chambered in 7.62x39."
+    },
+    "node_94dfa7ca7d5d29886ce5c94e": {
+      "Name": "AK-12 dust cover with rail",
+      "ShortName": "AK-12 cover",
+      "Description": "Dust cover of the AK-12 with a full-length Picatinny rail."
+    },
+    "node_8c2727d44ca495af93133e57": {
+      "Name": "AK-12 rear sight",
+      "ShortName": "AK-12 RS",
+      "Description": "Detachable diopter rear sight of the AK-12. Mounts on the rail of the dust cover."
+    },
+    "node_0e02bb8152454a7ef8ecb960": {
+      "Name": "AK-12 handguard",
+      "ShortName": "AK-12 HG",
+      "Description": "Handguard of the AK-12 with rails on the top, the bottom and both sides."
+    },
+    "node_8a0933bb0777f32347aefa02": {
+      "Name": "AK-12 pistol grip",
+      "ShortName": "AK-12 grip",
+      "Description": "Ergonomic pistol grip of the AK-12 with a storage compartment."
+    },
+    "node_700c54b8cda310af49a2a70d": {
+      "Name": "AK-12 adjustable stock",
+      "ShortName": "AK-12 stock",
+      "Description": "Folding stock of the AK-12, adjustable for length."
+    },
+    "node_f973c258d0f44f3187134719": {
+      "Name": "AK-12 30-round 5.45x39 magazine",
+      "ShortName": "AK-12 5.45",
+      "Description": "30-round polymer magazine of the AK-12 with round-count windows."
+    },
+    "node_b3af664f7bc4480a584c0607": {
+      "Name": "AK-12 5.45x39 muzzle brake",
+      "ShortName": "AK-12 MB",
+      "Description": "Muzzle brake-compensator of the AK-12."
+    },
+    "node_d2f598e031e284cdfcc951e3": {
+      "Name": "Kalashnikov AK-12 5.45x39 assault rifle",
+      "ShortName": "AK-12",
+      "Description": "2017-pattern AK-12 with a free-floating barrel, an adjustable folding stock and rails all around."
+    },
+    "node_3cd81ba78f633c2556de3a10": {
+      "Name": "Zastava M70 dust cover",
+      "ShortName": "M70 cover",
+      "Description": "Dust cover of the Zastava M70."
+    },
+    "node_0904b08feed2e4cff1eec6a5": {
+      "Name": "Zastava M70 rear sight",
+      "ShortName": "M70 RS",
+      "Description": "Adjustable rear sight of the Zastava M70."
+    },
+    "node_2352ba9d8bf73a60edaed547": {
+      "Name": "Zastava M70 handguard",
+      "ShortName": "M70 HG",
+      "Description": "Wooden handguard of the Zastava M70 with its three cooling slots."
+    },
+    "node_28f20f17094129bec694c6e7": {
+      "Name": "Zastava M70 pistol grip",
+      "ShortName": "M70 grip",
+      "Description": "Ribbed polymer pistol grip of the Zastava M70."
+    },
+    "node_0e8e28b5e04bc4c5f8b9985b": {
+      "Name": "Zastava M70 stock",
+      "ShortName": "M70 stock",
+      "Description": "Fixed wooden stock of the Zastava M70 with a rubber butt pad."
+    },
+    "node_0f7ffdb93d71f4d8e88468de": {
+      "Name": "Zastava M70 muzzle nut",
+      "ShortName": "M70 nut",
+      "Description": "Thread protector of the Zastava M70's barrel."
+    },
+    "node_64da47b0e1b2ba0a200b115f": {
+      "Name": "Zastava M70 7.62x39 assault rifle",
+      "ShortName": "M70",
+      "Description": "Yugoslav AK with a heavy receiver, a long wooden handguard and a fixed wooden stock, chambered in 7.62x39."
+    },
+    "node_a9536a5d2e3e1c029c04c34a": {
+      "Name": "Beryl dust cover",
+      "ShortName": "Beryl cover",
+      "Description": "Dust cover of the FB Beryl."
+    },
+    "node_ec4a234798bf8419b81a14a0": {
+      "Name": "Beryl top rail",
+      "ShortName": "Beryl rail",
+      "Description": "Detachable Picatinny rail of the FB Beryl. The channel along its middle leaves the iron sights usable."
+    },
+    "node_f3a69b043f613b6289249e70": {
+      "Name": "Beryl rear sight",
+      "ShortName": "Beryl RS",
+      "Description": "Adjustable rear sight of the FB Beryl."
+    },
+    "node_4b894043f7eb05990f98514f": {
+      "Name": "Beryl quad rail handguard",
+      "ShortName": "Beryl HG",
+      "Description": "Handguard of the FB Beryl with rails on all four sides."
+    },
+    "node_c7bb5c7e1e5fe26936863863": {
+      "Name": "Beryl pistol grip",
+      "ShortName": "Beryl grip",
+      "Description": "Pistol grip of the FB Beryl."
+    },
+    "node_fc424a09ce2b72e9b07f65e8": {
+      "Name": "Beryl adjustable stock",
+      "ShortName": "Beryl stock",
+      "Description": "Folding stock of the FB Beryl, adjustable for length."
+    },
+    "node_7984506670c43c7a2873d85c": {
+      "Name": "Beryl 30-round 5.56x45 magazine",
+      "ShortName": "Beryl 5.56",
+      "Description": "30-round polymer magazine of the FB Beryl in 5.56x45 NATO."
+    },
+    "node_a276b02215d5e56c2a474458": {
+      "Name": "Beryl 5.56x45 flash hider",
+      "ShortName": "Beryl FH",
+      "Description": "Flash hider of the FB Beryl, also takes rifle grenades."
+    },
+    "node_a510f838f596bf81db09cc9c": {
+      "Name": "FB Beryl 5.56x45 assault rifle",
+      "ShortName": "Beryl",
+      "Description": "Polish 5.56x45 NATO rifle on the Kalashnikov system with a quad rail handguard, a detachable top rail and an adjustable folding stock."
+    },
+    "node_5204d43f572d32c80ef5c9ae": {
+      "Name": "6L18 45-round 5.45x39 magazine for АК-74 and compatible weapons",
+      "ShortName": "6L18",
+      "Description": "45-round bakelite Izhmash 6L26 magazine for 5.45x39 ammo, for АК-74 and compatible systems. Also a standard issue RPK-74 magazine."
+    },
+    "node_c6584bf84d6838367d155839": {
+      "Name": "45-round 6L26 5.45x39 magazine for АК-74 and compatibles",
+      "ShortName": "6L26",
+      "Description": "45-round polymer Izhmash 6L26 magazine for 5.45x39 ammo, for АК-74 and compatible systems."
+    }
+  }
+}
